@@ -9,30 +9,6 @@ X-WR-CALDESC:Fed and ECB rate decisions\, FOMC minutes and major US economi
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:bea-2989d2ad-202c-48c8-ab87-51eafc234f96@market-calendar
-DTSTAMP:20261113T105304Z
-DTSTART:20260730T123000Z
-DTEND:20260730T130000Z
-SUMMARY:US GDP (Advance Estimate)\, 2nd Quarter 2026
-TRANSP:TRANSPARENT
-CATEGORIES:Fed\, ECB & US data
-DESCRIPTION:GDP (Advance Estimate)\, 2nd Quarter 2026\nReleased by the Bure
- au of Economic Analysis at 08:30 New York time (14:30 Amsterdam).
-URL:https://www.bea.gov/news/schedule
-END:VEVENT
-BEGIN:VEVENT
-UID:bea-1c1f3485-7bdc-4174-adfa-d23ee238d78a@market-calendar
-DTSTAMP:20261113T105304Z
-DTSTART:20260730T123000Z
-DTEND:20260730T130000Z
-SUMMARY:US PCE inflation (Personal Income and Outlays\, June 2026)
-TRANSP:TRANSPARENT
-CATEGORIES:Fed\, ECB & US data
-DESCRIPTION:Personal Income and Outlays\, June 2026\nReleased by the Bureau
-  of Economic Analysis at 08:30 New York time (14:30 Amsterdam).
-URL:https://www.bea.gov/news/schedule
-END:VEVENT
-BEGIN:VEVENT
 UID:bea-ec627fed-777d-4cfa-b128-063926c3058e@market-calendar
 DTSTAMP:20261113T105304Z
 DTSTART:20260804T123000Z

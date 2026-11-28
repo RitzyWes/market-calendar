@@ -69,20 +69,6 @@
   "hash": "0a401218a2a7a81cb79b96065e820376f737eb67",
   "stamp": "20261113T105304Z"
  },
- "bea-1c1f3485-7bdc-4174-adfa-d23ee238d78a@market-calendar": {
-  "uid": "bea-1c1f3485-7bdc-4174-adfa-d23ee238d78a@market-calendar",
-  "source": "bea",
-  "feed": "macro",
-  "allday": false,
-  "day": "2026-07-30",
-  "start": "20260730T123000Z",
-  "end": "20260730T130000Z",
-  "summary": "US PCE inflation (Personal Income and Outlays, June 2026)",
-  "description": "Personal Income and Outlays, June 2026\nReleased by the Bureau of Economic Analysis at 08:30 New York time (14:30 Amsterdam).",
-  "url": "https://www.bea.gov/news/schedule",
-  "hash": "ee183e9fa4baf306f87d41ab1f60375a618eecdf",
-  "stamp": "20261113T105304Z"
- },
  "bea-1e85b6fb-a00d-4e0e-85dc-b2bde99e580f@market-calendar": {
   "uid": "bea-1e85b6fb-a00d-4e0e-85dc-b2bde99e580f@market-calendar",
   "source": "bea",
@@ -137,20 +123,6 @@
   "description": "GDP (Advance Estimate), 3rd Quarter 2027\nReleased by the Bureau of Economic Analysis at 08:30 New York time (14:30 Amsterdam).",
   "url": "https://www.bea.gov/news/schedule",
   "hash": "a955f624c66159f05cf74ee7123c46f637c7555f",
-  "stamp": "20261113T105304Z"
- },
- "bea-2989d2ad-202c-48c8-ab87-51eafc234f96@market-calendar": {
-  "uid": "bea-2989d2ad-202c-48c8-ab87-51eafc234f96@market-calendar",
-  "source": "bea",
-  "feed": "macro",
-  "allday": false,
-  "day": "2026-07-30",
-  "start": "20260730T123000Z",
-  "end": "20260730T130000Z",
-  "summary": "US GDP (Advance Estimate), 2nd Quarter 2026",
-  "description": "GDP (Advance Estimate), 2nd Quarter 2026\nReleased by the Bureau of Economic Analysis at 08:30 New York time (14:30 Amsterdam).",
-  "url": "https://www.bea.gov/news/schedule",
-  "hash": "c1ca665145ec6212d66ee91a66f72cfaac9b1323",
   "stamp": "20261113T105304Z"
  },
  "bea-320ba100-8803-41e5-ac3a-d39cd9801816@market-calendar": {
