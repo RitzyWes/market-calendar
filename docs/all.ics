@@ -749,14 +749,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/mdt/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-de-oct-2026@market-calendar
-DTSTAMP:20261128T000353Z
+DTSTAMP:20261130T152915Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:DE earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Deere & Company\nTime of day not announced\nFiscal quarter endi
- ng Oct/2026\nEPS forecast $4.07 (9 analyst estimates)\nMarket cap $173B\nD
+ ng Oct/2026\nEPS forecast $4.07 (9 analyst estimates)\nMarket cap $176B\nD
  ate can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/de/earnings
 END:VEVENT
@@ -839,7 +839,7 @@ URL:https://fred.stlouisfed.org/releases/calendar?rid=192
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-bmo-oct-2026@market-calendar
-DTSTAMP:20261128T000353Z
+DTSTAMP:20261130T152915Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:BMO earnings (before open)
@@ -847,7 +847,7 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Bank Of Montreal\nBefore the US market opens\; results usually 
  out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Oct/20
- 26\nEPS forecast $2.69 (2 analyst estimates)\nSame quarter last year $2.36
+ 26\nEPS forecast $2.66 (3 analyst estimates)\nSame quarter last year $2.36
   (reported 12/04/2025)\nMarket cap $111B\nDate can still move until the co
  mpany confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/bmo/earnings
@@ -897,7 +897,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/snow/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-cm-oct-2026@market-calendar
-DTSTAMP:20261128T000353Z
+DTSTAMP:20261130T152915Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:CM earnings (before open)
@@ -905,7 +905,7 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Canadian Imperial Bank of Commerce\nBefore the US market opens\
  ; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal qua
- rter ending Oct/2026\nEPS forecast $1.72 (2 analyst estimates)\nSame quart
+ rter ending Oct/2026\nEPS forecast $1.73 (3 analyst estimates)\nSame quart
  er last year $1.57 (reported 12/04/2025)\nMarket cap $95B\nDate can still 
  move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/cm/earnings
@@ -954,7 +954,7 @@ URL:https://fred.stlouisfed.org/releases/calendar?rid=50
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-azo-nov-2026@market-calendar
-DTSTAMP:20261128T000353Z
+DTSTAMP:20261130T152915Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:AZO earnings (before open)
@@ -962,14 +962,14 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:AutoZone\, Inc.\nBefore the US market opens\; results usually o
  ut by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Nov/202
- 6\nEPS forecast $35.98 (10 analyst estimates)\nSame quarter last year $31.
+ 6\nEPS forecast $36.04 (10 analyst estimates)\nSame quarter last year $31.
  04 (reported 12/09/2025)\nMarket cap $55B\nDate can still move until the c
  ompany confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/azo/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-snps-oct-2026@market-calendar
-DTSTAMP:20261128T000353Z
+DTSTAMP:20261130T152915Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:SNPS earnings (after close)
@@ -978,7 +978,7 @@ CATEGORIES:Earnings
 DESCRIPTION:Synopsys\, Inc.\nAfter the US market closes at 16:00 New York t
  ime (22:00 Amsterdam)\nFiscal quarter ending Oct/2026\nEPS forecast $3.09 
  (6 analyst estimates)\nSame quarter last year $1.90 (reported 12/10/2025)\
- nMarket cap $78B\nDate can still move until the company confirms it.
+ nMarket cap $81B\nDate can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/snps/earnings
 END:VEVENT
 BEGIN:VEVENT
@@ -1064,7 +1064,7 @@ URL:https://fred.stlouisfed.org/releases/calendar?rid=10
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-orcl-nov-2026@market-calendar
-DTSTAMP:20261128T000353Z
+DTSTAMP:20261130T152915Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:ORCL earnings (after close)
@@ -1073,7 +1073,7 @@ CATEGORIES:Earnings
 DESCRIPTION:Oracle Corporation\nAfter the US market closes at 16:00 New Yor
  k time (22:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS forecast $1.
  56 (10 analyst estimates)\nSame quarter last year $1.95 (reported 12/10/20
- 25)\nMarket cap $314B\nDate can still move until the company confirms it.
+ 25)\nMarket cap $324B\nDate can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/orcl/earnings
 END:VEVENT
 BEGIN:VEVENT
@@ -1585,6 +1585,20 @@ DESCRIPTION:Taiwan Semiconductor Manufacturing Company Ltd.\nTime of day no
   estimates)\nSame quarter last year $3.14 (reported 1/15/2026)\nMarket cap
   $1.8T\nDate can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/tsm/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-slb-dec-2026@market-calendar
+DTSTAMP:20261130T152915Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:SLB earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:SLB Limited\nTime of day not announced\nFiscal quarter ending D
+ ec/2026\nEPS forecast $0.73 (9 analyst estimates)\nSame quarter last year 
+ $0.78 (reported 1/23/2026)\nMarket cap $72B\nDate can still move until the
+  company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/slb/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc-2027-01-27@market-calendar

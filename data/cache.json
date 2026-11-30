@@ -820,10 +820,10 @@
   "start": "20261208",
   "end": "20261209",
   "summary": "AZO earnings (before open)",
-  "description": "AutoZone, Inc.\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS forecast $35.98 (10 analyst estimates)\nSame quarter last year $31.04 (reported 12/09/2025)\nMarket cap $55B\nDate can still move until the company confirms it.",
+  "description": "AutoZone, Inc.\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS forecast $36.04 (10 analyst estimates)\nSame quarter last year $31.04 (reported 12/09/2025)\nMarket cap $55B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/azo/earnings",
-  "hash": "b4db8080f4358567f7d27fc9cd57e6a7fde66502",
-  "stamp": "20261128T000353Z"
+  "hash": "3e0ff5c1b5039ed2a0ab6c59b7524709509f1e60",
+  "stamp": "20261130T152915Z"
  },
  "earnings-b-sep-2026@market-calendar": {
   "uid": "earnings-b-sep-2026@market-calendar",
@@ -918,10 +918,10 @@
   "start": "20261202",
   "end": "20261203",
   "summary": "BMO earnings (before open)",
-  "description": "Bank Of Montreal\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Oct/2026\nEPS forecast $2.69 (2 analyst estimates)\nSame quarter last year $2.36 (reported 12/04/2025)\nMarket cap $111B\nDate can still move until the company confirms it.",
+  "description": "Bank Of Montreal\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Oct/2026\nEPS forecast $2.66 (3 analyst estimates)\nSame quarter last year $2.36 (reported 12/04/2025)\nMarket cap $111B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bmo/earnings",
-  "hash": "976379256549da96cbd0a0217590fdc439f50901",
-  "stamp": "20261128T000353Z"
+  "hash": "a281197dd0e6b0728d48cf61eb197207fd21109c",
+  "stamp": "20261130T152915Z"
  },
  "earnings-bn-sep-2026@market-calendar": {
   "uid": "earnings-bn-sep-2026@market-calendar",
@@ -1002,10 +1002,10 @@
   "start": "20261203",
   "end": "20261204",
   "summary": "CM earnings (before open)",
-  "description": "Canadian Imperial Bank of Commerce\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Oct/2026\nEPS forecast $1.72 (2 analyst estimates)\nSame quarter last year $1.57 (reported 12/04/2025)\nMarket cap $95B\nDate can still move until the company confirms it.",
+  "description": "Canadian Imperial Bank of Commerce\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Oct/2026\nEPS forecast $1.73 (3 analyst estimates)\nSame quarter last year $1.57 (reported 12/04/2025)\nMarket cap $95B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/cm/earnings",
-  "hash": "c7f110c92a019a635a412b68cd75b71086ca1144",
-  "stamp": "20261128T000353Z"
+  "hash": "7a3d09b0b7e5df96a2f18e9ea6825c97b6428438",
+  "stamp": "20261130T152915Z"
  },
  "earnings-cost-nov-2026@market-calendar": {
   "uid": "earnings-cost-nov-2026@market-calendar",
@@ -1100,10 +1100,10 @@
   "start": "20261125",
   "end": "20261126",
   "summary": "DE earnings",
-  "description": "Deere & Company\nTime of day not announced\nFiscal quarter ending Oct/2026\nEPS forecast $4.07 (9 analyst estimates)\nMarket cap $173B\nDate can still move until the company confirms it.",
+  "description": "Deere & Company\nTime of day not announced\nFiscal quarter ending Oct/2026\nEPS forecast $4.07 (9 analyst estimates)\nMarket cap $176B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/de/earnings",
-  "hash": "087cd627e6541a3ad86d821f61b11e0e57b82e61",
-  "stamp": "20261128T000353Z"
+  "hash": "6999b8d3d5c3852a8a6ef263fe627f2942abbe09",
+  "stamp": "20261130T152915Z"
  },
  "earnings-dell-oct-2026@market-calendar": {
   "uid": "earnings-dell-oct-2026@market-calendar",
@@ -1534,10 +1534,10 @@
   "start": "20261214",
   "end": "20261215",
   "summary": "ORCL earnings (after close)",
-  "description": "Oracle Corporation\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS forecast $1.56 (10 analyst estimates)\nSame quarter last year $1.95 (reported 12/10/2025)\nMarket cap $314B\nDate can still move until the company confirms it.",
+  "description": "Oracle Corporation\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS forecast $1.56 (10 analyst estimates)\nSame quarter last year $1.95 (reported 12/10/2025)\nMarket cap $324B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/orcl/earnings",
-  "hash": "7fdb5a3eee70c0c85bd9727ea73fae08ed687c37",
-  "stamp": "20261128T000353Z"
+  "hash": "7596c828090b7c36d0cc6e173c7c294a43fef6ff",
+  "stamp": "20261130T152915Z"
  },
  "earnings-oxy-sep-2026@market-calendar": {
   "uid": "earnings-oxy-sep-2026@market-calendar",
@@ -1679,6 +1679,20 @@
   "hash": "15693a504e9ed85dc06788021ec3375f2543a6d8",
   "stamp": "20261128T000353Z"
  },
+ "earnings-slb-dec-2026@market-calendar": {
+  "uid": "earnings-slb-dec-2026@market-calendar",
+  "source": "earnings",
+  "feed": "earnings",
+  "allday": true,
+  "day": "2027-01-22",
+  "start": "20270122",
+  "end": "20270123",
+  "summary": "SLB earnings",
+  "description": "SLB Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.73 (9 analyst estimates)\nSame quarter last year $0.78 (reported 1/23/2026)\nMarket cap $72B\nDate can still move until the company confirms it.",
+  "url": "https://www.nasdaq.com/market-activity/stocks/slb/earnings",
+  "hash": "e70ada0df61ac9bbe8842930111b9ded7849efeb",
+  "stamp": "20261130T152915Z"
+ },
  "earnings-smfg-sep-2026@market-calendar": {
   "uid": "earnings-smfg-sep-2026@market-calendar",
   "source": "earnings",
@@ -1716,10 +1730,10 @@
   "start": "20261208",
   "end": "20261209",
   "summary": "SNPS earnings (after close)",
-  "description": "Synopsys, Inc.\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Oct/2026\nEPS forecast $3.09 (6 analyst estimates)\nSame quarter last year $1.90 (reported 12/10/2025)\nMarket cap $78B\nDate can still move until the company confirms it.",
+  "description": "Synopsys, Inc.\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Oct/2026\nEPS forecast $3.09 (6 analyst estimates)\nSame quarter last year $1.90 (reported 12/10/2025)\nMarket cap $81B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/snps/earnings",
-  "hash": "d759203cb72e39e83df0e326c51d2e69acaa07a5",
-  "stamp": "20261128T000353Z"
+  "hash": "768640912ffe12baabe88e0f4cf2d3c4c7a2d189",
+  "stamp": "20261130T152915Z"
  },
  "earnings-spcx-dec-2026@market-calendar": {
   "uid": "earnings-spcx-dec-2026@market-calendar",
