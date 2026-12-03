@@ -9,19 +9,6 @@ X-WR-CALDESC:Fed and ECB rate decisions\, FOMC minutes and major US economi
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:bea-ec627fed-777d-4cfa-b128-063926c3058e@market-calendar
-DTSTAMP:20261113T105304Z
-DTSTART:20260804T123000Z
-DTEND:20260804T130000Z
-SUMMARY:US trade balance (June 2026)
-TRANSP:TRANSPARENT
-CATEGORIES:Fed\, ECB & US data
-DESCRIPTION:U.S. International Trade in Goods and Services\, June 2026\nRel
- eased by the Bureau of Economic Analysis at 08:30 New York time (14:30 Ams
- terdam).
-URL:https://www.bea.gov/news/schedule
-END:VEVENT
-BEGIN:VEVENT
 UID:fomc-minutes-2026-07-29@market-calendar
 DTSTAMP:20261113T105333Z
 DTSTART:20260819T180000Z
