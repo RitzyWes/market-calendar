@@ -1464,10 +1464,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "HONA earnings",
-  "description": "Honeywell Aerospace Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.13 (6 analyst estimates)\nMarket cap $55B\nDate can still move until the company confirms it.",
+  "description": "Honeywell Aerospace Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.13 (4 analyst estimates)\nMarket cap $55B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/hona/earnings",
-  "hash": "6adfbbe0829ef9352184e9c143fb647718cbf507",
-  "stamp": "20261205T224254Z"
+  "hash": "ebfa9987eaa7073a8d80d5543f1e00b503bf3cba",
+  "stamp": "20261206T133144Z"
  },
  "earnings-hpe-oct-2026@market-calendar": {
   "uid": "earnings-hpe-oct-2026@market-calendar",

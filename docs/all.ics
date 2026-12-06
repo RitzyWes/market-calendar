@@ -1913,14 +1913,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/glw/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-hona-dec-2026@market-calendar
-DTSTAMP:20261205T224254Z
+DTSTAMP:20261206T133144Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:HONA earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Honeywell Aerospace Inc.\nTime of day not announced\nFiscal qua
- rter ending Dec/2026\nEPS forecast $2.13 (6 analyst estimates)\nMarket cap
+ rter ending Dec/2026\nEPS forecast $2.13 (4 analyst estimates)\nMarket cap
   $55B\nDate can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/hona/earnings
 END:VEVENT
