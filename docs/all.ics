@@ -1789,7 +1789,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/ups/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-adp-dec-2026@market-calendar
-DTSTAMP:20261204T190437Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:ADP earnings
@@ -1797,13 +1797,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Automatic Data Processing\, Inc.\nTime of day not announced\nFi
  scal quarter ending Dec/2026\nEPS forecast $2.91 (5 analyst estimates)\nSa
- me quarter last year $2.62 (reported 1/28/2026)\nMarket cap $124B\nDate ca
+ me quarter last year $2.62 (reported 1/28/2026)\nMarket cap $126B\nDate ca
  n still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/adp/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-aph-dec-2026@market-calendar
-DTSTAMP:20261204T190437Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:APH earnings
@@ -1811,13 +1811,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Amphenol Corporation\nTime of day not announced\nFiscal quarter
   ending Dec/2026\nEPS forecast $0.82 (3 analyst estimates)\nSame quarter l
- ast year $0.49 (reported 1/28/2026)\nMarket cap $203B\nDate can still move
+ ast year $0.49 (reported 1/28/2026)\nMarket cap $196B\nDate can still move
   until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/aph/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-asml-dec-2026@market-calendar
-DTSTAMP:20261204T190437Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:ASML earnings
@@ -1825,7 +1825,7 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:ASML Holding N.V.\nTime of day not announced\nFiscal quarter en
  ding Dec/2026\nEPS forecast $17.08 (3 analyst estimates)\nSame quarter las
- t year $8.55 (reported 1/28/2026)\nMarket cap $527B\nDate can still move u
+ t year $8.55 (reported 1/28/2026)\nMarket cap $510B\nDate can still move u
  ntil the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/asml/earnings
 END:VEVENT
@@ -1845,7 +1845,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/cp/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-dhr-dec-2026@market-calendar
-DTSTAMP:20261204T085635Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:DHR earnings
@@ -1853,7 +1853,7 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Danaher Corporation\nTime of day not announced\nFiscal quarter 
  ending Dec/2026\nEPS forecast $2.49 (8 analyst estimates)\nSame quarter la
- st year $2.23 (reported 1/28/2026)\nMarket cap $161B\nDate can still move 
+ st year $2.23 (reported 1/28/2026)\nMarket cap $164B\nDate can still move 
  until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/dhr/earnings
 END:VEVENT
@@ -1873,7 +1873,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/elv/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-gd-dec-2026@market-calendar
-DTSTAMP:20261204T190437Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:GD earnings
@@ -1881,13 +1881,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:General Dynamics Corporation\nTime of day not announced\nFiscal
   quarter ending Dec/2026\nEPS forecast $4.51 (7 analyst estimates)\nSame q
- uarter last year $4.17 (reported 1/28/2026)\nMarket cap $101B\nDate can st
+ uarter last year $4.17 (reported 1/28/2026)\nMarket cap $102B\nDate can st
  ill move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/gd/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-gev-dec-2026@market-calendar
-DTSTAMP:20261204T190437Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:GEV earnings
@@ -1895,13 +1895,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:GE Vernova Inc.\nTime of day not announced\nFiscal quarter endi
  ng Dec/2026\nEPS forecast $6.89 (8 analyst estimates)\nSame quarter last y
- ear $13.39 (reported 1/28/2026)\nMarket cap $223B\nDate can still move unt
+ ear $13.39 (reported 1/28/2026)\nMarket cap $208B\nDate can still move unt
  il the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/gev/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-glw-dec-2026@market-calendar
-DTSTAMP:20261204T190437Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:GLW earnings
@@ -1909,13 +1909,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Corning Incorporated\nTime of day not announced\nFiscal quarter
   ending Dec/2026\nEPS forecast $0.98 (5 analyst estimates)\nSame quarter l
- ast year $0.72 (reported 1/28/2026)\nMarket cap $103B\nDate can still move
-  until the company confirms it.
+ ast year $0.72 (reported 1/28/2026)\nMarket cap $97B\nDate can still move 
+ until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/glw/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-hona-dec-2026@market-calendar
-DTSTAMP:20261207T152406Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:HONA earnings
@@ -1923,12 +1923,12 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Honeywell Aerospace Inc.\nTime of day not announced\nFiscal qua
  rter ending Dec/2026\nEPS forecast $2.13 (5 analyst estimates)\nMarket cap
-  $55B\nDate can still move until the company confirms it.
+  $52B\nDate can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/hona/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-ibm-dec-2026@market-calendar
-DTSTAMP:20261204T190437Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:IBM earnings
@@ -1936,13 +1936,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:International Business Machines Corporation\nTime of day not an
  nounced\nFiscal quarter ending Dec/2026\nEPS forecast $4.63 (7 analyst est
- imates)\nSame quarter last year $4.52 (reported 1/28/2026)\nMarket cap $26
- 0B\nDate can still move until the company confirms it.
+ imates)\nSame quarter last year $4.52 (reported 1/28/2026)\nMarket cap $25
+ 6B\nDate can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/ibm/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-lrcx-dec-2026@market-calendar
-DTSTAMP:20261204T190437Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:LRCX earnings
@@ -1950,7 +1950,7 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Lam Research Corporation\nTime of day not announced\nFiscal qua
  rter ending Dec/2026\nEPS forecast $2.34 (9 analyst estimates)\nSame quart
- er last year $1.27 (reported 1/28/2026)\nMarket cap $264B\nDate can still 
+ er last year $1.27 (reported 1/28/2026)\nMarket cap $245B\nDate can still 
  move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/lrcx/earnings
 END:VEVENT
@@ -1970,7 +1970,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/meta/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-msft-dec-2026@market-calendar
-DTSTAMP:20261203T123828Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:MSFT earnings
@@ -1978,13 +1978,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Microsoft Corporation\nTime of day not announced\nFiscal quarte
  r ending Dec/2026\nEPS forecast $4.86 (14 analyst estimates)\nSame quarter
-  last year $4.14 (reported 1/28/2026)\nMarket cap $3.5T\nDate can still mo
+  last year $4.14 (reported 1/28/2026)\nMarket cap $3.3T\nDate can still mo
  ve until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/msft/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-now-dec-2026@market-calendar
-DTSTAMP:20261204T190437Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:NOW earnings
@@ -1992,13 +1992,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:ServiceNow\, Inc.\nTime of day not announced\nFiscal quarter en
  ding Dec/2026\nEPS forecast $0.62 (14 analyst estimates)\nSame quarter las
- t year $0.52 (reported 1/28/2026)\nMarket cap $91B\nDate can still move un
+ t year $0.52 (reported 1/28/2026)\nMarket cap $88B\nDate can still move un
  til the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/now/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-pgr-dec-2026@market-calendar
-DTSTAMP:20261204T190437Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:PGR earnings
@@ -2006,7 +2006,7 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Progressive Corporation (The)\nTime of day not announced\nFisca
  l quarter ending Dec/2026\nEPS forecast $4.05 (10 analyst estimates)\nSame
-  quarter last year $4.67 (reported 1/28/2026)\nMarket cap $132B\nDate can 
+  quarter last year $4.67 (reported 1/28/2026)\nMarket cap $133B\nDate can 
  still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/pgr/earnings
 END:VEVENT
@@ -2055,7 +2055,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/t/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-tsla-dec-2026@market-calendar
-DTSTAMP:20261203T123828Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:TSLA earnings
@@ -2063,13 +2063,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Tesla\, Inc. \nTime of day not announced\nFiscal quarter ending
   Dec/2026\nEPS forecast $0.24 (11 analyst estimates)\nSame quarter last ye
- ar $0.31 (reported 1/28/2026)\nMarket cap $1.7T\nDate can still move until
+ ar $0.31 (reported 1/28/2026)\nMarket cap $1.6T\nDate can still move until
   the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/tsla/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-uri-dec-2026@market-calendar
-DTSTAMP:20261204T190437Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:URI earnings
@@ -2077,13 +2077,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:United Rentals\, Inc.\nTime of day not announced\nFiscal quarte
  r ending Dec/2026\nEPS forecast $13.90 (7 analyst estimates)\nSame quarter
-  last year $11.09 (reported 1/28/2026)\nMarket cap $72B\nDate can still mo
+  last year $11.09 (reported 1/28/2026)\nMarket cap $70B\nDate can still mo
  ve until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/uri/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-wm-dec-2026@market-calendar
-DTSTAMP:20261204T190437Z
+DTSTAMP:20261208T050229Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:WM earnings
@@ -2091,7 +2091,7 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Waste Management\, Inc.\nTime of day not announced\nFiscal quar
  ter ending Dec/2026\nEPS forecast $2.06 (10 analyst estimates)\nSame quart
- er last year $1.93 (reported 1/28/2026)\nMarket cap $96B\nDate can still m
+ er last year $1.93 (reported 1/28/2026)\nMarket cap $97B\nDate can still m
  ove until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/wm/earnings
 END:VEVENT
