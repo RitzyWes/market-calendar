@@ -621,17 +621,15 @@ URL:https://www.nasdaq.com/market-activity/stocks/td/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-azo-nov-2026@market-calendar
-DTSTAMP:20261208T215651Z
+DTSTAMP:20261209T064628Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:AZO earnings (before open)
+SUMMARY:AZO earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
-DESCRIPTION:AutoZone\, Inc.\nBefore the US market opens\; results usually o
- ut by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Nov/202
- 6\nEPS forecast $36.06 (10 analyst estimates)\nSame quarter last year $31.
- 04 (reported 12/09/2025)\nMarket cap $52B\nDate can still move until the c
- ompany confirms it.
+DESCRIPTION:AutoZone\, Inc.\nTime of day not announced\nFiscal quarter endi
+ ng Nov/2026\nEPS forecast $36.06 (10 analyst estimates)\nMarket cap $52B\n
+ Date can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/azo/earnings
 END:VEVENT
 BEGIN:VEVENT
@@ -649,7 +647,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/bhp/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-snps-oct-2026@market-calendar
-DTSTAMP:20261208T215651Z
+DTSTAMP:20261209T064628Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:SNPS earnings (after close)
@@ -657,8 +655,8 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Synopsys\, Inc.\nAfter the US market closes at 16:00 New York t
  ime (22:00 Amsterdam)\nFiscal quarter ending Oct/2026\nEPS forecast $3.09 
- (6 analyst estimates)\nSame quarter last year $1.90 (reported 12/10/2025)\
- nMarket cap $77B\nDate can still move until the company confirms it.
+ (6 analyst estimates)\nMarket cap $77B\nDate can still move until the comp
+ any confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/snps/earnings
 END:VEVENT
 BEGIN:VEVENT
@@ -1482,14 +1480,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/glw/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-hona-dec-2026@market-calendar
-DTSTAMP:20261208T050229Z
+DTSTAMP:20261209T064628Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:HONA earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Honeywell Aerospace Inc.\nTime of day not announced\nFiscal qua
- rter ending Dec/2026\nEPS forecast $2.13 (5 analyst estimates)\nMarket cap
+ rter ending Dec/2026\nEPS forecast $2.13 (4 analyst estimates)\nMarket cap
   $52B\nDate can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/hona/earnings
 END:VEVENT

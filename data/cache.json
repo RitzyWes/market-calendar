@@ -903,11 +903,11 @@
   "day": "2026-12-08",
   "start": "20261208",
   "end": "20261209",
-  "summary": "AZO earnings (before open)",
-  "description": "AutoZone, Inc.\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS forecast $36.06 (10 analyst estimates)\nSame quarter last year $31.04 (reported 12/09/2025)\nMarket cap $52B\nDate can still move until the company confirms it.",
+  "summary": "AZO earnings",
+  "description": "AutoZone, Inc.\nTime of day not announced\nFiscal quarter ending Nov/2026\nEPS forecast $36.06 (10 analyst estimates)\nMarket cap $52B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/azo/earnings",
-  "hash": "4b8c80f05cd43e8ad8d4c752a7227f30dedf20ea",
-  "stamp": "20261208T215651Z"
+  "hash": "21fc3b5d41a01d1f1438c3807453ce2e47d4d175",
+  "stamp": "20261209T064628Z"
  },
  "earnings-b-sep-2026@market-calendar": {
   "uid": "earnings-b-sep-2026@market-calendar",
@@ -1534,10 +1534,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "HONA earnings",
-  "description": "Honeywell Aerospace Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.13 (5 analyst estimates)\nMarket cap $52B\nDate can still move until the company confirms it.",
+  "description": "Honeywell Aerospace Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.13 (4 analyst estimates)\nMarket cap $52B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/hona/earnings",
-  "hash": "6cec76d4875878eef5742c421fe46d7fa764ba43",
-  "stamp": "20261208T050229Z"
+  "hash": "a149bdd74a2efe0c685e614f23e1f20369ec8ffd",
+  "stamp": "20261209T064628Z"
  },
  "earnings-hpe-oct-2026@market-calendar": {
   "uid": "earnings-hpe-oct-2026@market-calendar",
@@ -2402,10 +2402,10 @@
   "start": "20261208",
   "end": "20261209",
   "summary": "SNPS earnings (after close)",
-  "description": "Synopsys, Inc.\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Oct/2026\nEPS forecast $3.09 (6 analyst estimates)\nSame quarter last year $1.90 (reported 12/10/2025)\nMarket cap $77B\nDate can still move until the company confirms it.",
+  "description": "Synopsys, Inc.\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Oct/2026\nEPS forecast $3.09 (6 analyst estimates)\nMarket cap $77B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/snps/earnings",
-  "hash": "c15ceeaf3b82a2ca2d532cd94be36b7c43294b00",
-  "stamp": "20261208T215651Z"
+  "hash": "68e7101ee3d8ac762097bdeb229d98fb161c2d6f",
+  "stamp": "20261209T064628Z"
  },
  "earnings-spcx-dec-2026@market-calendar": {
   "uid": "earnings-spcx-dec-2026@market-calendar",
