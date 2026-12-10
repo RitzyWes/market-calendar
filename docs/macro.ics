@@ -491,14 +491,15 @@ URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc-2027-03-17@market-calendar
-DTSTAMP:20261113T105333Z
+DTSTAMP:20261210T194409Z
 DTSTART:20270317T180000Z
 DTEND:20270317T193000Z
-SUMMARY:Fed rate decision + press conference
+SUMMARY:Fed rate decision + press conference (with projections)
 TRANSP:TRANSPARENT
 CATEGORIES:Fed\, ECB & US data
 DESCRIPTION:FOMC meeting 16 Mar to 17 Mar 2027.\nStatement at 14:00 New Yor
- k time (19:00 Amsterdam)\, press conference 30 minutes later.
+ k time (19:00 Amsterdam)\, press conference 30 minutes later.\nIncludes th
+ e Summary of Economic Projections (dot plot).
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -677,14 +678,15 @@ URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc-2027-06-09@market-calendar
-DTSTAMP:20261113T105333Z
+DTSTAMP:20261210T194409Z
 DTSTART:20270609T180000Z
 DTEND:20270609T193000Z
-SUMMARY:Fed rate decision + press conference
+SUMMARY:Fed rate decision + press conference (with projections)
 TRANSP:TRANSPARENT
 CATEGORIES:Fed\, ECB & US data
 DESCRIPTION:FOMC meeting 08 Jun to 09 Jun 2027.\nStatement at 14:00 New Yor
- k time (20:00 Amsterdam)\, press conference 30 minutes later.
+ k time (20:00 Amsterdam)\, press conference 30 minutes later.\nIncludes th
+ e Summary of Economic Projections (dot plot).
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -876,14 +878,15 @@ URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc-2027-09-15@market-calendar
-DTSTAMP:20261113T105333Z
+DTSTAMP:20261210T194409Z
 DTSTART:20270915T180000Z
 DTEND:20270915T193000Z
-SUMMARY:Fed rate decision + press conference
+SUMMARY:Fed rate decision + press conference (with projections)
 TRANSP:TRANSPARENT
 CATEGORIES:Fed\, ECB & US data
 DESCRIPTION:FOMC meeting 14 Sep to 15 Sep 2027.\nStatement at 14:00 New Yor
- k time (20:00 Amsterdam)\, press conference 30 minutes later.
+ k time (20:00 Amsterdam)\, press conference 30 minutes later.\nIncludes th
+ e Summary of Economic Projections (dot plot).
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -1013,14 +1016,15 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc-2027-11-17@market-calendar
-DTSTAMP:20261113T105333Z
+DTSTAMP:20261210T194409Z
 DTSTART:20271117T190000Z
 DTEND:20271117T203000Z
-SUMMARY:Fed rate decision + press conference
+SUMMARY:Fed rate decision + press conference (with projections)
 TRANSP:TRANSPARENT
 CATEGORIES:Fed\, ECB & US data
 DESCRIPTION:FOMC meeting 16 Nov to 17 Nov 2027.\nStatement at 14:00 New Yor
- k time (20:00 Amsterdam)\, press conference 30 minutes later.
+ k time (20:00 Amsterdam)\, press conference 30 minutes later.\nIncludes th
+ e Summary of Economic Projections (dot plot).
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
