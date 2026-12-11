@@ -660,7 +660,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/avgo/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-cost-nov-2026@market-calendar
-DTSTAMP:20261210T194409Z
+DTSTAMP:20261211T113511Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:COST earnings (after close)
@@ -668,9 +668,8 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Costco Wholesale Corporation\nAfter the US market closes at 16:
  00 New York time (22:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS fo
- recast $4.92 (11 analyst estimates)\nSame quarter last year $4.34 (reporte
- d 12/11/2025)\nMarket cap $479B\nDate can still move until the company con
- firms it.
+ recast $4.92 (11 analyst estimates)\nMarket cap $479B\nDate can still move
+  until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/cost/earnings
 END:VEVENT
 BEGIN:VEVENT

@@ -1324,10 +1324,10 @@
   "start": "20261210",
   "end": "20261211",
   "summary": "COST earnings (after close)",
-  "description": "Costco Wholesale Corporation\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS forecast $4.92 (11 analyst estimates)\nSame quarter last year $4.34 (reported 12/11/2025)\nMarket cap $479B\nDate can still move until the company confirms it.",
+  "description": "Costco Wholesale Corporation\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS forecast $4.92 (11 analyst estimates)\nMarket cap $479B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/cost/earnings",
-  "hash": "b22e7b93da688cc52400f5c24639cca04eb56d92",
-  "stamp": "20261210T194409Z"
+  "hash": "339f9a77a2c4ad63af63cc0b8bd18e99118bbe2e",
+  "stamp": "20261211T113511Z"
  },
  "earnings-cp-dec-2026@market-calendar": {
   "uid": "earnings-cp-dec-2026@market-calendar",
