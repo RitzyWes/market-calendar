@@ -2080,10 +2080,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "HONA earnings",
-  "description": "Honeywell Aerospace Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.12 (4 analyst estimates)\nMarket cap $52B\nDate can still move until the company confirms it.",
+  "description": "Honeywell Aerospace Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.12 (5 analyst estimates)\nMarket cap $52B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/hona/earnings",
-  "hash": "91dc069cdc07af1937f5ae346b18faddeb2062fd",
-  "stamp": "20261213T020040Z"
+  "hash": "7d0574c904539484ba1828be0e7c41652d735f34",
+  "stamp": "20261213T190633Z"
  },
  "earnings-hpe-oct-2026@market-calendar": {
   "uid": "earnings-hpe-oct-2026@market-calendar",
@@ -3536,10 +3536,10 @@
   "start": "20270119",
   "end": "20270120",
   "summary": "SPCX earnings",
-  "description": "Space Exploration Technologies Corp.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.31 (7 analyst estimates)\nMarket cap $1.9T\nDate can still move until the company confirms it.",
+  "description": "Space Exploration Technologies Corp.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.31 (6 analyst estimates)\nMarket cap $1.9T\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/spcx/earnings",
-  "hash": "f868b03d426f7cc8d56416c904af5271f7d4444b",
-  "stamp": "20261213T020040Z"
+  "hash": "8a87fbee1aae3d11005198562d4a4e4ebf020fba",
+  "stamp": "20261213T190633Z"
  },
  "earnings-spg-dec-2026@market-calendar": {
   "uid": "earnings-spg-dec-2026@market-calendar",
