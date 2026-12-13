@@ -1381,14 +1381,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/nflx/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-spcx-dec-2026@market-calendar
-DTSTAMP:20261210T194409Z
+DTSTAMP:20261213T020040Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:SPCX earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Space Exploration Technologies Corp.\nTime of day not announced
- \nFiscal quarter ending Dec/2026\nEPS forecast $0.31 (6 analyst estimates)
+ \nFiscal quarter ending Dec/2026\nEPS forecast $0.31 (7 analyst estimates)
  \nMarket cap $1.9T\nDate can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/spcx/earnings
 END:VEVENT
@@ -1885,14 +1885,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/glw/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-hona-dec-2026@market-calendar
-DTSTAMP:20261212T081340Z
+DTSTAMP:20261213T020040Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:HONA earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Honeywell Aerospace Inc.\nTime of day not announced\nFiscal qua
- rter ending Dec/2026\nEPS forecast $2.12 (5 analyst estimates)\nMarket cap
+ rter ending Dec/2026\nEPS forecast $2.12 (4 analyst estimates)\nMarket cap
   $52B\nDate can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/hona/earnings
 END:VEVENT
