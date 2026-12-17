@@ -45,15 +45,14 @@ URL:https://www.nasdaq.com/market-activity/ipos
 END:VEVENT
 BEGIN:VEVENT
 UID:ipo-1409007-119836@market-calendar
-DTSTAMP:20261216T195550Z
+DTSTAMP:20261217T203429Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:IPO expected: Kartoon Studios Acquisition Corp (KACQU)
+SUMMARY:IPO priced: Kartoon Studios Acquisition Corp (KACQU)
 TRANSP:TRANSPARENT
 CATEGORIES:IPOs
-DESCRIPTION:Kartoon Studios Acquisition Corp\nExpected to price at $10.00 p
- er share\nRaising about $115M (11\,500\,000 shares)\nExchange: NYSE\nExpec
- ted dates often move\; trading usually starts the day after pricing.
+DESCRIPTION:Kartoon Studios Acquisition Corp\nPriced at $10.00 per share\nR
+ aising about $115M (11\,500\,000 shares)\nExchange: NYSE
 URL:https://www.nasdaq.com/market-activity/ipos
 END:VEVENT
 END:VCALENDAR
