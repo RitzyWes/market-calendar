@@ -699,7 +699,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/orcl/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-acn-nov-2026@market-calendar
-DTSTAMP:20261217T203429Z
+DTSTAMP:20261218T103435Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:ACN earnings (before open)
@@ -707,14 +707,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Accenture plc\nBefore the US market opens\; results usually out
   by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Nov/2026\
- nEPS forecast $3.90 (8 analyst estimates)\nSame quarter last year $3.94 (r
- eported 12/18/2025)\nMarket cap $148B\nDate can still move until the compa
- ny confirms it.
+ nEPS forecast $3.90 (8 analyst estimates)\nMarket cap $148B\nDate can stil
+ l move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/acn/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-ctas-nov-2026@market-calendar
-DTSTAMP:20261216T195550Z
+DTSTAMP:20261218T103435Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:CTAS earnings (before open)
@@ -722,14 +721,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Cintas Corporation\nBefore the US market opens\; results usuall
  y out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Nov/
- 2026\nEPS forecast $1.36 (9 analyst estimates)\nSame quarter last year $1.
- 21 (reported 12/18/2025)\nMarket cap $86B\nDate can still move until the c
- ompany confirms it.
+ 2026\nEPS forecast $1.36 (9 analyst estimates)\nMarket cap $86B\nDate can 
+ still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/ctas/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-mu-nov-2026@market-calendar
-DTSTAMP:20261217T203429Z
+DTSTAMP:20261218T103435Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:MU earnings (after close)
@@ -737,9 +735,8 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Micron Technology\, Inc.\nAfter the US market closes at 16:00 N
  ew York time (22:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS foreca
- st $38.22 (8 analyst estimates)\nSame quarter last year $4.61 (reported 12
- /17/2025)\nMarket cap $908B\nDate can still move until the company confirm
- s it.
+ st $38.22 (8 analyst estimates)\nMarket cap $908B\nDate can still move unt
+ il the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/mu/earnings
 END:VEVENT
 BEGIN:VEVENT

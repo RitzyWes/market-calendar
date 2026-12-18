@@ -764,10 +764,10 @@
   "start": "20261217",
   "end": "20261218",
   "summary": "ACN earnings (before open)",
-  "description": "Accenture plc\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS forecast $3.90 (8 analyst estimates)\nSame quarter last year $3.94 (reported 12/18/2025)\nMarket cap $148B\nDate can still move until the company confirms it.",
+  "description": "Accenture plc\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS forecast $3.90 (8 analyst estimates)\nMarket cap $148B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/acn/earnings",
-  "hash": "a13a39687c68a3360ea632c01f3438b10f6879a5",
-  "stamp": "20261217T203429Z"
+  "hash": "94f7553607d1cd30c59d14fe398ffd105efc04e0",
+  "stamp": "20261218T103435Z"
  },
  "earnings-adbe-nov-2026@market-calendar": {
   "uid": "earnings-adbe-nov-2026@market-calendar",
@@ -1730,10 +1730,10 @@
   "start": "20261217",
   "end": "20261218",
   "summary": "CTAS earnings (before open)",
-  "description": "Cintas Corporation\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS forecast $1.36 (9 analyst estimates)\nSame quarter last year $1.21 (reported 12/18/2025)\nMarket cap $86B\nDate can still move until the company confirms it.",
+  "description": "Cintas Corporation\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS forecast $1.36 (9 analyst estimates)\nMarket cap $86B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ctas/earnings",
-  "hash": "ca1ffb7d79a137cf820389949347f3047fa4334c",
-  "stamp": "20261216T195550Z"
+  "hash": "8e053e416a8348c6d7b0bcdf965a3f65895215d2",
+  "stamp": "20261218T103435Z"
  },
  "earnings-cvs-dec-2026@market-calendar": {
   "uid": "earnings-cvs-dec-2026@market-calendar",
@@ -3074,10 +3074,10 @@
   "start": "20261217",
   "end": "20261218",
   "summary": "MU earnings (after close)",
-  "description": "Micron Technology, Inc.\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS forecast $38.22 (8 analyst estimates)\nSame quarter last year $4.61 (reported 12/17/2025)\nMarket cap $908B\nDate can still move until the company confirms it.",
+  "description": "Micron Technology, Inc.\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Nov/2026\nEPS forecast $38.22 (8 analyst estimates)\nMarket cap $908B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/mu/earnings",
-  "hash": "72c9a4fc9522441b2950e433da58f6a30b8486a8",
-  "stamp": "20261217T203429Z"
+  "hash": "f8e3bead0bf736fa75e867910c66dae05a226dce",
+  "stamp": "20261218T103435Z"
  },
  "earnings-mufg-dec-2026@market-calendar": {
   "uid": "earnings-mufg-dec-2026@market-calendar",
@@ -4884,20 +4884,6 @@
   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "hash": "2c1df0d3031d7e8648fb15cccc6966d1ef937d0a",
   "stamp": "20261210T194409Z"
- },
- "fomc-minutes-2026-07-29@market-calendar": {
-  "uid": "fomc-minutes-2026-07-29@market-calendar",
-  "source": "fomc",
-  "feed": "macro",
-  "allday": false,
-  "day": "2026-08-19",
-  "start": "20260819T180000Z",
-  "end": "20260819T183000Z",
-  "summary": "FOMC minutes",
-  "description": "Minutes of the 29 July 2026 Fed meeting.",
-  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-  "hash": "8c26407a4e74146a2655128aebd7d1e96caed756",
-  "stamp": "20261113T105333Z"
  },
  "fomc-minutes-2026-09-16@market-calendar": {
   "uid": "fomc-minutes-2026-09-16@market-calendar",
