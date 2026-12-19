@@ -1107,20 +1107,6 @@ DESCRIPTION:Decision at 14:15 Frankfurt time\, press conference at 14:45.\n
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ipo-1392813-118609@market-calendar
-DTSTAMP:20261218T203205Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:IPO expected: Laris Growth Acquisition Corp. (LARSU)
-TRANSP:TRANSPARENT
-CATEGORIES:IPOs
-DESCRIPTION:Laris Growth Acquisition Corp.\nExpected to price at $10.00 per
-  share\nRaising about $150M (15\,000\,000 shares)\nExchange: NASDAQ Global
- \nExpected dates often move\; trading usually starts the day after pricing
- .
-URL:https://www.nasdaq.com/market-activity/ipos
-END:VEVENT
-BEGIN:VEVENT
 UID:earnings-bhp-sep-2026@market-calendar
 DTSTAMP:20261218T203205Z
 DTSTART;VALUE=DATE:20261222

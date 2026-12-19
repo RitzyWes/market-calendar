@@ -5347,20 +5347,6 @@
   "hash": "99b6a19d2e9e1ec304c6df69e0f1818011fb6e9f",
   "stamp": "20261117T001517Z"
  },
- "ipo-1392813-118609@market-calendar": {
-  "uid": "ipo-1392813-118609@market-calendar",
-  "source": "ipos",
-  "feed": "ipos",
-  "allday": true,
-  "day": "2026-12-18",
-  "start": "20261218",
-  "end": "20261219",
-  "summary": "IPO expected: Laris Growth Acquisition Corp. (LARSU)",
-  "description": "Laris Growth Acquisition Corp.\nExpected to price at $10.00 per share\nRaising about $150M (15,000,000 shares)\nExchange: NASDAQ Global\nExpected dates often move; trading usually starts the day after pricing.",
-  "url": "https://www.nasdaq.com/market-activity/ipos",
-  "hash": "53b1ab1c6dc50ecc95c97ea5bab9fe5dba04c38d",
-  "stamp": "20261218T203205Z"
- },
  "ipo-1407588-119709@market-calendar": {
   "uid": "ipo-1407588-119709@market-calendar",
   "source": "ipos",
