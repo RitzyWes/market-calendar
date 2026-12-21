@@ -944,15 +944,15 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:ecb-2027-10-28@market-calendar
-DTSTAMP:20261218T203205Z
+DTSTAMP:20261221T230152Z
 DTSTART:20271028T121500Z
 DTEND:20271028T134500Z
 SUMMARY:ECB rate decision + press conference
 TRANSP:TRANSPARENT
 CATEGORIES:Fed\, ECB & US data
 DESCRIPTION:Decision at 14:15 Frankfurt time\, press conference at 14:45.\n
- Governing Council of the ECB: monetary policy meeting hosted by Central Ba
- nk of Bulgaria\, followed by press conference
+ Governing Council of the ECB: monetary policy meeting hosted by ????????? 
+ ??????? ????? (Bulgarian National Bank)\, followed by press conference
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 END:VEVENT
 BEGIN:VEVENT

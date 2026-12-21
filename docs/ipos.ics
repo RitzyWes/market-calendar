@@ -55,4 +55,16 @@ DESCRIPTION:Kartoon Studios Acquisition Corp\nPriced at $10.00 per share\nR
  aising about $115M (11\,500\,000 shares)\nExchange: NYSE
 URL:https://www.nasdaq.com/market-activity/ipos
 END:VEVENT
+BEGIN:VEVENT
+UID:ipo-1392813-118609@market-calendar
+DTSTAMP:20261221T230152Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:IPO priced: Laris Growth Acquisition Corp. (LARSU)
+TRANSP:TRANSPARENT
+CATEGORIES:IPOs
+DESCRIPTION:Laris Growth Acquisition Corp.\nPriced at $10.00 per share\nRai
+ sing about $150M (15\,000\,000 shares)\nExchange: NASDAQ Global
+URL:https://www.nasdaq.com/market-activity/ipos
+END:VEVENT
 END:VCALENDAR
