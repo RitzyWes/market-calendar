@@ -722,10 +722,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "AAPL earnings",
-  "description": "Apple Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.94 (10 analyst estimates)\nSame quarter last year $2.84 (reported 1/29/2026)\nMarket cap $4.9T\nDate can still move until the company confirms it.",
+  "description": "Apple Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.94 (10 analyst estimates)\nSame quarter last year $2.84 (reported 1/29/2026)\nMarket cap $5.0T\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/aapl/earnings",
-  "hash": "d5cbc9725108d0b034fa7ea7c93f7b8107e7ec76",
-  "stamp": "20261221T230152Z"
+  "hash": "027ae8707a224a23db4eba5e5816835a9f06f70a",
+  "stamp": "20261222T212843Z"
  },
  "earnings-abbv-dec-2026@market-calendar": {
   "uid": "earnings-abbv-dec-2026@market-calendar",
@@ -736,10 +736,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "ABBV earnings",
-  "description": "AbbVie Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.90 (6 analyst estimates)\nSame quarter last year $2.71 (reported 2/04/2026)\nMarket cap $504B\nDate can still move until the company confirms it.",
+  "description": "AbbVie Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.90 (6 analyst estimates)\nSame quarter last year $2.71 (reported 2/04/2026)\nMarket cap $508B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/abbv/earnings",
-  "hash": "041c97c32a9e5c7f000afe327a922bc459662109",
-  "stamp": "20261218T203205Z"
+  "hash": "ab53791991f9f34b16c67768ce675ca023249ad6",
+  "stamp": "20261222T212843Z"
  },
  "earnings-abnb-dec-2026@market-calendar": {
   "uid": "earnings-abnb-dec-2026@market-calendar",
@@ -750,10 +750,10 @@
   "start": "20270211",
   "end": "20270212",
   "summary": "ABNB earnings",
-  "description": "Airbnb, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.88 (11 analyst estimates)\nSame quarter last year $0.56 (reported 2/12/2026)\nMarket cap $108B\nDate can still move until the company confirms it.",
+  "description": "Airbnb, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.88 (11 analyst estimates)\nSame quarter last year $0.56 (reported 2/12/2026)\nMarket cap $109B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/abnb/earnings",
-  "hash": "475d8f1af39181cbb67af5a37e2893353cdf3f52",
-  "stamp": "20261221T230152Z"
+  "hash": "f27f221bf01f26706575417e580a4965bb48e824",
+  "stamp": "20261222T212843Z"
  },
  "earnings-abt-dec-2026@market-calendar": {
   "uid": "earnings-abt-dec-2026@market-calendar",
@@ -764,10 +764,10 @@
   "start": "20270128",
   "end": "20270129",
   "summary": "ABT earnings",
-  "description": "Abbott Laboratories\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.64 (9 analyst estimates)\nSame quarter last year $1.50 (reported 1/22/2026)\nMarket cap $182B\nDate can still move until the company confirms it.",
+  "description": "Abbott Laboratories\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.64 (9 analyst estimates)\nSame quarter last year $1.50 (reported 1/22/2026)\nMarket cap $183B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/abt/earnings",
-  "hash": "8c803a078ab45b8e389e4e3216fbf1e1fe709fd4",
-  "stamp": "20261221T230152Z"
+  "hash": "a0f4cb0b9d2054d078607fa44bfa06838671beed",
+  "stamp": "20261222T212843Z"
  },
  "earnings-acn-nov-2026@market-calendar": {
   "uid": "earnings-acn-nov-2026@market-calendar",
@@ -778,10 +778,10 @@
   "start": "20261217",
   "end": "20261218",
   "summary": "ACN earnings",
-  "description": "Accenture plc\nTime of day not announced\nFiscal quarter ending Nov/2026\nEPS forecast $3.90 (8 analyst estimates)\nMarket cap $149B\nDate can still move until the company confirms it.",
+  "description": "Accenture plc\nTime of day not announced\nFiscal quarter ending Nov/2026\nEPS forecast $3.90 (8 analyst estimates)\nMarket cap $147B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/acn/earnings",
-  "hash": "5d2a5137b579ab3fb98f3a79fa40036298768f4e",
-  "stamp": "20261221T230152Z"
+  "hash": "985c5fb7a97b0f73f1ae2447db606382cab2b7b2",
+  "stamp": "20261222T212843Z"
  },
  "earnings-adbe-nov-2026@market-calendar": {
   "uid": "earnings-adbe-nov-2026@market-calendar",
@@ -820,10 +820,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "ADP earnings",
-  "description": "Automatic Data Processing, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.91 (6 analyst estimates)\nSame quarter last year $2.62 (reported 1/28/2026)\nMarket cap $123B\nDate can still move until the company confirms it.",
+  "description": "Automatic Data Processing, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.91 (6 analyst estimates)\nSame quarter last year $2.62 (reported 1/28/2026)\nMarket cap $121B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/adp/earnings",
-  "hash": "60039d7cba258078f5d12a3843417332ff1effbd",
-  "stamp": "20261221T230152Z"
+  "hash": "a57fe58545442ac8520960494c0aa324a3f4dbd5",
+  "stamp": "20261222T212843Z"
  },
  "earnings-adsk-oct-2026@market-calendar": {
   "uid": "earnings-adsk-oct-2026@market-calendar",
@@ -848,10 +848,10 @@
   "start": "20270211",
   "end": "20270212",
   "summary": "AEM earnings",
-  "description": "Agnico Eagle Mines Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.21 (6 analyst estimates)\nSame quarter last year $2.69 (reported 2/12/2026)\nMarket cap $84B\nDate can still move until the company confirms it.",
+  "description": "Agnico Eagle Mines Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.21 (6 analyst estimates)\nSame quarter last year $2.69 (reported 2/12/2026)\nMarket cap $85B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/aem/earnings",
-  "hash": "273e96c5c23b71e735e5d8154f7e68ec3d53da1a",
-  "stamp": "20261221T230152Z"
+  "hash": "ef6e8de18bf87ebef79ec49ad7ccbd58a8cda2f7",
+  "stamp": "20261222T212843Z"
  },
  "earnings-aep-dec-2026@market-calendar": {
   "uid": "earnings-aep-dec-2026@market-calendar",
@@ -904,10 +904,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "ALL earnings",
-  "description": "Allstate Corporation (The)\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $10.14 (10 analyst estimates)\nSame quarter last year $14.31 (reported 2/04/2026)\nMarket cap $63B\nDate can still move until the company confirms it.",
+  "description": "Allstate Corporation (The)\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $10.14 (10 analyst estimates)\nSame quarter last year $14.31 (reported 2/04/2026)\nMarket cap $64B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/all/earnings",
-  "hash": "baabb5eb1a43d6969c11831188d94933dfe2a9d4",
-  "stamp": "20261221T230152Z"
+  "hash": "5637da20108bdec7513326852714cab4c8dbe4f0",
+  "stamp": "20261222T212843Z"
  },
  "earnings-amat-jan-2027@market-calendar": {
   "uid": "earnings-amat-jan-2027@market-calendar",
@@ -918,10 +918,10 @@
   "start": "20270211",
   "end": "20270212",
   "summary": "AMAT earnings",
-  "description": "Applied Materials, Inc.\nTime of day not announced\nFiscal quarter ending Jan/2027\nEPS forecast $4.37 (9 analyst estimates)\nSame quarter last year $2.38 (reported 2/12/2026)\nMarket cap $258B\nDate can still move until the company confirms it.",
+  "description": "Applied Materials, Inc.\nTime of day not announced\nFiscal quarter ending Jan/2027\nEPS forecast $4.37 (9 analyst estimates)\nSame quarter last year $2.38 (reported 2/12/2026)\nMarket cap $250B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/amat/earnings",
-  "hash": "6f6ebd88af47f15ba3bcc88c5228bb1f1ae9c4a2",
-  "stamp": "20261221T230152Z"
+  "hash": "796f701bf9085683f6b74f3bd4f942f8e6597224",
+  "stamp": "20261222T212843Z"
  },
  "earnings-amat-oct-2026@market-calendar": {
   "uid": "earnings-amat-oct-2026@market-calendar",
@@ -946,10 +946,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "AMD earnings",
-  "description": "Advanced Micro Devices, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.59 (15 analyst estimates)\nSame quarter last year $1.24 (reported 2/03/2026)\nMarket cap $849B\nDate can still move until the company confirms it.",
+  "description": "Advanced Micro Devices, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.57 (15 analyst estimates)\nSame quarter last year $1.24 (reported 2/03/2026)\nMarket cap $836B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/amd/earnings",
-  "hash": "0145257b879d3ccb2bcfe87673c32449af6da258",
-  "stamp": "20261221T230152Z"
+  "hash": "d3520713defa10946986ee027cbeb01a9c5c79d3",
+  "stamp": "20261222T212843Z"
  },
  "earnings-ame-dec-2026@market-calendar": {
   "uid": "earnings-ame-dec-2026@market-calendar",
@@ -974,10 +974,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "AMGN earnings",
-  "description": "Amgen Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $5.50 (9 analyst estimates)\nSame quarter last year $5.29 (reported 2/03/2026)\nMarket cap $257B\nDate can still move until the company confirms it.",
+  "description": "Amgen Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $5.50 (9 analyst estimates)\nSame quarter last year $5.29 (reported 2/03/2026)\nMarket cap $254B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/amgn/earnings",
-  "hash": "6a88168c0c315b225faaf586724844b46df0f7d0",
-  "stamp": "20261221T230152Z"
+  "hash": "877ebc6a6911c1c9d7e7a45222186c02b02f6370",
+  "stamp": "20261222T212843Z"
  },
  "earnings-amx-dec-2026@market-calendar": {
   "uid": "earnings-amx-dec-2026@market-calendar",
@@ -988,10 +988,10 @@
   "start": "20270211",
   "end": "20270212",
   "summary": "AMX earnings",
-  "description": "America Movil, S.A.B. de C.V.\nTime of day not announced\nFiscal quarter ending Dec/2026\nSame quarter last year $0.35 (reported 2/12/2026)\nMarket cap $74B\nDate can still move until the company confirms it.",
+  "description": "America Movil, S.A.B. de C.V.\nTime of day not announced\nFiscal quarter ending Dec/2026\nSame quarter last year $0.35 (reported 2/12/2026)\nMarket cap $75B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/amx/earnings",
-  "hash": "1267fe8f1a409a76d778ec67381917fd24f832ef",
-  "stamp": "20261221T230152Z"
+  "hash": "7520f4a64137eb97284ff70ab483968de02724ba",
+  "stamp": "20261222T212843Z"
  },
  "earnings-amzn-dec-2026@market-calendar": {
   "uid": "earnings-amzn-dec-2026@market-calendar",
@@ -1016,10 +1016,10 @@
   "start": "20270211",
   "end": "20270212",
   "summary": "ANET earnings",
-  "description": "Arista Networks, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.19 (9 analyst estimates)\nSame quarter last year $0.74 (reported 2/12/2026)\nMarket cap $286B\nDate can still move until the company confirms it.",
+  "description": "Arista Networks, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.19 (9 analyst estimates)\nSame quarter last year $0.74 (reported 2/12/2026)\nMarket cap $291B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/anet/earnings",
-  "hash": "b4211cab92e40655c4093257ee2f8ff0d6186a61",
-  "stamp": "20261221T230152Z"
+  "hash": "6fa779b28539150c5d1f689294df7373f049b2d0",
+  "stamp": "20261222T212843Z"
  },
  "earnings-aon-dec-2026@market-calendar": {
   "uid": "earnings-aon-dec-2026@market-calendar",
@@ -1044,10 +1044,10 @@
   "start": "20270129",
   "end": "20270130",
   "summary": "APD earnings",
-  "description": "Air Products and Chemicals, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.44 (6 analyst estimates)\nSame quarter last year $3.16 (reported 1/30/2026)\nMarket cap $64B\nDate can still move until the company confirms it.",
+  "description": "Air Products and Chemicals, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.44 (6 analyst estimates)\nSame quarter last year $3.16 (reported 1/30/2026)\nMarket cap $65B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/apd/earnings",
-  "hash": "cb16afe26d5fa4c3c92526bb6b6036e592316bb8",
-  "stamp": "20261218T203205Z"
+  "hash": "376d215d929a4e1f2754b99cd609c722df0dab01",
+  "stamp": "20261222T212843Z"
  },
  "earnings-aph-dec-2026@market-calendar": {
   "uid": "earnings-aph-dec-2026@market-calendar",
@@ -1058,10 +1058,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "APH earnings",
-  "description": "Amphenol Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.82 (3 analyst estimates)\nSame quarter last year $0.49 (reported 1/28/2026)\nMarket cap $194B\nDate can still move until the company confirms it.",
+  "description": "Amphenol Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.82 (3 analyst estimates)\nSame quarter last year $0.49 (reported 1/28/2026)\nMarket cap $195B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/aph/earnings",
-  "hash": "060ed6cbe3a63520c26f13920ad77cfdc964e073",
-  "stamp": "20261221T230152Z"
+  "hash": "98cc385e207ae9b42cd32b09bffceda6e4399b6e",
+  "stamp": "20261222T212843Z"
  },
  "earnings-apo-dec-2026@market-calendar": {
   "uid": "earnings-apo-dec-2026@market-calendar",
@@ -1072,10 +1072,10 @@
   "start": "20270208",
   "end": "20270209",
   "summary": "APO earnings",
-  "description": "Apollo Global Management, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.22 (9 analyst estimates)\nSame quarter last year $2.18 (reported 2/09/2026)\nMarket cap $67B\nDate can still move until the company confirms it.",
+  "description": "Apollo Global Management, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.22 (9 analyst estimates)\nSame quarter last year $2.18 (reported 2/09/2026)\nMarket cap $69B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/apo/earnings",
-  "hash": "505de34f249e669cd1a77f103e0a8b5d60be85cf",
-  "stamp": "20261218T203205Z"
+  "hash": "c05f092eeb730f00be2e1fcea3311575410a7586",
+  "stamp": "20261222T212843Z"
  },
  "earnings-app-dec-2026@market-calendar": {
   "uid": "earnings-app-dec-2026@market-calendar",
@@ -1086,10 +1086,10 @@
   "start": "20270210",
   "end": "20270211",
   "summary": "APP earnings",
-  "description": "Applovin Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.66 (10 analyst estimates)\nSame quarter last year $3.24 (reported 2/11/2026)\nMarket cap $163B\nDate can still move until the company confirms it.",
+  "description": "Applovin Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.66 (10 analyst estimates)\nSame quarter last year $3.24 (reported 2/11/2026)\nMarket cap $164B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/app/earnings",
-  "hash": "ca30d100d22b2e8e0eaff799bef3d7683834f5ac",
-  "stamp": "20261221T230152Z"
+  "hash": "5fdef7e11b9e49f53a7f5bfc22b4c0ed39b31d98",
+  "stamp": "20261222T212843Z"
  },
  "earnings-arm-dec-2026@market-calendar": {
   "uid": "earnings-arm-dec-2026@market-calendar",
@@ -1100,10 +1100,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "ARM earnings",
-  "description": "Arm Holdings plc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.29 (9 analyst estimates)\nSame quarter last year $0.21 (reported 2/04/2026)\nMarket cap $208B\nDate can still move until the company confirms it.",
+  "description": "Arm Holdings plc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.29 (9 analyst estimates)\nSame quarter last year $0.21 (reported 2/04/2026)\nMarket cap $210B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/arm/earnings",
-  "hash": "cebec75e9ed96f54de9cd79cc9cce521e47692b2",
-  "stamp": "20261221T230152Z"
+  "hash": "7e2080b20605dded8285d52c51e474907ebf5f74",
+  "stamp": "20261222T212843Z"
  },
  "earnings-asml-dec-2026@market-calendar": {
   "uid": "earnings-asml-dec-2026@market-calendar",
@@ -1114,10 +1114,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "ASML earnings",
-  "description": "ASML Holding N.V.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $16.98 (3 analyst estimates)\nSame quarter last year $8.55 (reported 1/28/2026)\nMarket cap $553B\nDate can still move until the company confirms it.",
+  "description": "ASML Holding N.V.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $16.98 (3 analyst estimates)\nSame quarter last year $8.55 (reported 1/28/2026)\nMarket cap $543B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/asml/earnings",
-  "hash": "5e3e30c4c5bfea0201583fc04601312b2200b8b9",
-  "stamp": "20261221T230152Z"
+  "hash": "439723f7704ebee290b06e9735726ccc540bfd6b",
+  "stamp": "20261222T212843Z"
  },
  "earnings-asx-dec-2026@market-calendar": {
   "uid": "earnings-asx-dec-2026@market-calendar",
@@ -1128,10 +1128,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "ASX earnings",
-  "description": "ASE Technology Holding Co., Ltd.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.45 (1 analyst estimates)\nSame quarter last year $0.21 (reported 2/05/2026)\nMarket cap $75B\nDate can still move until the company confirms it.",
+  "description": "ASE Technology Holding Co., Ltd.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.45 (1 analyst estimates)\nSame quarter last year $0.21 (reported 2/05/2026)\nMarket cap $73B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/asx/earnings",
-  "hash": "d86297a80199cc636d6701bbfeb43ff44ce4c7d3",
-  "stamp": "20261218T203205Z"
+  "hash": "9fad96af46902cb8ee74da300bb06990488a444f",
+  "stamp": "20261222T212843Z"
  },
  "earnings-avgo-oct-2026@market-calendar": {
   "uid": "earnings-avgo-oct-2026@market-calendar",
@@ -1156,10 +1156,10 @@
   "start": "20270129",
   "end": "20270130",
   "summary": "AXP earnings (before open)",
-  "description": "American Express Company\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $4.30 (8 analyst estimates)\nSame quarter last year $3.53 (reported 1/30/2026)\nMarket cap $203B\nDate can still move until the company confirms it.",
+  "description": "American Express Company\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $4.30 (8 analyst estimates)\nSame quarter last year $3.53 (reported 1/30/2026)\nMarket cap $201B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/axp/earnings",
-  "hash": "926e39f42132ba33c7620c633162ccd104f548b2",
-  "stamp": "20261221T230152Z"
+  "hash": "cb9f3578bf32d02a4bd60051be8f12d3be0cf9b5",
+  "stamp": "20261222T212843Z"
  },
  "earnings-azn-dec-2026@market-calendar": {
   "uid": "earnings-azn-dec-2026@market-calendar",
@@ -1170,10 +1170,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "AZN earnings",
-  "description": "AstraZeneca PLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.20 (4 analyst estimates)\nSame quarter last year $2.12 (reported 2/10/2026)\nMarket cap $270B\nDate can still move until the company confirms it.",
+  "description": "AstraZeneca PLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.20 (4 analyst estimates)\nSame quarter last year $2.12 (reported 2/10/2026)\nMarket cap $271B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/azn/earnings",
-  "hash": "a6c2da6e25532ed1a10216c7a32e4a685665ee3b",
-  "stamp": "20261221T230152Z"
+  "hash": "33e80b9b016060d04175a6de095c45e1576962cc",
+  "stamp": "20261222T212843Z"
  },
  "earnings-azo-nov-2026@market-calendar": {
   "uid": "earnings-azo-nov-2026@market-calendar",
@@ -1198,10 +1198,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "B earnings",
-  "description": "Barrick Mining Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.87 (5 analyst estimates)\nSame quarter last year $1.04 (reported 2/05/2026)\nMarket cap $56B\nDate can still move until the company confirms it.",
+  "description": "Barrick Mining Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.87 (5 analyst estimates)\nSame quarter last year $1.04 (reported 2/05/2026)\nMarket cap $57B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/b/earnings",
-  "hash": "fc364123afef756a00615774d6d0b0736d9c2bb1",
-  "stamp": "20261218T203205Z"
+  "hash": "859c084db613f67dff3212fb8fc0f9d2507dc9f0",
+  "stamp": "20261222T212843Z"
  },
  "earnings-b-sep-2026@market-calendar": {
   "uid": "earnings-b-sep-2026@market-calendar",
@@ -1226,10 +1226,10 @@
   "start": "20270126",
   "end": "20270127",
   "summary": "BA earnings",
-  "description": "Boeing Company (The)\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast ($0.46) (8 analyst estimates)\nSame quarter last year ($1.91) (reported 1/27/2026)\nMarket cap $124B\nDate can still move until the company confirms it.",
+  "description": "Boeing Company (The)\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast ($0.46) (8 analyst estimates)\nSame quarter last year ($1.91) (reported 1/27/2026)\nMarket cap $128B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ba/earnings",
-  "hash": "af9ce1db49d12da0f67d5e303cd9b2b23c66204e",
-  "stamp": "20261221T230152Z"
+  "hash": "1d139261e99595e33cb1694ac8756f445ab40796",
+  "stamp": "20261222T212843Z"
  },
  "earnings-baba-sep-2026@market-calendar": {
   "uid": "earnings-baba-sep-2026@market-calendar",
@@ -1254,10 +1254,10 @@
   "start": "20270115",
   "end": "20270116",
   "summary": "BAC earnings (before open)",
-  "description": "Bank of America Corporation\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $1.12 (7 analyst estimates)\nSame quarter last year $0.98 (reported 1/14/2026)\nMarket cap $321B\nDate can still move until the company confirms it.",
+  "description": "Bank of America Corporation\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $1.10 (7 analyst estimates)\nSame quarter last year $0.98 (reported 1/14/2026)\nMarket cap $324B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bac/earnings",
-  "hash": "374ed9c160c9ef515eea32d1a70002112324d080",
-  "stamp": "20261221T230152Z"
+  "hash": "9a617854eaf6dfac06112fc62edc9f85746fe746",
+  "stamp": "20261222T212843Z"
  },
  "earnings-bam-dec-2026@market-calendar": {
   "uid": "earnings-bam-dec-2026@market-calendar",
@@ -1268,10 +1268,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "BAM earnings",
-  "description": "Brookfield Asset Management\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.47 (4 analyst estimates)\nSame quarter last year $0.47 (reported 2/04/2026)\nMarket cap $81B\nDate can still move until the company confirms it.",
+  "description": "Brookfield Asset Management\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.47 (4 analyst estimates)\nSame quarter last year $0.47 (reported 2/04/2026)\nMarket cap $82B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bam/earnings",
-  "hash": "b04bf760ca970f3a8649d5ba5adad14e086f08ae",
-  "stamp": "20261221T230152Z"
+  "hash": "bffdf03b472c9d043ac56b77c3802f75dee3cee0",
+  "stamp": "20261222T212843Z"
  },
  "earnings-bam-sep-2026@market-calendar": {
   "uid": "earnings-bam-sep-2026@market-calendar",
@@ -1296,10 +1296,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "BBVA earnings",
-  "description": "Banco Bilbao Vizcaya Argentaria S.A.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.55 (1 analyst estimates)\nSame quarter last year $0.50 (reported 2/05/2026)\nMarket cap $126B\nDate can still move until the company confirms it.",
+  "description": "Banco Bilbao Vizcaya Argentaria S.A.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.56 (2 analyst estimates)\nSame quarter last year $0.50 (reported 2/05/2026)\nMarket cap $129B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bbva/earnings",
-  "hash": "5dd69409a2f5513fa35994c56cab10607a73d1e4",
-  "stamp": "20261218T203205Z"
+  "hash": "9257fc157a39fd626721d9c5d6a1cb072c09fd36",
+  "stamp": "20261222T212843Z"
  },
  "earnings-bcs-dec-2026@market-calendar": {
   "uid": "earnings-bcs-dec-2026@market-calendar",
@@ -1338,10 +1338,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "BE earnings",
-  "description": "Bloom Energy Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.96 (3 analyst estimates)\nSame quarter last year $0.28 (reported 2/05/2026)\nMarket cap $63B\nDate can still move until the company confirms it.",
+  "description": "Bloom Energy Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.96 (3 analyst estimates)\nSame quarter last year $0.28 (reported 2/05/2026)\nMarket cap $62B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/be/earnings",
-  "hash": "5af48988dc0fc712a81d0df6a0f44fea8984a9cd",
-  "stamp": "20261218T203205Z"
+  "hash": "6fe9f876ba4c143e433b9559012e86f8cfe29fd4",
+  "stamp": "20261222T212843Z"
  },
  "earnings-bhp-sep-2026@market-calendar": {
   "uid": "earnings-bhp-sep-2026@market-calendar",
@@ -1352,10 +1352,10 @@
   "start": "20261222",
   "end": "20261223",
   "summary": "BHP earnings",
-  "description": "BHP Group Limited\nTime of day not announced\nFiscal quarter ending Sep/2026\nMarket cap $94B\nDate can still move until the company confirms it.",
+  "description": "BHP Group Limited\nTime of day not announced\nFiscal quarter ending Sep/2026\nMarket cap $95B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bhp/earnings",
-  "hash": "7023c5b49a7eaf721b0a320aef329d00c502b995",
-  "stamp": "20261221T230152Z"
+  "hash": "c91be5f47f707590300470f4d765993ff2b6c35f",
+  "stamp": "20261222T212843Z"
  },
  "earnings-blk-dec-2026@market-calendar": {
   "uid": "earnings-blk-dec-2026@market-calendar",
@@ -1366,10 +1366,10 @@
   "start": "20270121",
   "end": "20270122",
   "summary": "BLK earnings",
-  "description": "BlackRock, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $15.41 (7 analyst estimates)\nSame quarter last year $13.16 (reported 1/15/2026)\nMarket cap $171B\nDate can still move until the company confirms it.",
+  "description": "BlackRock, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $15.22 (7 analyst estimates)\nSame quarter last year $13.16 (reported 1/15/2026)\nMarket cap $173B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/blk/earnings",
-  "hash": "9a6d4c350136aa3669d34ccd6f9cbf8186fe4533",
-  "stamp": "20261221T230152Z"
+  "hash": "089a91541d1ce088b928dcb6c8f047b62f187f74",
+  "stamp": "20261222T212843Z"
  },
  "earnings-bmo-oct-2026@market-calendar": {
   "uid": "earnings-bmo-oct-2026@market-calendar",
@@ -1394,10 +1394,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "BMY earnings (before open)",
-  "description": "Bristol-Myers Squibb Company\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $1.52 (9 analyst estimates)\nSame quarter last year $1.26 (reported 2/05/2026)\nMarket cap $112B\nDate can still move until the company confirms it.",
+  "description": "Bristol-Myers Squibb Company\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $1.52 (9 analyst estimates)\nSame quarter last year $1.26 (reported 2/05/2026)\nMarket cap $114B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bmy/earnings",
-  "hash": "7d691f43d4b3470e6ff6f24cb5babac0b16de68b",
-  "stamp": "20261221T230152Z"
+  "hash": "7cf69369fc476e12bb94c39fd7616dfe2df67613",
+  "stamp": "20261222T212843Z"
  },
  "earnings-bn-dec-2026@market-calendar": {
   "uid": "earnings-bn-dec-2026@market-calendar",
@@ -1408,10 +1408,10 @@
   "start": "20270211",
   "end": "20270212",
   "summary": "BN earnings",
-  "description": "Brookfield Corporation Ltd.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.75 (2 analyst estimates)\nSame quarter last year $0.67 (reported 2/12/2026)\nMarket cap $73B\nDate can still move until the company confirms it.",
+  "description": "Brookfield Corporation Ltd.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.75 (2 analyst estimates)\nSame quarter last year $0.67 (reported 2/12/2026)\nMarket cap $74B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bn/earnings",
-  "hash": "f73cbde0f42c3b2ee9fc8a216c913d4b3391bdfa",
-  "stamp": "20261221T230152Z"
+  "hash": "6079e121a537e60d13f1ca68c5c82e12a85d997b",
+  "stamp": "20261222T212843Z"
  },
  "earnings-bn-sep-2026@market-calendar": {
   "uid": "earnings-bn-sep-2026@market-calendar",
@@ -1450,10 +1450,10 @@
   "start": "20270112",
   "end": "20270113",
   "summary": "BNY earnings",
-  "description": "The Bank Of New York Mellon Corporation \nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.36 (7 analyst estimates)\nSame quarter last year $2.08 (reported 1/13/2026)\nMarket cap $95B\nDate can still move until the company confirms it.",
+  "description": "The Bank Of New York Mellon Corporation \nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.36 (7 analyst estimates)\nSame quarter last year $2.08 (reported 1/13/2026)\nMarket cap $94B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bny/earnings",
-  "hash": "0b6d992b480406e9938917d00ddcb8c19afabaef",
-  "stamp": "20261221T230152Z"
+  "hash": "56f83276acbba93b319066d3d0728157578d036c",
+  "stamp": "20261222T212843Z"
  },
  "earnings-bp-dec-2026@market-calendar": {
   "uid": "earnings-bp-dec-2026@market-calendar",
@@ -1464,10 +1464,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "BP earnings",
-  "description": "BP p.l.c.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.99 (5 analyst estimates)\nSame quarter last year $0.60 (reported 2/10/2026)\nMarket cap $110B\nDate can still move until the company confirms it.",
+  "description": "BP p.l.c.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.99 (5 analyst estimates)\nSame quarter last year $0.60 (reported 2/10/2026)\nMarket cap $112B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bp/earnings",
-  "hash": "d5c2437970cd3371f8a70e4a27aea2c3555b8c72",
-  "stamp": "20261221T230152Z"
+  "hash": "4f5c22eebd9cb63a5b7f89e25d316ad802649931",
+  "stamp": "20261222T212843Z"
  },
  "earnings-bsx-dec-2026@market-calendar": {
   "uid": "earnings-bsx-dec-2026@market-calendar",
@@ -1478,10 +1478,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "BSX earnings",
-  "description": "Boston Scientific Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.78 (9 analyst estimates)\nSame quarter last year $0.80 (reported 2/04/2026)\nMarket cap $65B\nDate can still move until the company confirms it.",
+  "description": "Boston Scientific Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.78 (9 analyst estimates)\nSame quarter last year $0.80 (reported 2/04/2026)\nMarket cap $66B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bsx/earnings",
-  "hash": "168889f2c91d43f1415341721ad05871fe480639",
-  "stamp": "20261221T230152Z"
+  "hash": "ad0c84d11fdd6a6018b3d7586327393c94777eb3",
+  "stamp": "20261222T212843Z"
  },
  "earnings-bud-dec-2026@market-calendar": {
   "uid": "earnings-bud-dec-2026@market-calendar",
@@ -1492,10 +1492,10 @@
   "start": "20270211",
   "end": "20270212",
   "summary": "BUD earnings",
-  "description": "Anheuser-Busch Inbev SA\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.11 (6 analyst estimates)\nSame quarter last year $0.95 (reported 2/12/2026)\nMarket cap $147B\nDate can still move until the company confirms it.",
+  "description": "Anheuser-Busch Inbev SA\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.11 (6 analyst estimates)\nSame quarter last year $0.95 (reported 2/12/2026)\nMarket cap $148B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bud/earnings",
-  "hash": "87350c6bf503c5a282ebf98efa2a1362a4bb4796",
-  "stamp": "20261218T203205Z"
+  "hash": "c057e0d81a9ce81f607f69fa62dc510608e25d99",
+  "stamp": "20261222T212843Z"
  },
  "earnings-bx-dec-2026@market-calendar": {
   "uid": "earnings-bx-dec-2026@market-calendar",
@@ -1506,10 +1506,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "BX earnings",
-  "description": "Blackstone Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.71 (9 analyst estimates)\nSame quarter last year $1.75 (reported 1/29/2026)\nMarket cap $85B\nDate can still move until the company confirms it.",
+  "description": "Blackstone Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.71 (9 analyst estimates)\nSame quarter last year $1.75 (reported 1/29/2026)\nMarket cap $87B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bx/earnings",
-  "hash": "12be604af1ffeb51aefba25399c19bfced53e876",
-  "stamp": "20261221T230152Z"
+  "hash": "ec5c94c96fc1365ad625d5e238087daf23198376",
+  "stamp": "20261222T212843Z"
  },
  "earnings-c-dec-2026@market-calendar": {
   "uid": "earnings-c-dec-2026@market-calendar",
@@ -1520,10 +1520,10 @@
   "start": "20270114",
   "end": "20270115",
   "summary": "C earnings (before open)",
-  "description": "Citigroup Inc.\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $2.39 (8 analyst estimates)\nSame quarter last year $1.81 (reported 1/14/2026)\nMarket cap $183B\nDate can still move until the company confirms it.",
+  "description": "Citigroup Inc.\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $2.37 (8 analyst estimates)\nSame quarter last year $1.81 (reported 1/14/2026)\nMarket cap $183B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/c/earnings",
-  "hash": "25473f8bda3dedcfd844e8719b3571cf579873e4",
-  "stamp": "20261221T230152Z"
+  "hash": "7a1a1081affbe9986755c7fccd932b7ea3c470e6",
+  "stamp": "20261222T212843Z"
  },
  "earnings-cah-dec-2026@market-calendar": {
   "uid": "earnings-cah-dec-2026@market-calendar",
@@ -1548,10 +1548,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "CAT earnings",
-  "description": "Caterpillar, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $6.59 (10 analyst estimates)\nSame quarter last year $5.16 (reported 1/29/2026)\nMarket cap $261B\nDate can still move until the company confirms it.",
+  "description": "Caterpillar, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $6.59 (10 analyst estimates)\nSame quarter last year $5.16 (reported 1/29/2026)\nMarket cap $266B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/cat/earnings",
-  "hash": "44182a3f9b0a8405b460626cc5f5a13260fb217b",
-  "stamp": "20261218T203205Z"
+  "hash": "010e6bf549c8ddd6df6e1183e7e65324970a538f",
+  "stamp": "20261222T212843Z"
  },
  "earnings-cb-dec-2026@market-calendar": {
   "uid": "earnings-cb-dec-2026@market-calendar",
@@ -1562,10 +1562,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "CB earnings",
-  "description": "Chubb Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $7.26 (11 analyst estimates)\nSame quarter last year $7.52 (reported 2/03/2026)\nMarket cap $135B\nDate can still move until the company confirms it.",
+  "description": "Chubb Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $7.26 (11 analyst estimates)\nSame quarter last year $7.52 (reported 2/03/2026)\nMarket cap $136B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/cb/earnings",
-  "hash": "1c396fcf5b1a891b590e82178f60d573163f74b6",
-  "stamp": "20261218T203205Z"
+  "hash": "850db970ffac24a04acfad2fd81139dd11cfcc76",
+  "stamp": "20261222T212843Z"
  },
  "earnings-ceg-sep-2026@market-calendar": {
   "uid": "earnings-ceg-sep-2026@market-calendar",
@@ -1590,10 +1590,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "CI earnings",
-  "description": "The Cigna Group\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $7.13 (7 analyst estimates)\nSame quarter last year $8.08 (reported 2/05/2026)\nMarket cap $67B\nDate can still move until the company confirms it.",
+  "description": "The Cigna Group\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $7.13 (7 analyst estimates)\nSame quarter last year $8.08 (reported 2/05/2026)\nMarket cap $69B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ci/earnings",
-  "hash": "4bab0f92c6e5ab6390436cabc76927389860782e",
-  "stamp": "20261218T203205Z"
+  "hash": "0b8fcf847bd2bbed9a13a4663b27008801a80d8c",
+  "stamp": "20261222T212843Z"
  },
  "earnings-cl-dec-2026@market-calendar": {
   "uid": "earnings-cl-dec-2026@market-calendar",
@@ -1604,10 +1604,10 @@
   "start": "20270129",
   "end": "20270130",
   "summary": "CL earnings",
-  "description": "Colgate-Palmolive Company\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.98 (9 analyst estimates)\nSame quarter last year $0.95 (reported 1/30/2026)\nMarket cap $76B\nDate can still move until the company confirms it.",
+  "description": "Colgate-Palmolive Company\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.98 (9 analyst estimates)\nSame quarter last year $0.95 (reported 1/30/2026)\nMarket cap $75B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/cl/earnings",
-  "hash": "730e3cb49064624c7eefd16b19490911b081d137",
-  "stamp": "20261221T230152Z"
+  "hash": "29c9d89b255e6712b73aa54969c38d81a16e3978",
+  "stamp": "20261222T212843Z"
  },
  "earnings-cm-oct-2026@market-calendar": {
   "uid": "earnings-cm-oct-2026@market-calendar",
@@ -1632,10 +1632,10 @@
   "start": "20270128",
   "end": "20270129",
   "summary": "CMCSA earnings (before open)",
-  "description": "Comcast Corporation\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $0.65 (8 analyst estimates)\nSame quarter last year $0.84 (reported 1/29/2026)\nMarket cap $95B\nDate can still move until the company confirms it.",
+  "description": "Comcast Corporation\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $0.65 (8 analyst estimates)\nSame quarter last year $0.84 (reported 1/29/2026)\nMarket cap $93B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/cmcsa/earnings",
-  "hash": "3eb9d761c1f77abd5abaaae52494349ee67223bf",
-  "stamp": "20261221T230152Z"
+  "hash": "bd5516217518fea9ec33dfd0a3108fd107e231d2",
+  "stamp": "20261222T212843Z"
  },
  "earnings-cme-dec-2026@market-calendar": {
   "uid": "earnings-cme-dec-2026@market-calendar",
@@ -1660,10 +1660,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "CMI earnings",
-  "description": "Cummins Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $7.89 (6 analyst estimates)\nSame quarter last year $5.81 (reported 2/05/2026)\nMarket cap $59B\nDate can still move until the company confirms it.",
+  "description": "Cummins Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $7.89 (6 analyst estimates)\nSame quarter last year $5.81 (reported 2/05/2026)\nMarket cap $60B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/cmi/earnings",
-  "hash": "be62de75841466dcbfef2d2f7fc395cf30465313",
-  "stamp": "20261221T230152Z"
+  "hash": "9c6c46a19a036c2a85ea05aac882d23a33a7944b",
+  "stamp": "20261222T212843Z"
  },
  "earnings-cni-dec-2026@market-calendar": {
   "uid": "earnings-cni-dec-2026@market-calendar",
@@ -1674,10 +1674,10 @@
   "start": "20270129",
   "end": "20270130",
   "summary": "CNI earnings",
-  "description": "Canadian National Railway Company\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.56 (9 analyst estimates)\nSame quarter last year $1.49 (reported 1/30/2026)\nMarket cap $71B\nDate can still move until the company confirms it.",
+  "description": "Canadian National Railway Company\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.55 (9 analyst estimates)\nSame quarter last year $1.49 (reported 1/30/2026)\nMarket cap $72B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/cni/earnings",
-  "hash": "70e630ac55afd94f4568d644cbe84d4be0a020c1",
-  "stamp": "20261218T203205Z"
+  "hash": "8ce246ae3044d2f0cb474762a5dc27b4f8464dc7",
+  "stamp": "20261222T212843Z"
  },
  "earnings-cof-dec-2026@market-calendar": {
   "uid": "earnings-cof-dec-2026@market-calendar",
@@ -1688,10 +1688,10 @@
   "start": "20270126",
   "end": "20270127",
   "summary": "COF earnings (after close)",
-  "description": "Capital One Financial Corporation\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $4.93 (7 analyst estimates)\nSame quarter last year $3.86 (reported 1/22/2026)\nMarket cap $103B\nDate can still move until the company confirms it.",
+  "description": "Capital One Financial Corporation\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $4.93 (7 analyst estimates)\nSame quarter last year $3.86 (reported 1/22/2026)\nMarket cap $102B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/cof/earnings",
-  "hash": "79bf42214528af5196c2bc5434dee755331d9824",
-  "stamp": "20261221T230152Z"
+  "hash": "85f256cd641567b7f288b580599d885322215dbf",
+  "stamp": "20261222T212843Z"
  },
  "earnings-cohr-dec-2026@market-calendar": {
   "uid": "earnings-cohr-dec-2026@market-calendar",
@@ -1702,10 +1702,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "COHR earnings",
-  "description": "Coherent Corp.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.14 (10 analyst estimates)\nSame quarter last year $1.11 (reported 2/04/2026)\nMarket cap $58B\nDate can still move until the company confirms it.",
+  "description": "Coherent Corp.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.14 (10 analyst estimates)\nSame quarter last year $1.11 (reported 2/04/2026)\nMarket cap $56B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/cohr/earnings",
-  "hash": "190ce2c2d1cccab5a96491625e7640dcecbbf240",
-  "stamp": "20261221T230152Z"
+  "hash": "1c8523a046105d604b81a5ebaf643bd77a02ca01",
+  "stamp": "20261222T212843Z"
  },
  "earnings-cop-dec-2026@market-calendar": {
   "uid": "earnings-cop-dec-2026@market-calendar",
@@ -1716,10 +1716,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "COP earnings (before open)",
-  "description": "ConocoPhillips\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $3.54 (10 analyst estimates)\nSame quarter last year $1.02 (reported 2/05/2026)\nMarket cap $153B\nDate can still move until the company confirms it.",
+  "description": "ConocoPhillips\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $3.54 (10 analyst estimates)\nSame quarter last year $1.02 (reported 2/05/2026)\nMarket cap $157B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/cop/earnings",
-  "hash": "9ca071daf2bde10835d4c5cdcc77fa42ef008e4f",
-  "stamp": "20261221T230152Z"
+  "hash": "f0e329f02e6d1c26ae856bc9debad2b426c96f9b",
+  "stamp": "20261222T212843Z"
  },
  "earnings-cor-dec-2026@market-calendar": {
   "uid": "earnings-cor-dec-2026@market-calendar",
@@ -1758,10 +1758,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "CP earnings",
-  "description": "Canadian Pacific Kansas City Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.14 (8 analyst estimates)\nSame quarter last year $0.95 (reported 1/28/2026)\nMarket cap $77B\nDate can still move until the company confirms it.",
+  "description": "Canadian Pacific Kansas City Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.14 (8 analyst estimates)\nSame quarter last year $0.95 (reported 1/28/2026)\nMarket cap $79B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/cp/earnings",
-  "hash": "a3da67350d7b3e5f7cb8881eee3c36f7a046d04f",
-  "stamp": "20261221T230152Z"
+  "hash": "83e2ff0c27c060bac8e2fe202e0afa9e06f8d7ab",
+  "stamp": "20261222T212843Z"
  },
  "earnings-crm-oct-2026@market-calendar": {
   "uid": "earnings-crm-oct-2026@market-calendar",
@@ -1800,10 +1800,10 @@
   "start": "20270210",
   "end": "20270211",
   "summary": "CSCO earnings",
-  "description": "Cisco Systems, Inc.\nTime of day not announced\nFiscal quarter ending Jan/2027\nEPS forecast $1.16 (6 analyst estimates)\nSame quarter last year $0.88 (reported 2/11/2026)\nMarket cap $516B\nDate can still move until the company confirms it.",
+  "description": "Cisco Systems, Inc.\nTime of day not announced\nFiscal quarter ending Jan/2027\nEPS forecast $1.16 (6 analyst estimates)\nSame quarter last year $0.88 (reported 2/11/2026)\nMarket cap $518B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/csco/earnings",
-  "hash": "0c43849a735d8b2524dcca26d4efd4db579a9baf",
-  "stamp": "20261221T230152Z"
+  "hash": "46c129d9ce79d41cd2011e51076c79ef29dd22f0",
+  "stamp": "20261222T212843Z"
  },
  "earnings-csco-oct-2026@market-calendar": {
   "uid": "earnings-csco-oct-2026@market-calendar",
@@ -1870,10 +1870,10 @@
   "start": "20270129",
   "end": "20270130",
   "summary": "CVX earnings",
-  "description": "Chevron Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $5.42 (7 analyst estimates)\nSame quarter last year $1.52 (reported 1/30/2026)\nMarket cap $394B\nDate can still move until the company confirms it.",
+  "description": "Chevron Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $5.42 (7 analyst estimates)\nSame quarter last year $1.52 (reported 1/30/2026)\nMarket cap $402B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/cvx/earnings",
-  "hash": "9584de09198c121dce9a59261ac07deccc507bde",
-  "stamp": "20261221T230152Z"
+  "hash": "1a396d4593be55d6b73ce4f76afaa3386bd41aac",
+  "stamp": "20261222T212843Z"
  },
  "earnings-dal-dec-2026@market-calendar": {
   "uid": "earnings-dal-dec-2026@market-calendar",
@@ -1884,10 +1884,10 @@
   "start": "20270112",
   "end": "20270113",
   "summary": "DAL earnings",
-  "description": "Delta Air Lines, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.41 (8 analyst estimates)\nSame quarter last year $1.55 (reported 1/13/2026)\nMarket cap $54B\nDate can still move until the company confirms it.",
+  "description": "Delta Air Lines, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.38 (8 analyst estimates)\nSame quarter last year $1.55 (reported 1/13/2026)\nMarket cap $54B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/dal/earnings",
-  "hash": "598850c241b316f681ca3f70d70421ef91493a83",
-  "stamp": "20261221T230152Z"
+  "hash": "784a9b667f2ea883144a7d88e32936e0b9d372de",
+  "stamp": "20261222T212843Z"
  },
  "earnings-db-dec-2026@market-calendar": {
   "uid": "earnings-db-dec-2026@market-calendar",
@@ -1898,10 +1898,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "DB earnings",
-  "description": "Deutsche Bank AG\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.62 (1 analyst estimates)\nSame quarter last year $0.88 (reported 1/29/2026)\nMarket cap $59B\nDate can still move until the company confirms it.",
+  "description": "Deutsche Bank AG\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.62 (1 analyst estimates)\nSame quarter last year $0.88 (reported 1/29/2026)\nMarket cap $60B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/db/earnings",
-  "hash": "4eb5e36fbf5276b76f38fbf8557e8b7a1b30b042",
-  "stamp": "20261218T203205Z"
+  "hash": "98e8cceefef2ec9bc30301c0f6636b58a6661f9b",
+  "stamp": "20261222T212843Z"
  },
  "earnings-ddog-dec-2026@market-calendar": {
   "uid": "earnings-ddog-dec-2026@market-calendar",
@@ -1912,10 +1912,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "DDOG earnings",
-  "description": "Datadog, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.21 (11 analyst estimates)\nSame quarter last year $0.15 (reported 2/10/2026)\nMarket cap $73B\nDate can still move until the company confirms it.",
+  "description": "Datadog, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.21 (11 analyst estimates)\nSame quarter last year $0.15 (reported 2/10/2026)\nMarket cap $74B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ddog/earnings",
-  "hash": "db712d577669c44194b0790ac7b49599f0e5944b",
-  "stamp": "20261218T203205Z"
+  "hash": "672cd7b2a236cd10cd41980658b5d9f204deb56e",
+  "stamp": "20261222T212843Z"
  },
  "earnings-de-oct-2026@market-calendar": {
   "uid": "earnings-de-oct-2026@market-calendar",
@@ -1954,10 +1954,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "DHR earnings",
-  "description": "Danaher Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.49 (8 analyst estimates)\nSame quarter last year $2.23 (reported 1/28/2026)\nMarket cap $164B\nDate can still move until the company confirms it.",
+  "description": "Danaher Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.49 (8 analyst estimates)\nSame quarter last year $2.23 (reported 1/28/2026)\nMarket cap $168B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/dhr/earnings",
-  "hash": "f36beee8713dd699f834e6c2cd3a7ae5b194f65d",
-  "stamp": "20261221T230152Z"
+  "hash": "6acaf3d0fd09e686d22a00beaec6219cf5470eca",
+  "stamp": "20261222T212843Z"
  },
  "earnings-dis-dec-2026@market-calendar": {
   "uid": "earnings-dis-dec-2026@market-calendar",
@@ -1968,10 +1968,10 @@
   "start": "20270201",
   "end": "20270202",
   "summary": "DIS earnings",
-  "description": "Walt Disney Company (The)\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.06 (8 analyst estimates)\nSame quarter last year $1.63 (reported 2/02/2026)\nMarket cap $221B\nDate can still move until the company confirms it.",
+  "description": "Walt Disney Company (The)\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.06 (8 analyst estimates)\nSame quarter last year $1.63 (reported 2/02/2026)\nMarket cap $223B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/dis/earnings",
-  "hash": "efdc22d8461b3143ce864eff4bb295cce34974b1",
-  "stamp": "20261221T230152Z"
+  "hash": "4a1393676637648b12c14fc95f53383c60676e15",
+  "stamp": "20261222T212843Z"
  },
  "earnings-dis-sep-2026@market-calendar": {
   "uid": "earnings-dis-sep-2026@market-calendar",
@@ -2038,10 +2038,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "ELV earnings",
-  "description": "Elevance Health, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.10 (8 analyst estimates)\nSame quarter last year $3.33 (reported 1/28/2026)\nMarket cap $80B\nDate can still move until the company confirms it.",
+  "description": "Elevance Health, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.10 (8 analyst estimates)\nSame quarter last year $3.33 (reported 1/28/2026)\nMarket cap $82B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/elv/earnings",
-  "hash": "48b5aff5b6aa68fbe19ba34a65bd26174e02dbf1",
-  "stamp": "20261221T230152Z"
+  "hash": "9763176ef3eee77947786d351f196e8d4d5fe760",
+  "stamp": "20261222T212843Z"
  },
  "earnings-emr-dec-2026@market-calendar": {
   "uid": "earnings-emr-dec-2026@market-calendar",
@@ -2066,10 +2066,10 @@
   "start": "20270212",
   "end": "20270213",
   "summary": "ENB earnings",
-  "description": "Enbridge Inc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.59 (5 analyst estimates)\nSame quarter last year $0.63 (reported 2/13/2026)\nMarket cap $106B\nDate can still move until the company confirms it.",
+  "description": "Enbridge Inc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.59 (5 analyst estimates)\nSame quarter last year $0.63 (reported 2/13/2026)\nMarket cap $108B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/enb/earnings",
-  "hash": "91a33144c09f80f206f1737374dd5e6b0357c855",
-  "stamp": "20261221T230152Z"
+  "hash": "db253da3c46e507da6be800d75f5273731c82ce4",
+  "stamp": "20261222T212843Z"
  },
  "earnings-enb-sep-2026@market-calendar": {
   "uid": "earnings-enb-sep-2026@market-calendar",
@@ -2122,10 +2122,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "EQNR earnings",
-  "description": "Equinor ASA\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.72 (3 analyst estimates)\nSame quarter last year $0.81 (reported 2/04/2026)\nMarket cap $94B\nDate can still move until the company confirms it.",
+  "description": "Equinor ASA\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.72 (3 analyst estimates)\nSame quarter last year $0.81 (reported 2/04/2026)\nMarket cap $95B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/eqnr/earnings",
-  "hash": "c3c201998453a25c84f343cadb91ef8e0bbcfa33",
-  "stamp": "20261221T230152Z"
+  "hash": "4d44dc224922871eb1ed0ee816cf5af48a011229",
+  "stamp": "20261222T212843Z"
  },
  "earnings-etn-dec-2026@market-calendar": {
   "uid": "earnings-etn-dec-2026@market-calendar",
@@ -2136,10 +2136,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "ETN earnings",
-  "description": "Eaton Corporation, PLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.17 (10 analyst estimates)\nSame quarter last year $3.33 (reported 2/03/2026)\nMarket cap $130B\nDate can still move until the company confirms it.",
+  "description": "Eaton Corporation, PLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.17 (10 analyst estimates)\nSame quarter last year $3.33 (reported 2/03/2026)\nMarket cap $131B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/etn/earnings",
-  "hash": "f8a606434f4859351d7fbdcb36d7ffbba2a24d12",
-  "stamp": "20261221T230152Z"
+  "hash": "670d0413d82499fb9dea59d1ed80342b4491e8e3",
+  "stamp": "20261222T212843Z"
  },
  "earnings-ew-dec-2026@market-calendar": {
   "uid": "earnings-ew-dec-2026@market-calendar",
@@ -2164,10 +2164,10 @@
   "start": "20270119",
   "end": "20270120",
   "summary": "FAST earnings (before open)",
-  "description": "Fastenal Company\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $0.31 (6 analyst estimates)\nSame quarter last year $0.26 (reported 1/20/2026)\nMarket cap $60B\nDate can still move until the company confirms it.",
+  "description": "Fastenal Company\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $0.31 (6 analyst estimates)\nSame quarter last year $0.26 (reported 1/20/2026)\nMarket cap $59B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/fast/earnings",
-  "hash": "e3d59bfc1d75f908a7dc7a94aaef7088d57dc877",
-  "stamp": "20261221T230152Z"
+  "hash": "83c3bc2ac6ac1060d9cdeda122d37c4aa8d3040a",
+  "stamp": "20261222T212843Z"
  },
  "earnings-fcx-dec-2026@market-calendar": {
   "uid": "earnings-fcx-dec-2026@market-calendar",
@@ -2178,10 +2178,10 @@
   "start": "20270128",
   "end": "20270129",
   "summary": "FCX earnings",
-  "description": "Freeport-McMoran, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.89 (8 analyst estimates)\nSame quarter last year $0.47 (reported 1/22/2026)\nMarket cap $73B\nDate can still move until the company confirms it.",
+  "description": "Freeport-McMoran, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.89 (8 analyst estimates)\nSame quarter last year $0.47 (reported 1/22/2026)\nMarket cap $74B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/fcx/earnings",
-  "hash": "ae4a6f19fdfc4491076ac56c614eebb06de5250b",
-  "stamp": "20261221T230152Z"
+  "hash": "2151fb03cca10c189e480284b2b380e54c66d3f7",
+  "stamp": "20261222T212843Z"
  },
  "earnings-ftnt-dec-2026@market-calendar": {
   "uid": "earnings-ftnt-dec-2026@market-calendar",
@@ -2192,10 +2192,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "FTNT earnings",
-  "description": "Fortinet, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.84 (13 analyst estimates)\nSame quarter last year $0.71 (reported 2/05/2026)\nMarket cap $139B\nDate can still move until the company confirms it.",
+  "description": "Fortinet, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.84 (13 analyst estimates)\nSame quarter last year $0.71 (reported 2/05/2026)\nMarket cap $143B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ftnt/earnings",
-  "hash": "d7e179ddd80d861ce1f6fdaed6c6a29d7e0f08f6",
-  "stamp": "20261221T230152Z"
+  "hash": "2c500011a5c1ddfb40441ff0ecc5f7a1e79c3d94",
+  "stamp": "20261222T212843Z"
  },
  "earnings-gd-dec-2026@market-calendar": {
   "uid": "earnings-gd-dec-2026@market-calendar",
@@ -2206,10 +2206,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "GD earnings",
-  "description": "General Dynamics Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.52 (7 analyst estimates)\nSame quarter last year $4.17 (reported 1/28/2026)\nMarket cap $99B\nDate can still move until the company confirms it.",
+  "description": "General Dynamics Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.52 (7 analyst estimates)\nSame quarter last year $4.17 (reported 1/28/2026)\nMarket cap $101B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/gd/earnings",
-  "hash": "487fc8dc1a17bb0bcb389dde03f76facf6d8b826",
-  "stamp": "20261221T230152Z"
+  "hash": "b05ece5a6c5d0caff1248931dbb2df0034e6abb6",
+  "stamp": "20261222T212843Z"
  },
  "earnings-ge-dec-2026@market-calendar": {
   "uid": "earnings-ge-dec-2026@market-calendar",
@@ -2220,10 +2220,10 @@
   "start": "20270128",
   "end": "20270129",
   "summary": "GE earnings",
-  "description": "GE Aerospace\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.03 (6 analyst estimates)\nSame quarter last year $1.57 (reported 1/22/2026)\nMarket cap $351B\nDate can still move until the company confirms it.",
+  "description": "GE Aerospace\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.03 (6 analyst estimates)\nSame quarter last year $1.57 (reported 1/22/2026)\nMarket cap $361B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ge/earnings",
-  "hash": "204f4780df98d32b98ba02282d2ce07263fa256e",
-  "stamp": "20261221T230152Z"
+  "hash": "eced3e8b324e4221f906a74f00fefd95f0392683",
+  "stamp": "20261222T212843Z"
  },
  "earnings-gev-dec-2026@market-calendar": {
   "uid": "earnings-gev-dec-2026@market-calendar",
@@ -2234,10 +2234,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "GEV earnings",
-  "description": "GE Vernova Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $6.83 (8 analyst estimates)\nSame quarter last year $13.39 (reported 1/28/2026)\nMarket cap $216B\nDate can still move until the company confirms it.",
+  "description": "GE Vernova Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $6.83 (8 analyst estimates)\nSame quarter last year $13.39 (reported 1/28/2026)\nMarket cap $218B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/gev/earnings",
-  "hash": "788baa8786f2994e74ebcd862a2f6c8fcd4b90ba",
-  "stamp": "20261221T230152Z"
+  "hash": "6d6bbcf65f677fb53f55443e00a6d17217d114e7",
+  "stamp": "20261222T212843Z"
  },
  "earnings-gild-dec-2026@market-calendar": {
   "uid": "earnings-gild-dec-2026@market-calendar",
@@ -2248,10 +2248,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "GILD earnings",
-  "description": "Gilead Sciences, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.12 (7 analyst estimates)\nSame quarter last year $1.86 (reported 2/10/2026)\nMarket cap $194B\nDate can still move until the company confirms it.",
+  "description": "Gilead Sciences, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.12 (7 analyst estimates)\nSame quarter last year $1.86 (reported 2/10/2026)\nMarket cap $193B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/gild/earnings",
-  "hash": "90a0e44070aa6eb85a848835932f991e9f6416de",
-  "stamp": "20261221T230152Z"
+  "hash": "fc792cf1ce4b87a8e287d875f211dc9abb9954e2",
+  "stamp": "20261222T212843Z"
  },
  "earnings-glw-dec-2026@market-calendar": {
   "uid": "earnings-glw-dec-2026@market-calendar",
@@ -2262,10 +2262,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "GLW earnings",
-  "description": "Corning Incorporated\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.98 (5 analyst estimates)\nSame quarter last year $0.72 (reported 1/28/2026)\nMarket cap $96B\nDate can still move until the company confirms it.",
+  "description": "Corning Incorporated\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.98 (5 analyst estimates)\nSame quarter last year $0.72 (reported 1/28/2026)\nMarket cap $95B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/glw/earnings",
-  "hash": "6e04e9354d8b1719754de1fcae5cfca229ff2e03",
-  "stamp": "20261218T203205Z"
+  "hash": "11e0ab3bf59bae7b2da50c4e31c7d705ac36dc73",
+  "stamp": "20261222T212843Z"
  },
  "earnings-gm-dec-2026@market-calendar": {
   "uid": "earnings-gm-dec-2026@market-calendar",
@@ -2276,10 +2276,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "GM earnings (before open)",
-  "description": "General Motors Company\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $2.48 (8 analyst estimates)\nSame quarter last year $2.51 (reported 1/27/2026)\nMarket cap $72B\nDate can still move until the company confirms it.",
+  "description": "General Motors Company\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $2.48 (8 analyst estimates)\nSame quarter last year $2.51 (reported 1/27/2026)\nMarket cap $77B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/gm/earnings",
-  "hash": "907d1191c8914cc860de4082e92c30ced6cd09b6",
-  "stamp": "20261221T230152Z"
+  "hash": "b544dde7f271f7181d0f31b9212daee3ea55f1d0",
+  "stamp": "20261222T212843Z"
  },
  "earnings-goog-dec-2026@market-calendar": {
   "uid": "earnings-goog-dec-2026@market-calendar",
@@ -2290,10 +2290,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "GOOG earnings",
-  "description": "Alphabet Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.11 (14 analyst estimates)\nSame quarter last year $2.82 (reported 2/04/2026)\nMarket cap $3.5T\nDate can still move until the company confirms it.",
+  "description": "Alphabet Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.11 (14 analyst estimates)\nSame quarter last year $2.82 (reported 2/04/2026)\nMarket cap $3.6T\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/goog/earnings",
-  "hash": "43699c477784743f5e2a04b2bfc69766b7efe95a",
-  "stamp": "20261221T230152Z"
+  "hash": "42ddbfbc440774451915fe6a20aebc7f37dc3d8d",
+  "stamp": "20261222T212843Z"
  },
  "earnings-googl-dec-2026@market-calendar": {
   "uid": "earnings-googl-dec-2026@market-calendar",
@@ -2304,10 +2304,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "GOOGL earnings",
-  "description": "Alphabet Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.11 (14 analyst estimates)\nSame quarter last year $2.82 (reported 2/04/2026)\nMarket cap $3.5T\nDate can still move until the company confirms it.",
+  "description": "Alphabet Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.11 (14 analyst estimates)\nSame quarter last year $2.82 (reported 2/04/2026)\nMarket cap $3.6T\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/googl/earnings",
-  "hash": "f5dc6d7697ae0dbfaa1b18ba2bd47a32261e6b99",
-  "stamp": "20261221T230152Z"
+  "hash": "214942bf792428776abd2ea5b664158585a579ed",
+  "stamp": "20261222T212843Z"
  },
  "earnings-gs-dec-2026@market-calendar": {
   "uid": "earnings-gs-dec-2026@market-calendar",
@@ -2318,10 +2318,10 @@
   "start": "20270121",
   "end": "20270122",
   "summary": "GS earnings",
-  "description": "The Goldman Sachs Group, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $15.38 (8 analyst estimates)\nSame quarter last year $14.01 (reported 1/15/2026)\nMarket cap $237B\nDate can still move until the company confirms it.",
+  "description": "The Goldman Sachs Group, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $15.23 (8 analyst estimates)\nSame quarter last year $14.01 (reported 1/15/2026)\nMarket cap $237B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/gs/earnings",
-  "hash": "43729a24586f91f42095e131f10d45a1f5b03efb",
-  "stamp": "20261221T230152Z"
+  "hash": "cd6744011635f1a26cf7ba3db611aee8ba3585a6",
+  "stamp": "20261222T212843Z"
  },
  "earnings-gsk-dec-2026@market-calendar": {
   "uid": "earnings-gsk-dec-2026@market-calendar",
@@ -2332,10 +2332,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "GSK earnings",
-  "description": "GSK plc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.76 (5 analyst estimates)\nSame quarter last year $0.68 (reported 2/04/2026)\nMarket cap $9.7T\nDate can still move until the company confirms it.",
+  "description": "GSK plc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.76 (5 analyst estimates)\nSame quarter last year $0.68 (reported 2/04/2026)\nMarket cap $97B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/gsk/earnings",
-  "hash": "77d761592880d09601896fb6e49a5c49bda61b6b",
-  "stamp": "20261221T230152Z"
+  "hash": "16ca7da0ab51453a374f4a5419b8c69764476341",
+  "stamp": "20261222T212843Z"
  },
  "earnings-gww-dec-2026@market-calendar": {
   "uid": "earnings-gww-dec-2026@market-calendar",
@@ -2360,10 +2360,10 @@
   "start": "20270126",
   "end": "20270127",
   "summary": "HCA earnings",
-  "description": "HCA Healthcare, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $8.16 (9 analyst estimates)\nSame quarter last year $8.01 (reported 1/27/2026)\nMarket cap $102B\nDate can still move until the company confirms it.",
+  "description": "HCA Healthcare, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $8.16 (9 analyst estimates)\nSame quarter last year $8.01 (reported 1/27/2026)\nMarket cap $103B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/hca/earnings",
-  "hash": "b1ac4705f1590ded0dae857d47c06e2d82ca5e68",
-  "stamp": "20261221T230152Z"
+  "hash": "f1326679d845620d49fc5b6cc22ab11d738da7c3",
+  "stamp": "20261222T212843Z"
  },
  "earnings-hd-oct-2026@market-calendar": {
   "uid": "earnings-hd-oct-2026@market-calendar",
@@ -2416,10 +2416,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "HON earnings",
-  "description": "Honeywell International Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.47 (3 analyst estimates)\nSame quarter last year $5.18 (reported 1/29/2026)\nMarket cap $72B\nDate can still move until the company confirms it.",
+  "description": "Honeywell International Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.47 (3 analyst estimates)\nSame quarter last year $5.18 (reported 1/29/2026)\nMarket cap $73B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/hon/earnings",
-  "hash": "5878ba8df4022ac7b4deaecc490d840492d32a5c",
-  "stamp": "20261221T230152Z"
+  "hash": "56d75a2ad20c143ae5eb81482350c947347e195b",
+  "stamp": "20261222T212843Z"
  },
  "earnings-hona-dec-2026@market-calendar": {
   "uid": "earnings-hona-dec-2026@market-calendar",
@@ -2444,10 +2444,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "HOOD earnings",
-  "description": "Robinhood Markets, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.48 (5 analyst estimates)\nSame quarter last year $0.66 (reported 2/10/2026)\nMarket cap $66B\nDate can still move until the company confirms it.",
+  "description": "Robinhood Markets, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.48 (5 analyst estimates)\nSame quarter last year $0.66 (reported 2/10/2026)\nMarket cap $68B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/hood/earnings",
-  "hash": "127d703ed8f6755273d6bfa9f44b024211867b59",
-  "stamp": "20261221T230152Z"
+  "hash": "cb42c399d146a2f0578fcfc37c2bf3c4e77a54a3",
+  "stamp": "20261222T212843Z"
  },
  "earnings-hpe-oct-2026@market-calendar": {
   "uid": "earnings-hpe-oct-2026@market-calendar",
@@ -2472,10 +2472,10 @@
   "start": "20270210",
   "end": "20270211",
   "summary": "HUM earnings",
-  "description": "Humana Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast ($7.51) (10 analyst estimates)\nSame quarter last year ($3.96) (reported 2/11/2026)\nMarket cap $52B\nDate can still move until the company confirms it.",
+  "description": "Humana Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast ($7.51) (10 analyst estimates)\nSame quarter last year ($3.96) (reported 2/11/2026)\nMarket cap $53B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/hum/earnings",
-  "hash": "af304ae9d950016e105ff61fdee47232a0bd57d4",
-  "stamp": "20261218T203205Z"
+  "hash": "b388a0a40e255d252847b036625b89b9e79a43c3",
+  "stamp": "20261222T212843Z"
  },
  "earnings-hum-sep-2026@market-calendar": {
   "uid": "earnings-hum-sep-2026@market-calendar",
@@ -2500,10 +2500,10 @@
   "start": "20270211",
   "end": "20270212",
   "summary": "HWM earnings",
-  "description": "Howmet Aerospace Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.52 (6 analyst estimates)\nSame quarter last year $1.05 (reported 2/12/2026)\nMarket cap $96B\nDate can still move until the company confirms it.",
+  "description": "Howmet Aerospace Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.52 (6 analyst estimates)\nSame quarter last year $1.05 (reported 2/12/2026)\nMarket cap $98B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/hwm/earnings",
-  "hash": "19ae1604ab1d0b5e88ba6e7e0c845aaa1f6782cd",
-  "stamp": "20261221T115047Z"
+  "hash": "0ec6f5a7004e12c0d66289c21dfd75cf6f2cb002",
+  "stamp": "20261222T212843Z"
  },
  "earnings-ibm-dec-2026@market-calendar": {
   "uid": "earnings-ibm-dec-2026@market-calendar",
@@ -2514,10 +2514,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "IBM earnings",
-  "description": "International Business Machines Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.63 (8 analyst estimates)\nSame quarter last year $4.52 (reported 1/28/2026)\nMarket cap $261B\nDate can still move until the company confirms it.",
+  "description": "International Business Machines Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.63 (8 analyst estimates)\nSame quarter last year $4.52 (reported 1/28/2026)\nMarket cap $266B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ibm/earnings",
-  "hash": "612a63f106c2b2ed538cb8b6a3a256d75bed128e",
-  "stamp": "20261221T230152Z"
+  "hash": "9ef3656b1e9dc1c191030c18b7dc7a7bedfcac34",
+  "stamp": "20261222T212843Z"
  },
  "earnings-ibn-dec-2026@market-calendar": {
   "uid": "earnings-ibn-dec-2026@market-calendar",
@@ -2528,10 +2528,10 @@
   "start": "20270115",
   "end": "20270116",
   "summary": "IBN earnings",
-  "description": "ICICI Bank Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.44 (2 analyst estimates)\nSame quarter last year $0.35 (reported 1/19/2026)\nMarket cap $132B\nDate can still move until the company confirms it.",
+  "description": "ICICI Bank Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.44 (2 analyst estimates)\nSame quarter last year $0.35 (reported 1/19/2026)\nMarket cap $131B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ibn/earnings",
-  "hash": "47c20ebeec7539b8b67414855784d6a683e8bb2d",
-  "stamp": "20261221T230152Z"
+  "hash": "39819b59f9bd5e4b5221f917579f0d3c8898f4bc",
+  "stamp": "20261222T212843Z"
  },
  "earnings-ice-dec-2026@market-calendar": {
   "uid": "earnings-ice-dec-2026@market-calendar",
@@ -2556,10 +2556,10 @@
   "start": "20270201",
   "end": "20270202",
   "summary": "IDXX earnings",
-  "description": "IDEXX Laboratories, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.30 (6 analyst estimates)\nSame quarter last year $3.08 (reported 2/02/2026)\nMarket cap $56B\nDate can still move until the company confirms it.",
+  "description": "IDEXX Laboratories, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.30 (6 analyst estimates)\nSame quarter last year $3.08 (reported 2/02/2026)\nMarket cap $57B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/idxx/earnings",
-  "hash": "f99ed1f607254a840470d9a695beac346d255e4f",
-  "stamp": "20261218T203205Z"
+  "hash": "9b06f9acdce9cff30ea07a970f8050bc1c14fb6f",
+  "stamp": "20261222T212843Z"
  },
  "earnings-imo-dec-2026@market-calendar": {
   "uid": "earnings-imo-dec-2026@market-calendar",
@@ -2570,10 +2570,10 @@
   "start": "20270129",
   "end": "20270130",
   "summary": "IMO earnings",
-  "description": "Imperial Oil Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.22 (2 analyst estimates)\nSame quarter last year $1.41 (reported 1/30/2026)\nMarket cap $54B\nDate can still move until the company confirms it.",
+  "description": "Imperial Oil Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.22 (2 analyst estimates)\nSame quarter last year $1.41 (reported 1/30/2026)\nMarket cap $55B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/imo/earnings",
-  "hash": "84e5e0e326d8a2660341c19b7bce48c9f1853fa2",
-  "stamp": "20261221T230152Z"
+  "hash": "0bc40c95343726ae7cf6c2159e70d2bce3f6149a",
+  "stamp": "20261222T212843Z"
  },
  "earnings-ing-dec-2026@market-calendar": {
   "uid": "earnings-ing-dec-2026@market-calendar",
@@ -2584,10 +2584,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "ING earnings",
-  "description": "ING Group, N.V.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.67 (1 analyst estimates)\nSame quarter last year $0.56 (reported 1/29/2026)\nMarket cap $82B\nDate can still move until the company confirms it.",
+  "description": "ING Group, N.V.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.67 (1 analyst estimates)\nSame quarter last year $0.56 (reported 1/29/2026)\nMarket cap $83B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ing/earnings",
-  "hash": "dcf55209c10f688a0e6f543e236eaec2890183e9",
-  "stamp": "20261221T230152Z"
+  "hash": "d00dfc3146d4275d3fd581e283085cca6c1ab384",
+  "stamp": "20261222T212843Z"
  },
  "earnings-intc-dec-2026@market-calendar": {
   "uid": "earnings-intc-dec-2026@market-calendar",
@@ -2598,10 +2598,10 @@
   "start": "20270128",
   "end": "20270129",
   "summary": "INTC earnings",
-  "description": "Intel Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.15 (13 analyst estimates)\nSame quarter last year $0.04 (reported 1/22/2026)\nMarket cap $313B\nDate can still move until the company confirms it.",
+  "description": "Intel Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.15 (13 analyst estimates)\nSame quarter last year $0.04 (reported 1/22/2026)\nMarket cap $315B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/intc/earnings",
-  "hash": "0b0dde9ce65f49e7a0a7f00a4276cafe84c12db7",
-  "stamp": "20261221T230152Z"
+  "hash": "fe8a1ce8b545f4943c8502a97a6a985b8fff68b7",
+  "stamp": "20261222T212843Z"
  },
  "earnings-intu-oct-2026@market-calendar": {
   "uid": "earnings-intu-oct-2026@market-calendar",
@@ -2626,10 +2626,10 @@
   "start": "20270128",
   "end": "20270129",
   "summary": "ISRG earnings",
-  "description": "Intuitive Surgical, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.47 (8 analyst estimates)\nSame quarter last year $2.10 (reported 1/22/2026)\nMarket cap $145B\nDate can still move until the company confirms it.",
+  "description": "Intuitive Surgical, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.47 (8 analyst estimates)\nSame quarter last year $2.10 (reported 1/22/2026)\nMarket cap $149B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/isrg/earnings",
-  "hash": "82e32bede0a03e655a17ea3ddcc99a0222367db8",
-  "stamp": "20261221T230152Z"
+  "hash": "4ea7296d9eea0828ee03ae20266df7c0f5550265",
+  "stamp": "20261222T212843Z"
  },
  "earnings-itub-dec-2026@market-calendar": {
   "uid": "earnings-itub-dec-2026@market-calendar",
@@ -2640,10 +2640,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "ITUB earnings",
-  "description": "Itau Unibanco Banco Holding SA\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.21 (3 analyst estimates)\nSame quarter last year $0.17 (reported 2/04/2026)\nMarket cap $74B\nDate can still move until the company confirms it.",
+  "description": "Itau Unibanco Banco Holding SA\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.21 (3 analyst estimates)\nSame quarter last year $0.17 (reported 2/04/2026)\nMarket cap $76B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/itub/earnings",
-  "hash": "b39cac696569250479fe6348f30a062712a5272e",
-  "stamp": "20261218T203205Z"
+  "hash": "a715d3a6bd4bdabe2b8b59f2c8f797ed475c802a",
+  "stamp": "20261222T212843Z"
  },
  "earnings-itw-dec-2026@market-calendar": {
   "uid": "earnings-itw-dec-2026@market-calendar",
@@ -2696,10 +2696,10 @@
   "start": "20270114",
   "end": "20270115",
   "summary": "JPM earnings (before open)",
-  "description": "J P Morgan Chase & Co\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $5.91 (6 analyst estimates)\nSame quarter last year $5.23 (reported 1/13/2026)\nMarket cap $808B\nDate can still move until the company confirms it.",
+  "description": "J P Morgan Chase & Co\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $5.92 (6 analyst estimates)\nSame quarter last year $5.23 (reported 1/13/2026)\nMarket cap $812B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/jpm/earnings",
-  "hash": "4f7013cb8b5a4fd2e35269b7eb775f2a0b7bf066",
-  "stamp": "20261221T230152Z"
+  "hash": "e1d82574bade0d77402e9314655bd0397bff7f82",
+  "stamp": "20261222T212843Z"
  },
  "earnings-kkr-dec-2026@market-calendar": {
   "uid": "earnings-kkr-dec-2026@market-calendar",
@@ -2710,10 +2710,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "KKR earnings",
-  "description": "KKR & Co. Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.31 (6 analyst estimates)\nSame quarter last year $0.96 (reported 2/05/2026)\nMarket cap $82B\nDate can still move until the company confirms it.",
+  "description": "KKR & Co. Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.31 (6 analyst estimates)\nSame quarter last year $0.96 (reported 2/05/2026)\nMarket cap $84B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/kkr/earnings",
-  "hash": "3baa658d7c260e9c635274efebee872082891317",
-  "stamp": "20261221T230152Z"
+  "hash": "b2abb75739fa896e2e4152c9d93d2a1313e5c1b1",
+  "stamp": "20261222T212843Z"
  },
  "earnings-kkr-sep-2026@market-calendar": {
   "uid": "earnings-kkr-sep-2026@market-calendar",
@@ -2738,10 +2738,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "KLAC earnings",
-  "description": "KLA Corporation \nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.44 (7 analyst estimates)\nSame quarter last year $0.89 (reported 1/29/2026)\nMarket cap $199B\nDate can still move until the company confirms it.",
+  "description": "KLA Corporation \nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.44 (7 analyst estimates)\nSame quarter last year $0.89 (reported 1/29/2026)\nMarket cap $192B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/klac/earnings",
-  "hash": "a895317e224fa4d3024dfb0d9398adbe46065f0d",
-  "stamp": "20261221T230152Z"
+  "hash": "14883b60c457f08f1628cab593f55aabaee5d11d",
+  "stamp": "20261222T212843Z"
  },
  "earnings-kmb-dec-2026@market-calendar": {
   "uid": "earnings-kmb-dec-2026@market-calendar",
@@ -2780,10 +2780,24 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "KO earnings",
-  "description": "Coca-Cola Company (The)\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.60 (8 analyst estimates)\nSame quarter last year $0.58 (reported 2/10/2026)\nMarket cap $402B\nDate can still move until the company confirms it.",
+  "description": "Coca-Cola Company (The)\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.60 (8 analyst estimates)\nSame quarter last year $0.58 (reported 2/10/2026)\nMarket cap $399B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ko/earnings",
-  "hash": "2f00739318778d0db5b807810cf95b8479a48ec3",
-  "stamp": "20261221T230152Z"
+  "hash": "b586fe6ab498b7e7761b30d25583ef0309f7d64a",
+  "stamp": "20261222T212843Z"
+ },
+ "earnings-lhx-dec-2026@market-calendar": {
+  "uid": "earnings-lhx-dec-2026@market-calendar",
+  "source": "earnings",
+  "feed": "earnings",
+  "allday": true,
+  "day": "2027-02-04",
+  "start": "20270204",
+  "end": "20270205",
+  "summary": "LHX earnings",
+  "description": "L3Harris Technologies, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.20 (7 analyst estimates)\nSame quarter last year $2.86 (reported 1/29/2026)\nMarket cap $51B\nDate can still move until the company confirms it.",
+  "url": "https://www.nasdaq.com/market-activity/stocks/lhx/earnings",
+  "hash": "9a78eee98528de6a58cfe6998488c19f21181341",
+  "stamp": "20261222T212843Z"
  },
  "earnings-lin-dec-2026@market-calendar": {
   "uid": "earnings-lin-dec-2026@market-calendar",
@@ -2794,10 +2808,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "LIN earnings",
-  "description": "Linde plc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.50 (6 analyst estimates)\nSame quarter last year $4.20 (reported 2/05/2026)\nMarket cap $227B\nDate can still move until the company confirms it.",
+  "description": "Linde plc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.50 (6 analyst estimates)\nSame quarter last year $4.20 (reported 2/05/2026)\nMarket cap $230B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/lin/earnings",
-  "hash": "d45f2fa04f39a45151c3c5d3e31200dc1d727358",
-  "stamp": "20261221T230152Z"
+  "hash": "36a45e97a0b4b254651c350a893063a079df897e",
+  "stamp": "20261222T212843Z"
  },
  "earnings-lite-dec-2026@market-calendar": {
   "uid": "earnings-lite-dec-2026@market-calendar",
@@ -2808,10 +2822,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "LITE earnings",
-  "description": "Lumentum Holdings Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.86 (7 analyst estimates)\nSame quarter last year $1.24 (reported 2/03/2026)\nMarket cap $63B\nDate can still move until the company confirms it.",
+  "description": "Lumentum Holdings Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.86 (7 analyst estimates)\nSame quarter last year $1.24 (reported 2/03/2026)\nMarket cap $62B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/lite/earnings",
-  "hash": "586001c906bc0d463d3a8cb93aedef4a12939246",
-  "stamp": "20261218T203205Z"
+  "hash": "c04f1fd1618c41459b65c9993ebd05bb7d9645ea",
+  "stamp": "20261222T212843Z"
  },
  "earnings-lly-dec-2026@market-calendar": {
   "uid": "earnings-lly-dec-2026@market-calendar",
@@ -2836,10 +2850,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "LMT earnings",
-  "description": "Lockheed Martin Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $8.40 (6 analyst estimates)\nSame quarter last year $7.43 (reported 1/29/2026)\nMarket cap $139B\nDate can still move until the company confirms it.",
+  "description": "Lockheed Martin Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $8.40 (6 analyst estimates)\nSame quarter last year $7.43 (reported 1/29/2026)\nMarket cap $141B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/lmt/earnings",
-  "hash": "614428f8cecb43f69c1cf384624267c673369e78",
-  "stamp": "20261221T230152Z"
+  "hash": "e2562fbd67cf580c78f26f6805963000dd460594",
+  "stamp": "20261222T212843Z"
  },
  "earnings-low-oct-2026@market-calendar": {
   "uid": "earnings-low-oct-2026@market-calendar",
@@ -2864,10 +2878,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "LRCX earnings",
-  "description": "Lam Research Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.34 (9 analyst estimates)\nSame quarter last year $1.27 (reported 1/28/2026)\nMarket cap $246B\nDate can still move until the company confirms it.",
+  "description": "Lam Research Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.34 (9 analyst estimates)\nSame quarter last year $1.27 (reported 1/28/2026)\nMarket cap $239B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/lrcx/earnings",
-  "hash": "e52f85ea942748fcf2c1c27e63a634c5083ded64",
-  "stamp": "20261221T230152Z"
+  "hash": "548a9e75e41c1e13c442d2a88e6f899319b338fc",
+  "stamp": "20261222T212843Z"
  },
  "earnings-lyg-dec-2026@market-calendar": {
   "uid": "earnings-lyg-dec-2026@market-calendar",
@@ -2892,10 +2906,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "MA earnings",
-  "description": "Mastercard Incorporated\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $5.09 (13 analyst estimates)\nSame quarter last year $4.76 (reported 1/29/2026)\nMarket cap $570B\nDate can still move until the company confirms it.",
+  "description": "Mastercard Incorporated\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $5.09 (13 analyst estimates)\nSame quarter last year $4.76 (reported 1/29/2026)\nMarket cap $574B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ma/earnings",
-  "hash": "50d3d7fd1876e47133a03f3d7312b8249c95010b",
-  "stamp": "20261221T230152Z"
+  "hash": "948d3ce7bddc46578e1da25c411216439c6a8ccb",
+  "stamp": "20261222T212843Z"
  },
  "earnings-mar-dec-2026@market-calendar": {
   "uid": "earnings-mar-dec-2026@market-calendar",
@@ -2906,10 +2920,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "MAR earnings",
-  "description": "Marriott International\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.24 (8 analyst estimates)\nSame quarter last year $2.58 (reported 2/10/2026)\nMarket cap $104B\nDate can still move until the company confirms it.",
+  "description": "Marriott International\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.24 (8 analyst estimates)\nSame quarter last year $2.58 (reported 2/10/2026)\nMarket cap $103B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/mar/earnings",
-  "hash": "fc939100158b13d8f61614a47177a42801fb99a7",
-  "stamp": "20261221T230152Z"
+  "hash": "c42e17ca4da94f8ab744ec45cdd621502d5c7b47",
+  "stamp": "20261222T212843Z"
  },
  "earnings-mcd-dec-2026@market-calendar": {
   "uid": "earnings-mcd-dec-2026@market-calendar",
@@ -2920,10 +2934,10 @@
   "start": "20270210",
   "end": "20270211",
   "summary": "MCD earnings",
-  "description": "McDonald's Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.17 (10 analyst estimates)\nSame quarter last year $3.12 (reported 2/11/2026)\nMarket cap $199B\nDate can still move until the company confirms it.",
+  "description": "McDonald's Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.18 (11 analyst estimates)\nSame quarter last year $3.12 (reported 2/11/2026)\nMarket cap $199B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/mcd/earnings",
-  "hash": "d0c70c314fd9fbc871e9331fba06a0c8d14baac1",
-  "stamp": "20261221T230152Z"
+  "hash": "ef209579fd1f2385a1acb76479e931b32e7ac99a",
+  "stamp": "20261222T212843Z"
  },
  "earnings-mck-dec-2026@market-calendar": {
   "uid": "earnings-mck-dec-2026@market-calendar",
@@ -2948,10 +2962,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "MDLZ earnings",
-  "description": "Mondelez International, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.88 (7 analyst estimates)\nSame quarter last year $0.72 (reported 2/03/2026)\nMarket cap $80B\nDate can still move until the company confirms it.",
+  "description": "Mondelez International, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.88 (7 analyst estimates)\nSame quarter last year $0.72 (reported 2/03/2026)\nMarket cap $79B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/mdlz/earnings",
-  "hash": "88cc30b036abad8fb5a2156d5181ddd3f48b68d6",
-  "stamp": "20261221T230152Z"
+  "hash": "8de995031fb044ae5154cf2973edfc3f49724a47",
+  "stamp": "20261222T212843Z"
  },
  "earnings-mdt-oct-2026@market-calendar": {
   "uid": "earnings-mdt-oct-2026@market-calendar",
@@ -2976,10 +2990,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "MET earnings",
-  "description": "MetLife, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.63 (7 analyst estimates)\nSame quarter last year $2.58 (reported 2/04/2026)\nMarket cap $56B\nDate can still move until the company confirms it.",
+  "description": "MetLife, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.63 (7 analyst estimates)\nSame quarter last year $2.58 (reported 2/04/2026)\nMarket cap $57B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/met/earnings",
-  "hash": "668479881e230086e034c25e0fc1d18bbb055158",
-  "stamp": "20261218T203205Z"
+  "hash": "11a29c712cc74646bd7591d1e3a3aa9d1ab0ecad",
+  "stamp": "20261222T212843Z"
  },
  "earnings-meta-dec-2026@market-calendar": {
   "uid": "earnings-meta-dec-2026@market-calendar",
@@ -3004,10 +3018,10 @@
   "start": "20270210",
   "end": "20270211",
   "summary": "MFC earnings",
-  "description": "Manulife Financial Corp\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.82 (2 analyst estimates)\nSame quarter last year $0.80 (reported 2/11/2026)\nMarket cap $66B\nDate can still move until the company confirms it.",
+  "description": "Manulife Financial Corp\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.82 (2 analyst estimates)\nSame quarter last year $0.80 (reported 2/11/2026)\nMarket cap $67B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/mfc/earnings",
-  "hash": "b83f5bfaaee22a91c7ba8ef647fb17022a6af681",
-  "stamp": "20261218T203205Z"
+  "hash": "226bdb01e317df513a4889cb3f3ed9cd2ff4031b",
+  "stamp": "20261222T212843Z"
  },
  "earnings-mfg-dec-2026@market-calendar": {
   "uid": "earnings-mfg-dec-2026@market-calendar",
@@ -3018,10 +3032,10 @@
   "start": "20270201",
   "end": "20270202",
   "summary": "MFG earnings",
-  "description": "Mizuho Financial Group, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nSame quarter last year $0.16 (reported 2/02/2026)\nMarket cap $114B\nDate can still move until the company confirms it.",
+  "description": "Mizuho Financial Group, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nSame quarter last year $0.16 (reported 2/02/2026)\nMarket cap $117B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/mfg/earnings",
-  "hash": "ae5c5c3213d79566a527e9daa3b61601f9d4066e",
-  "stamp": "20261221T230152Z"
+  "hash": "8bdc98ef0285b0ff8f261b49890f2d88defa263f",
+  "stamp": "20261222T212843Z"
  },
  "earnings-mfg-sep-2026@market-calendar": {
   "uid": "earnings-mfg-sep-2026@market-calendar",
@@ -3060,10 +3074,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "MO earnings",
-  "description": "Altria Group\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.40 (6 analyst estimates)\nSame quarter last year $1.30 (reported 1/29/2026)\nMarket cap $127B\nDate can still move until the company confirms it.",
+  "description": "Altria Group\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.40 (6 analyst estimates)\nSame quarter last year $1.30 (reported 1/29/2026)\nMarket cap $126B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/mo/earnings",
-  "hash": "5c8112ba9f3c45dd0b3fcacb7a6ff31db7e12739",
-  "stamp": "20261221T230152Z"
+  "hash": "0d5ed4eb35170cb2fc06527fca1dbb930ec636eb",
+  "stamp": "20261222T212843Z"
  },
  "earnings-mpc-dec-2026@market-calendar": {
   "uid": "earnings-mpc-dec-2026@market-calendar",
@@ -3074,10 +3088,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "MPC earnings (before open)",
-  "description": "Marathon Petroleum Corporation\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $19.62 (5 analyst estimates)\nSame quarter last year $4.07 (reported 2/03/2026)\nMarket cap $98B\nDate can still move until the company confirms it.",
+  "description": "Marathon Petroleum Corporation\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $19.62 (5 analyst estimates)\nSame quarter last year $4.07 (reported 2/03/2026)\nMarket cap $99B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/mpc/earnings",
-  "hash": "5137af52ff28d404215e509831cbd6b05edea809",
-  "stamp": "20261221T230152Z"
+  "hash": "4437c377e4b2c6092a272c79298f215e2c053143",
+  "stamp": "20261222T212843Z"
  },
  "earnings-mplx-dec-2026@market-calendar": {
   "uid": "earnings-mplx-dec-2026@market-calendar",
@@ -3088,10 +3102,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "MPLX earnings (before open)",
-  "description": "MPLX LP\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $1.17 (6 analyst estimates)\nSame quarter last year $1.17 (reported 2/03/2026)\nMarket cap $58B\nDate can still move until the company confirms it.",
+  "description": "MPLX LP\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $1.17 (6 analyst estimates)\nSame quarter last year $1.17 (reported 2/03/2026)\nMarket cap $59B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/mplx/earnings",
-  "hash": "bd4a0c49e91ab34316078b6dfa6e0f64b9f43c72",
-  "stamp": "20261221T230152Z"
+  "hash": "f352bf35ca9fe9ed0365344878e0774564d82a56",
+  "stamp": "20261222T212843Z"
  },
  "earnings-mpwr-dec-2026@market-calendar": {
   "uid": "earnings-mpwr-dec-2026@market-calendar",
@@ -3130,10 +3144,10 @@
   "start": "20270212",
   "end": "20270213",
   "summary": "MRNA earnings",
-  "description": "Moderna, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast ($2.39) (8 analyst estimates)\nSame quarter last year ($2.11) (reported 2/13/2026)\nMarket cap $97B\nDate can still move until the company confirms it.",
+  "description": "Moderna, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast ($2.39) (8 analyst estimates)\nSame quarter last year ($2.11) (reported 2/13/2026)\nMarket cap $99B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/mrna/earnings",
-  "hash": "8a068d797d22b39a6d1e2e2122e90c78bb7d57ec",
-  "stamp": "20261221T230152Z"
+  "hash": "1f059c57303504ee45a6d8378db34e280544432d",
+  "stamp": "20261222T212843Z"
  },
  "earnings-mrna-sep-2026@market-calendar": {
   "uid": "earnings-mrna-sep-2026@market-calendar",
@@ -3186,10 +3200,10 @@
   "start": "20270121",
   "end": "20270122",
   "summary": "MS earnings",
-  "description": "Morgan Stanley\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.91 (7 analyst estimates)\nSame quarter last year $2.68 (reported 1/15/2026)\nMarket cap $263B\nDate can still move until the company confirms it.",
+  "description": "Morgan Stanley\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.80 (7 analyst estimates)\nSame quarter last year $2.68 (reported 1/15/2026)\nMarket cap $264B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ms/earnings",
-  "hash": "f3a3c977ab16e35021d8e15001cf65f792f5801a",
-  "stamp": "20261218T203205Z"
+  "hash": "8914d418e6eade3364587ea458a4c2eb8cf7702b",
+  "stamp": "20261222T212843Z"
  },
  "earnings-msft-dec-2026@market-calendar": {
   "uid": "earnings-msft-dec-2026@market-calendar",
@@ -3214,10 +3228,10 @@
   "start": "20270210",
   "end": "20270211",
   "summary": "MSI earnings",
-  "description": "Motorola Solutions, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $5.05 (6 analyst estimates)\nSame quarter last year $4.11 (reported 2/11/2026)\nMarket cap $92B\nDate can still move until the company confirms it.",
+  "description": "Motorola Solutions, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $5.05 (6 analyst estimates)\nSame quarter last year $4.11 (reported 2/11/2026)\nMarket cap $93B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/msi/earnings",
-  "hash": "acaedee575f487255ebd4b4abdb463aa79422a8d",
-  "stamp": "20261221T230152Z"
+  "hash": "c9b9a6278d932a12375ae79fbe63e97711c9f340",
+  "stamp": "20261222T212843Z"
  },
  "earnings-mu-nov-2026@market-calendar": {
   "uid": "earnings-mu-nov-2026@market-calendar",
@@ -3228,10 +3242,10 @@
   "start": "20261217",
   "end": "20261218",
   "summary": "MU earnings",
-  "description": "Micron Technology, Inc.\nTime of day not announced\nFiscal quarter ending Nov/2026\nEPS forecast $38.23 (8 analyst estimates)\nMarket cap $913B\nDate can still move until the company confirms it.",
+  "description": "Micron Technology, Inc.\nTime of day not announced\nFiscal quarter ending Nov/2026\nEPS forecast $38.23 (8 analyst estimates)\nMarket cap $905B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/mu/earnings",
-  "hash": "ec2f191a90aa02bb1e173e2c004e2f5e5b4ed186",
-  "stamp": "20261221T230152Z"
+  "hash": "e55b1b5f04ef325ca630a6376a405910dd34bbc7",
+  "stamp": "20261222T212843Z"
  },
  "earnings-mufg-dec-2026@market-calendar": {
   "uid": "earnings-mufg-dec-2026@market-calendar",
@@ -3242,10 +3256,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "MUFG earnings",
-  "description": "Mitsubishi UFJ Financial Group Inc\nTime of day not announced\nFiscal quarter ending Dec/2026\nSame quarter last year $0.32 (reported 2/04/2026)\nMarket cap $211B\nDate can still move until the company confirms it.",
+  "description": "Mitsubishi UFJ Financial Group Inc\nTime of day not announced\nFiscal quarter ending Dec/2026\nSame quarter last year $0.32 (reported 2/04/2026)\nMarket cap $213B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/mufg/earnings",
-  "hash": "47de3b0c6d77c9c533fc7188433c72e45f48b688",
-  "stamp": "20261218T203205Z"
+  "hash": "77425cd5913a4f377b7c54c5356f3e3b1f6c001f",
+  "stamp": "20261222T212843Z"
  },
  "earnings-mufg-sep-2026@market-calendar": {
   "uid": "earnings-mufg-sep-2026@market-calendar",
@@ -3284,10 +3298,10 @@
   "start": "20270126",
   "end": "20270127",
   "summary": "NEE earnings",
-  "description": "NextEra Energy, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.59 (5 analyst estimates)\nSame quarter last year $0.54 (reported 1/27/2026)\nMarket cap $172B\nDate can still move until the company confirms it.",
+  "description": "NextEra Energy, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.55 (5 analyst estimates)\nSame quarter last year $0.54 (reported 1/27/2026)\nMarket cap $172B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/nee/earnings",
-  "hash": "8e05574aeb922cebd3cccf39e705760d332fe8ec",
-  "stamp": "20261221T230152Z"
+  "hash": "4722cc7dd64cc6ea7e66305750363cf8441a9a57",
+  "stamp": "20261222T212843Z"
  },
  "earnings-net-dec-2026@market-calendar": {
   "uid": "earnings-net-dec-2026@market-calendar",
@@ -3298,10 +3312,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "NET earnings",
-  "description": "Cloudflare, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.13 (8 analyst estimates)\nSame quarter last year ($0.07) (reported 2/10/2026)\nMarket cap $134B\nDate can still move until the company confirms it.",
+  "description": "Cloudflare, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.13 (8 analyst estimates)\nSame quarter last year ($0.07) (reported 2/10/2026)\nMarket cap $143B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/net/earnings",
-  "hash": "54b1be26d52b709175aaf71ca4626f10b2660e7a",
-  "stamp": "20261221T230152Z"
+  "hash": "e00d6b58aab7fede935496e6b839e94843762d2c",
+  "stamp": "20261222T212843Z"
  },
  "earnings-nflx-dec-2026@market-calendar": {
   "uid": "earnings-nflx-dec-2026@market-calendar",
@@ -3312,10 +3326,10 @@
   "start": "20270121",
   "end": "20270122",
   "summary": "NFLX earnings (after close)",
-  "description": "Netflix, Inc.\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $0.67 (12 analyst estimates)\nSame quarter last year $0.56 (reported 1/20/2026)\nMarket cap $253B\nDate can still move until the company confirms it.",
+  "description": "Netflix, Inc.\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $0.67 (12 analyst estimates)\nSame quarter last year $0.56 (reported 1/20/2026)\nMarket cap $259B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/nflx/earnings",
-  "hash": "4cadcb3eaa5a008184d2b754a1af14b089e17593",
-  "stamp": "20261221T230152Z"
+  "hash": "e01de42452fd4f5115a64103fdda95adcb8bdf71",
+  "stamp": "20261222T212843Z"
  },
  "earnings-noc-dec-2026@market-calendar": {
   "uid": "earnings-noc-dec-2026@market-calendar",
@@ -3326,10 +3340,10 @@
   "start": "20270126",
   "end": "20270127",
   "summary": "NOC earnings (before open)",
-  "description": "Northrop Grumman Corporation\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $7.97 (5 analyst estimates)\nSame quarter last year $7.23 (reported 1/27/2026)\nMarket cap $80B\nDate can still move until the company confirms it.",
+  "description": "Northrop Grumman Corporation\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $7.97 (5 analyst estimates)\nSame quarter last year $7.23 (reported 1/27/2026)\nMarket cap $81B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/noc/earnings",
-  "hash": "4f8bb79dba28badd4a5f4e552b064719b25bf6c2",
-  "stamp": "20261221T230152Z"
+  "hash": "6a3cdad46b2077400356eb1921d2cca8fdb3dcd9",
+  "stamp": "20261222T212843Z"
  },
  "earnings-now-dec-2026@market-calendar": {
   "uid": "earnings-now-dec-2026@market-calendar",
@@ -3340,10 +3354,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "NOW earnings",
-  "description": "ServiceNow, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.62 (14 analyst estimates)\nSame quarter last year $0.52 (reported 1/28/2026)\nMarket cap $83B\nDate can still move until the company confirms it.",
+  "description": "ServiceNow, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.62 (14 analyst estimates)\nSame quarter last year $0.52 (reported 1/28/2026)\nMarket cap $82B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/now/earnings",
-  "hash": "6d28d399c1579718d17934351cd426689b804afc",
-  "stamp": "20261221T230152Z"
+  "hash": "c9aac3edd883bba342ef7ede00ebeeca0d0cb1d1",
+  "stamp": "20261222T212843Z"
  },
  "earnings-nsc-dec-2026@market-calendar": {
   "uid": "earnings-nsc-dec-2026@market-calendar",
@@ -3354,10 +3368,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "NSC earnings",
-  "description": "Norfolk Southern Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.27 (6 analyst estimates)\nSame quarter last year $3.22 (reported 1/29/2026)\nMarket cap $71B\nDate can still move until the company confirms it.",
+  "description": "Norfolk Southern Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.27 (6 analyst estimates)\nSame quarter last year $3.22 (reported 1/29/2026)\nMarket cap $72B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/nsc/earnings",
-  "hash": "658b9c9aae77f3f328e3bc2daca09c030674dca8",
-  "stamp": "20261221T230152Z"
+  "hash": "7282f6b66b80a7433b41cf9b22e861882866a072",
+  "stamp": "20261222T212843Z"
  },
  "earnings-ntes-dec-2026@market-calendar": {
   "uid": "earnings-ntes-dec-2026@market-calendar",
@@ -3438,10 +3452,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "NVO earnings",
-  "description": "Novo Nordisk A/S\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.68 (4 analyst estimates)\nSame quarter last year $1 (reported 2/04/2026)\nMarket cap $170B\nDate can still move until the company confirms it.",
+  "description": "Novo Nordisk A/S\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.68 (4 analyst estimates)\nSame quarter last year $1 (reported 2/04/2026)\nMarket cap $169B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/nvo/earnings",
-  "hash": "b3cddcb5bd7bfc651d8d2d3b4598460cced24277",
-  "stamp": "20261221T230152Z"
+  "hash": "af2dbd945f2a46b0df0e24f333dd7aeaab241ac4",
+  "stamp": "20261222T212843Z"
  },
  "earnings-nvs-dec-2026@market-calendar": {
   "uid": "earnings-nvs-dec-2026@market-calendar",
@@ -3452,10 +3466,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "NVS earnings",
-  "description": "Novartis AG\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.26 (5 analyst estimates)\nSame quarter last year $2.03 (reported 2/04/2026)\nMarket cap $284B\nDate can still move until the company confirms it.",
+  "description": "Novartis AG\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.26 (5 analyst estimates)\nSame quarter last year $2.03 (reported 2/04/2026)\nMarket cap $280B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/nvs/earnings",
-  "hash": "303f1bc36167f44a3a813229032bf485fc66f4f4",
-  "stamp": "20261221T230152Z"
+  "hash": "8f0024bac6c2247cedf8a9f2ba49db71a97954f8",
+  "stamp": "20261222T212843Z"
  },
  "earnings-nwg-dec-2026@market-calendar": {
   "uid": "earnings-nwg-dec-2026@market-calendar",
@@ -3466,10 +3480,10 @@
   "start": "20270212",
   "end": "20270213",
   "summary": "NWG earnings",
-  "description": "NatWest Group plc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.42 (1 analyst estimates)\nSame quarter last year $0.46 (reported 2/13/2026)\nMarket cap $58B\nDate can still move until the company confirms it.",
+  "description": "NatWest Group plc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.42 (1 analyst estimates)\nSame quarter last year $0.46 (reported 2/13/2026)\nMarket cap $59B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/nwg/earnings",
-  "hash": "fff49f731998711924ee3160a79ef8157435db8b",
-  "stamp": "20261221T115047Z"
+  "hash": "e4700f783e990c91c1618886afbc46cd16dea12a",
+  "stamp": "20261222T212843Z"
  },
  "earnings-nxpi-dec-2026@market-calendar": {
   "uid": "earnings-nxpi-dec-2026@market-calendar",
@@ -3578,10 +3592,10 @@
   "start": "20270126",
   "end": "20270127",
   "summary": "PCAR earnings",
-  "description": "PACCAR Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.70 (6 analyst estimates)\nSame quarter last year $1.06 (reported 1/27/2026)\nMarket cap $55B\nDate can still move until the company confirms it.",
+  "description": "PACCAR Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.70 (6 analyst estimates)\nSame quarter last year $1.06 (reported 1/27/2026)\nMarket cap $54B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/pcar/earnings",
-  "hash": "ff41c8c56339664644db654e9f75b55082827473",
-  "stamp": "20261221T230152Z"
+  "hash": "caf906ae8f893d85eb10cec0a47b985b3da30598",
+  "stamp": "20261222T212843Z"
  },
  "earnings-pdd-sep-2026@market-calendar": {
   "uid": "earnings-pdd-sep-2026@market-calendar",
@@ -3606,10 +3620,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "PEP earnings",
-  "description": "Pepsico, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.24 (8 analyst estimates)\nSame quarter last year $2.26 (reported 2/03/2026)\nMarket cap $192B\nDate can still move until the company confirms it.",
+  "description": "Pepsico, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.24 (8 analyst estimates)\nSame quarter last year $2.26 (reported 2/03/2026)\nMarket cap $189B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/pep/earnings",
-  "hash": "46659293e6d4b55cb0da35ecca240e8c40b57656",
-  "stamp": "20261221T230152Z"
+  "hash": "46fddaab066123f0905d9270d649e7cec0425c88",
+  "stamp": "20261222T212843Z"
  },
  "earnings-pfe-dec-2026@market-calendar": {
   "uid": "earnings-pfe-dec-2026@market-calendar",
@@ -3620,10 +3634,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "PFE earnings",
-  "description": "Pfizer, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.66 (5 analyst estimates)\nSame quarter last year $0.66 (reported 2/03/2026)\nMarket cap $147B\nDate can still move until the company confirms it.",
+  "description": "Pfizer, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.66 (5 analyst estimates)\nSame quarter last year $0.66 (reported 2/03/2026)\nMarket cap $149B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/pfe/earnings",
-  "hash": "2176f69bc5659dda905168ca43bec4f7d6f9044f",
-  "stamp": "20261221T230152Z"
+  "hash": "1a34630c2ed71a207edd808a9444209bfc67ecb8",
+  "stamp": "20261222T212843Z"
  },
  "earnings-pg-dec-2026@market-calendar": {
   "uid": "earnings-pg-dec-2026@market-calendar",
@@ -3634,10 +3648,10 @@
   "start": "20270122",
   "end": "20270123",
   "summary": "PG earnings (before open)",
-  "description": "Procter & Gamble Company (The)\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $1.81 (10 analyst estimates)\nSame quarter last year $1.88 (reported 1/22/2026)\nMarket cap $404B\nDate can still move until the company confirms it.",
+  "description": "Procter & Gamble Company (The)\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $1.81 (10 analyst estimates)\nSame quarter last year $1.88 (reported 1/22/2026)\nMarket cap $401B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/pg/earnings",
-  "hash": "afcbeb07f508972bccd3045d5756e9d6c4e79bb4",
-  "stamp": "20261221T230152Z"
+  "hash": "5572842483b2216b9fbc6c868dea0752b845ee52",
+  "stamp": "20261222T212843Z"
  },
  "earnings-pgr-dec-2026@market-calendar": {
   "uid": "earnings-pgr-dec-2026@market-calendar",
@@ -3648,10 +3662,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "PGR earnings",
-  "description": "Progressive Corporation (The)\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.07 (10 analyst estimates)\nSame quarter last year $4.67 (reported 1/28/2026)\nMarket cap $131B\nDate can still move until the company confirms it.",
+  "description": "Progressive Corporation (The)\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.07 (10 analyst estimates)\nSame quarter last year $4.67 (reported 1/28/2026)\nMarket cap $130B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/pgr/earnings",
-  "hash": "06beeb3eec165d4ced19b9d875e64c964576d790",
-  "stamp": "20261218T203205Z"
+  "hash": "d3f2fd1d72bce0b64fef75dd0fc0112885c6b3a0",
+  "stamp": "20261222T212843Z"
  },
  "earnings-ph-dec-2026@market-calendar": {
   "uid": "earnings-ph-dec-2026@market-calendar",
@@ -3662,10 +3676,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "PH earnings",
-  "description": "Parker-Hannifin Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $8.85 (8 analyst estimates)\nSame quarter last year $7.65 (reported 1/29/2026)\nMarket cap $118B\nDate can still move until the company confirms it.",
+  "description": "Parker-Hannifin Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $8.85 (8 analyst estimates)\nSame quarter last year $7.65 (reported 1/29/2026)\nMarket cap $119B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ph/earnings",
-  "hash": "13d66adfcb7d94eefcd1c2a6476f337b009cd388",
-  "stamp": "20261221T230152Z"
+  "hash": "5c31c77dda9b9438e323f6cd129bfd3683d55a50",
+  "stamp": "20261222T212843Z"
  },
  "earnings-pld-dec-2026@market-calendar": {
   "uid": "earnings-pld-dec-2026@market-calendar",
@@ -3690,10 +3704,10 @@
   "start": "20270201",
   "end": "20270202",
   "summary": "PLTR earnings",
-  "description": "Palantir Technologies Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.41 (12 analyst estimates)\nSame quarter last year $0.24 (reported 2/02/2026)\nMarket cap $492B\nDate can still move until the company confirms it.",
+  "description": "Palantir Technologies Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.41 (12 analyst estimates)\nSame quarter last year $0.24 (reported 2/02/2026)\nMarket cap $499B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/pltr/earnings",
-  "hash": "3bba0fa2483f5a4ea693d06d0559bde86ad8c9d1",
-  "stamp": "20261221T230152Z"
+  "hash": "4f363937208ad07a4ba80f07e488b847a95ec5ba",
+  "stamp": "20261222T212843Z"
  },
  "earnings-pm-dec-2026@market-calendar": {
   "uid": "earnings-pm-dec-2026@market-calendar",
@@ -3718,10 +3732,10 @@
   "start": "20270115",
   "end": "20270116",
   "summary": "PNC earnings (before open)",
-  "description": "PNC Financial Services Group, Inc. (The)\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $5.09 (8 analyst estimates)\nSame quarter last year $4.88 (reported 1/16/2026)\nMarket cap $79B\nDate can still move until the company confirms it.",
+  "description": "PNC Financial Services Group, Inc. (The)\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $5.08 (8 analyst estimates)\nSame quarter last year $4.88 (reported 1/16/2026)\nMarket cap $79B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/pnc/earnings",
-  "hash": "32e9d18390f9e297d3c9cfe49b3d55cf40f7f1cf",
-  "stamp": "20261221T230152Z"
+  "hash": "20fa7c08aed60603d5ceb354374bc8d8396b9a50",
+  "stamp": "20261222T212843Z"
  },
  "earnings-psa-dec-2026@market-calendar": {
   "uid": "earnings-psa-dec-2026@market-calendar",
@@ -3732,10 +3746,10 @@
   "start": "20270211",
   "end": "20270212",
   "summary": "PSA earnings",
-  "description": "Public Storage\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.28 (5 analyst estimates)\nSame quarter last year $4.26 (reported 2/12/2026)\nMarket cap $61B\nDate can still move until the company confirms it.",
+  "description": "Public Storage\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.28 (5 analyst estimates)\nSame quarter last year $4.26 (reported 2/12/2026)\nMarket cap $60B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/psa/earnings",
-  "hash": "f44e05827d995e5c67578c6537a1bf93f7132125",
-  "stamp": "20261221T230152Z"
+  "hash": "7ed29bd24e3d12bb5bfb998c5e6c0b5c4e495318",
+  "stamp": "20261222T212843Z"
  },
  "earnings-psx-dec-2026@market-calendar": {
   "uid": "earnings-psx-dec-2026@market-calendar",
@@ -3746,10 +3760,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "PSX earnings (before open)",
-  "description": "Phillips 66\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $10.63 (6 analyst estimates)\nSame quarter last year $2.47 (reported 2/04/2026)\nMarket cap $96B\nDate can still move until the company confirms it.",
+  "description": "Phillips 66\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $10.63 (6 analyst estimates)\nSame quarter last year $2.47 (reported 2/04/2026)\nMarket cap $97B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/psx/earnings",
-  "hash": "b56a9beb06a730638dbccfd12c0752b66bdafd0a",
-  "stamp": "20261221T230152Z"
+  "hash": "6b4b8176ec525177e9a35d0f742d48f08df65339",
+  "stamp": "20261222T212843Z"
  },
  "earnings-qcom-dec-2026@market-calendar": {
   "uid": "earnings-qcom-dec-2026@market-calendar",
@@ -3760,10 +3774,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "QCOM earnings",
-  "description": "QUALCOMM Incorporated\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.33 (10 analyst estimates)\nSame quarter last year $2.80 (reported 2/04/2026)\nMarket cap $181B\nDate can still move until the company confirms it.",
+  "description": "QUALCOMM Incorporated\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.33 (10 analyst estimates)\nSame quarter last year $2.80 (reported 2/04/2026)\nMarket cap $177B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/qcom/earnings",
-  "hash": "13a81da1ba57452d9ee27110e48cad524d30887f",
-  "stamp": "20261221T230152Z"
+  "hash": "3b7ce83bc925f074ec462101295cb9a321ba1b5a",
+  "stamp": "20261222T212843Z"
  },
  "earnings-race-dec-2026@market-calendar": {
   "uid": "earnings-race-dec-2026@market-calendar",
@@ -3774,10 +3788,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "RACE earnings",
-  "description": "Ferrari N.V.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.65 (1 analyst estimates)\nSame quarter last year $2.49 (reported 2/10/2026)\nMarket cap $93B\nDate can still move until the company confirms it.",
+  "description": "Ferrari N.V.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.65 (1 analyst estimates)\nSame quarter last year $2.49 (reported 2/10/2026)\nMarket cap $95B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/race/earnings",
-  "hash": "e787b666036b52f965cb1f4d36640036b4f14b0a",
-  "stamp": "20261221T230152Z"
+  "hash": "02570d4e882a9129991738a601443daf9b08aa95",
+  "stamp": "20261222T212843Z"
  },
  "earnings-rblx-dec-2026@market-calendar": {
   "uid": "earnings-rblx-dec-2026@market-calendar",
@@ -3788,10 +3802,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "RBLX earnings",
-  "description": "Roblox Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast ($0.41) (10 analyst estimates)\nSame quarter last year ($0.45) (reported 2/05/2026)\nMarket cap $51B\nDate can still move until the company confirms it.",
+  "description": "Roblox Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast ($0.41) (10 analyst estimates)\nSame quarter last year ($0.45) (reported 2/05/2026)\nMarket cap $56B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/rblx/earnings",
-  "hash": "e663ca4f9c1f709bc7e311bfe67c871f42a2752d",
-  "stamp": "20261218T203205Z"
+  "hash": "64655d1cfc8a5950eb61a901ea7c33cad197cc3e",
+  "stamp": "20261222T212843Z"
  },
  "earnings-rcl-dec-2026@market-calendar": {
   "uid": "earnings-rcl-dec-2026@market-calendar",
@@ -3802,10 +3816,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "RCL earnings",
-  "description": "Royal Caribbean Cruises Ltd.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.58 (7 analyst estimates)\nSame quarter last year $2.80 (reported 1/29/2026)\nMarket cap $87B\nDate can still move until the company confirms it.",
+  "description": "Royal Caribbean Cruises Ltd.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.58 (7 analyst estimates)\nSame quarter last year $2.80 (reported 1/29/2026)\nMarket cap $85B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/rcl/earnings",
-  "hash": "61feb36369c3eb614164b63bc97755ee8b75b308",
-  "stamp": "20261221T230152Z"
+  "hash": "b201664faae79e11a933fa12f70c09f1623dd519",
+  "stamp": "20261222T212843Z"
  },
  "earnings-regn-dec-2026@market-calendar": {
   "uid": "earnings-regn-dec-2026@market-calendar",
@@ -3816,10 +3830,10 @@
   "start": "20270129",
   "end": "20270130",
   "summary": "REGN earnings (before open)",
-  "description": "Regeneron Pharmaceuticals, Inc.\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $22.64 (6 analyst estimates)\nSame quarter last year $9.30 (reported 1/30/2026)\nMarket cap $107B\nDate can still move until the company confirms it.",
+  "description": "Regeneron Pharmaceuticals, Inc.\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $24.07 (5 analyst estimates)\nSame quarter last year $9.30 (reported 1/30/2026)\nMarket cap $107B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/regn/earnings",
-  "hash": "6087d212c306e37e11d0825d6210c693caa37d98",
-  "stamp": "20261221T230152Z"
+  "hash": "7cb2a7ff0656422cd8e948529c4de2819e16b876",
+  "stamp": "20261222T212843Z"
  },
  "earnings-rost-oct-2026@market-calendar": {
   "uid": "earnings-rost-oct-2026@market-calendar",
@@ -3844,10 +3858,10 @@
   "start": "20270126",
   "end": "20270127",
   "summary": "RTX earnings",
-  "description": "RTX Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.82 (5 analyst estimates)\nSame quarter last year $1.55 (reported 1/27/2026)\nMarket cap $272B\nDate can still move until the company confirms it.",
+  "description": "RTX Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.82 (5 analyst estimates)\nSame quarter last year $1.55 (reported 1/27/2026)\nMarket cap $277B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/rtx/earnings",
-  "hash": "8c653dfb0fe04a2f557eb393309e4ea6e7291c42",
-  "stamp": "20261221T230152Z"
+  "hash": "58d33830a1764660f6cdcd8621e8f30d52e65719",
+  "stamp": "20261222T212843Z"
  },
  "earnings-ry-oct-2026@market-calendar": {
   "uid": "earnings-ry-oct-2026@market-calendar",
@@ -3872,10 +3886,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "SAN earnings",
-  "description": "Banco Santander, S.A.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.27 (1 analyst estimates)\nSame quarter last year $0.28 (reported 2/03/2026)\nMarket cap $159B\nDate can still move until the company confirms it.",
+  "description": "Banco Santander, S.A.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.27 (1 analyst estimates)\nSame quarter last year $0.28 (reported 2/03/2026)\nMarket cap $160B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/san/earnings",
-  "hash": "e83f2c4a6ba7544bfdd6465d2009a1349e66cf86",
-  "stamp": "20261221T230152Z"
+  "hash": "5da150411fc0dc91c3798718c16842cfc25f2624",
+  "stamp": "20261222T212843Z"
  },
  "earnings-sap-dec-2026@market-calendar": {
   "uid": "earnings-sap-dec-2026@market-calendar",
@@ -3886,10 +3900,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "SAP earnings",
-  "description": "SAP SE\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.02 (7 analyst estimates)\nSame quarter last year $1.89 (reported 1/29/2026)\nMarket cap $245B\nDate can still move until the company confirms it.",
+  "description": "SAP SE\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.02 (7 analyst estimates)\nSame quarter last year $1.89 (reported 1/29/2026)\nMarket cap $247B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/sap/earnings",
-  "hash": "38e5d52b6d39ff171d698316a52910934dd43aad",
-  "stamp": "20261221T230152Z"
+  "hash": "f40c67e5f101c9e7096241618f80d9268df66559",
+  "stamp": "20261222T212843Z"
  },
  "earnings-sbux-dec-2026@market-calendar": {
   "uid": "earnings-sbux-dec-2026@market-calendar",
@@ -3900,10 +3914,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "SBUX earnings",
-  "description": "Starbucks Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.75 (9 analyst estimates)\nSame quarter last year $0.56 (reported 1/28/2026)\nMarket cap $120B\nDate can still move until the company confirms it.",
+  "description": "Starbucks Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.75 (9 analyst estimates)\nSame quarter last year $0.56 (reported 1/28/2026)\nMarket cap $118B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/sbux/earnings",
-  "hash": "6ae2b2c9a481e37c22e074b26083750d8b6f08d3",
-  "stamp": "20261221T230152Z"
+  "hash": "b61b061df37a4989ae3ef47891fd0c5361b2d45b",
+  "stamp": "20261222T212843Z"
  },
  "earnings-scco-dec-2026@market-calendar": {
   "uid": "earnings-scco-dec-2026@market-calendar",
@@ -3914,10 +3928,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "SCCO earnings",
-  "description": "Southern Copper Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.97 (2 analyst estimates)\nSame quarter last year $1.56 (reported 1/28/2026)\nMarket cap $120B\nDate can still move until the company confirms it.",
+  "description": "Southern Copper Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.84 (2 analyst estimates)\nSame quarter last year $1.56 (reported 1/28/2026)\nMarket cap $121B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/scco/earnings",
-  "hash": "39b01a0925b6b9b0b9bd381fef713938b2d2154c",
-  "stamp": "20261221T230152Z"
+  "hash": "cf639d29dd56529c63da697daebb9029a41aef4e",
+  "stamp": "20261222T212843Z"
  },
  "earnings-schw-dec-2026@market-calendar": {
   "uid": "earnings-schw-dec-2026@market-calendar",
@@ -3942,10 +3956,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "SHEL earnings",
-  "description": "Shell PLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.32 (4 analyst estimates)\nSame quarter last year $1.14 (reported 2/05/2026)\nMarket cap $264B\nDate can still move until the company confirms it.",
+  "description": "Shell PLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.32 (4 analyst estimates)\nSame quarter last year $1.14 (reported 2/05/2026)\nMarket cap $269B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/shel/earnings",
-  "hash": "c940151f9b88a2146b08d5a575a41e2c51e9ae7c",
-  "stamp": "20261221T230152Z"
+  "hash": "f4027763d9ce031336ae5e94b38f0defcf990a97",
+  "stamp": "20261222T212843Z"
  },
  "earnings-shop-dec-2026@market-calendar": {
   "uid": "earnings-shop-dec-2026@market-calendar",
@@ -3956,10 +3970,10 @@
   "start": "20270210",
   "end": "20270211",
   "summary": "SHOP earnings",
-  "description": "Shopify Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.50 (13 analyst estimates)\nSame quarter last year $0.38 (reported 2/11/2026)\nMarket cap $213B\nDate can still move until the company confirms it.",
+  "description": "Shopify Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.50 (13 analyst estimates)\nSame quarter last year $0.38 (reported 2/11/2026)\nMarket cap $223B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/shop/earnings",
-  "hash": "396254672a19851ca283d4180a0d1c4ff78008de",
-  "stamp": "20261221T230152Z"
+  "hash": "636e6b1add047755ec51e422be39a23e3a264032",
+  "stamp": "20261222T212843Z"
  },
  "earnings-shw-dec-2026@market-calendar": {
   "uid": "earnings-shw-dec-2026@market-calendar",
@@ -3984,10 +3998,10 @@
   "start": "20270122",
   "end": "20270123",
   "summary": "SLB earnings",
-  "description": "SLB Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.73 (9 analyst estimates)\nSame quarter last year $0.78 (reported 1/23/2026)\nMarket cap $66B\nDate can still move until the company confirms it.",
+  "description": "SLB Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.73 (9 analyst estimates)\nSame quarter last year $0.78 (reported 1/23/2026)\nMarket cap $68B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/slb/earnings",
-  "hash": "20172ccfa193fc6c979f91c07765769c4b7903a4",
-  "stamp": "20261221T230152Z"
+  "hash": "6b29f5b4a01cc5882e09d0b7d822a4260bdb0b70",
+  "stamp": "20261222T212843Z"
  },
  "earnings-smfg-dec-2026@market-calendar": {
   "uid": "earnings-smfg-dec-2026@market-calendar",
@@ -3998,10 +4012,10 @@
   "start": "20270129",
   "end": "20270130",
   "summary": "SMFG earnings",
-  "description": "Sumitomo Mitsui Financial Group Inc\nTime of day not announced\nFiscal quarter ending Dec/2026\nSame quarter last year $0.16 (reported 1/30/2026)\nMarket cap $138B\nDate can still move until the company confirms it.",
+  "description": "Sumitomo Mitsui Financial Group Inc\nTime of day not announced\nFiscal quarter ending Dec/2026\nSame quarter last year $0.16 (reported 1/30/2026)\nMarket cap $140B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/smfg/earnings",
-  "hash": "611b38bb7cd751bfb2788a64d7ea227d3a6eebbf",
-  "stamp": "20261218T203205Z"
+  "hash": "35d27069ac939fbd961d5314b1263de4aa32a62e",
+  "stamp": "20261222T212843Z"
  },
  "earnings-smfg-sep-2026@market-calendar": {
   "uid": "earnings-smfg-sep-2026@market-calendar",
@@ -4068,10 +4082,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "SNY earnings",
-  "description": "Sanofi\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.85 (4 analyst estimates)\nSame quarter last year $0.89 (reported 1/29/2026)\nMarket cap $126B\nDate can still move until the company confirms it.",
+  "description": "Sanofi\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.85 (4 analyst estimates)\nSame quarter last year $0.89 (reported 1/29/2026)\nMarket cap $128B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/sny/earnings",
-  "hash": "2f9ac64e3b04e8bf188d64ae6cc2c8e9d986832c",
-  "stamp": "20261217T203429Z"
+  "hash": "a27ae1a33285b6454ab6e554f62d7a9514861a9b",
+  "stamp": "20261222T212843Z"
  },
  "earnings-sony-dec-2026@market-calendar": {
   "uid": "earnings-sony-dec-2026@market-calendar",
@@ -4082,10 +4096,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "SONY earnings",
-  "description": "Sony Group Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.39 (1 analyst estimates)\nSame quarter last year $0.41 (reported 2/05/2026)\nMarket cap $150B\nDate can still move until the company confirms it.",
+  "description": "Sony Group Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.39 (1 analyst estimates)\nSame quarter last year $0.41 (reported 2/05/2026)\nMarket cap $155B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/sony/earnings",
-  "hash": "accf9af55a122f92360a214f9e25e616235a6552",
-  "stamp": "20261221T230152Z"
+  "hash": "30b5d6176abe488ccc5796cb3d01b9fa640cbad3",
+  "stamp": "20261222T212843Z"
  },
  "earnings-spcx-dec-2026@market-calendar": {
   "uid": "earnings-spcx-dec-2026@market-calendar",
@@ -4124,10 +4138,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "SPGI earnings",
-  "description": "S&P Global Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.04 (7 analyst estimates)\nSame quarter last year $4.30 (reported 2/10/2026)\nMarket cap $134B\nDate can still move until the company confirms it.",
+  "description": "S&P Global Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.04 (7 analyst estimates)\nSame quarter last year $4.30 (reported 2/10/2026)\nMarket cap $135B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/spgi/earnings",
-  "hash": "1cf777f9c479b7a96b459d3567bbedcbbfd3919e",
-  "stamp": "20261221T230152Z"
+  "hash": "e786ed1d087fd71313aa326feb573be717968ef4",
+  "stamp": "20261222T212843Z"
  },
  "earnings-spot-dec-2026@market-calendar": {
   "uid": "earnings-spot-dec-2026@market-calendar",
@@ -4138,10 +4152,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "SPOT earnings",
-  "description": "Spotify Technology S.A.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.59 (9 analyst estimates)\nSame quarter last year $5.16 (reported 2/10/2026)\nMarket cap $126B\nDate can still move until the company confirms it.",
+  "description": "Spotify Technology S.A.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.59 (9 analyst estimates)\nSame quarter last year $5.16 (reported 2/10/2026)\nMarket cap $129B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/spot/earnings",
-  "hash": "2f37bfac34e3ed49b1d7c94a25fa68af1175748a",
-  "stamp": "20261221T230152Z"
+  "hash": "fa0b238973400d7633234becbbcb8c44d690f45e",
+  "stamp": "20261222T212843Z"
  },
  "earnings-stx-dec-2026@market-calendar": {
   "uid": "earnings-stx-dec-2026@market-calendar",
@@ -4152,10 +4166,10 @@
   "start": "20270126",
   "end": "20270127",
   "summary": "STX earnings",
-  "description": "Seagate Technology Holdings PLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $8.98 (4 analyst estimates)\nSame quarter last year $2.90 (reported 1/27/2026)\nMarket cap $141B\nDate can still move until the company confirms it.",
+  "description": "Seagate Technology Holdings PLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $8.98 (4 analyst estimates)\nSame quarter last year $2.90 (reported 1/27/2026)\nMarket cap $140B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/stx/earnings",
-  "hash": "0fdfc0c22db195f11698410d25639650f07d720f",
-  "stamp": "20261221T230152Z"
+  "hash": "ffb5bd4bfecee80be17969533ec3d7adb9d9785e",
+  "stamp": "20261222T212843Z"
  },
  "earnings-su-dec-2026@market-calendar": {
   "uid": "earnings-su-dec-2026@market-calendar",
@@ -4166,10 +4180,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "SU earnings",
-  "description": "Suncor Energy  Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.82 (2 analyst estimates)\nSame quarter last year $0.79 (reported 2/03/2026)\nMarket cap $76B\nDate can still move until the company confirms it.",
+  "description": "Suncor Energy  Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.82 (2 analyst estimates)\nSame quarter last year $0.79 (reported 2/03/2026)\nMarket cap $77B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/su/earnings",
-  "hash": "6e2287b54194de6f1ffef81969bf39ed1bd49c5c",
-  "stamp": "20261221T230152Z"
+  "hash": "6983c307f859948397ca6b581d5b2123d81607f2",
+  "stamp": "20261222T212843Z"
  },
  "earnings-syk-dec-2026@market-calendar": {
   "uid": "earnings-syk-dec-2026@market-calendar",
@@ -4208,10 +4222,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "TAK earnings",
-  "description": "Takeda Pharmaceutical Company Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.35 (1 analyst estimates)\nSame quarter last year $0.48 (reported 1/29/2026)\nMarket cap $66B\nDate can still move until the company confirms it.",
+  "description": "Takeda Pharmaceutical Company Limited\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.35 (1 analyst estimates)\nSame quarter last year $0.48 (reported 1/29/2026)\nMarket cap $67B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/tak/earnings",
-  "hash": "47f019dafeabb27271bbab6be3ede3e0c9ddd806",
-  "stamp": "20261218T203205Z"
+  "hash": "281f418def1c928875e750be6538783f74c2604a",
+  "stamp": "20261222T212843Z"
  },
  "earnings-td-oct-2026@market-calendar": {
   "uid": "earnings-td-oct-2026@market-calendar",
@@ -4236,10 +4250,10 @@
   "start": "20270202",
   "end": "20270203",
   "summary": "TDG earnings",
-  "description": "Transdigm Group Incorporated\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $8.97 (5 analyst estimates)\nSame quarter last year $7.91 (reported 2/03/2026)\nMarket cap $69B\nDate can still move until the company confirms it.",
+  "description": "Transdigm Group Incorporated\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $8.97 (5 analyst estimates)\nSame quarter last year $7.91 (reported 2/03/2026)\nMarket cap $70B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/tdg/earnings",
-  "hash": "2442c9bacac0f0df0cb0e0a4e4ba0bb6ec1e3747",
-  "stamp": "20261221T230152Z"
+  "hash": "a6fe2a6e3e934cddb115bd08251a5cbef2c2b6e4",
+  "stamp": "20261222T212843Z"
  },
  "earnings-tdg-sep-2026@market-calendar": {
   "uid": "earnings-tdg-sep-2026@market-calendar",
@@ -4320,10 +4334,10 @@
   "start": "20270205",
   "end": "20270206",
   "summary": "TM earnings",
-  "description": "Toyota Motor Corp Ltd Ord\nTime of day not announced\nFiscal quarter ending Dec/2026\nSame quarter last year $6.26 (reported 2/06/2026)\nMarket cap $269B\nDate can still move until the company confirms it.",
+  "description": "Toyota Motor Corp Ltd Ord\nTime of day not announced\nFiscal quarter ending Dec/2026\nSame quarter last year $6.26 (reported 2/06/2026)\nMarket cap $284B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/tm/earnings",
-  "hash": "c76a2fd52176c32b526f5adfe655ff9de1d1ca64",
-  "stamp": "20261221T230152Z"
+  "hash": "e5f59a1c63b3909fa9258b6151c17e8ad7817fb3",
+  "stamp": "20261222T212843Z"
  },
  "earnings-tmo-dec-2026@market-calendar": {
   "uid": "earnings-tmo-dec-2026@market-calendar",
@@ -4334,10 +4348,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "TMO earnings",
-  "description": "Thermo Fisher Scientific Inc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $7.12 (9 analyst estimates)\nSame quarter last year $6.57 (reported 1/29/2026)\nMarket cap $264B\nDate can still move until the company confirms it.",
+  "description": "Thermo Fisher Scientific Inc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $7.12 (9 analyst estimates)\nSame quarter last year $6.57 (reported 1/29/2026)\nMarket cap $267B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/tmo/earnings",
-  "hash": "535160ec90429375396b79e109121a894b519763",
-  "stamp": "20261218T203205Z"
+  "hash": "9b5235b033e7d2d145067cb2954e4774ea924ef2",
+  "stamp": "20261222T212843Z"
  },
  "earnings-tmus-dec-2026@market-calendar": {
   "uid": "earnings-tmus-dec-2026@market-calendar",
@@ -4348,10 +4362,10 @@
   "start": "20270128",
   "end": "20270129",
   "summary": "TMUS earnings (after close)",
-  "description": "T-Mobile US, Inc.\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $2.71 (8 analyst estimates)\nSame quarter last year $2.14 (reported 2/11/2026)\nMarket cap $175B\nDate can still move until the company confirms it.",
+  "description": "T-Mobile US, Inc.\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $2.71 (8 analyst estimates)\nSame quarter last year $2.14 (reported 2/11/2026)\nMarket cap $179B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/tmus/earnings",
-  "hash": "0ad7cd14a8e55e075ad446a8903dee3dc6ce9350",
-  "stamp": "20261221T230152Z"
+  "hash": "e7442067a0ebbb10c456a9f1b91e24a84b115de9",
+  "stamp": "20261222T212843Z"
  },
  "earnings-trp-dec-2026@market-calendar": {
   "uid": "earnings-trp-dec-2026@market-calendar",
@@ -4390,10 +4404,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "TSLA earnings",
-  "description": "Tesla, Inc. \nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.24 (11 analyst estimates)\nSame quarter last year $0.31 (reported 1/28/2026)\nMarket cap $1.6T\nDate can still move until the company confirms it.",
+  "description": "Tesla, Inc. \nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.24 (11 analyst estimates)\nSame quarter last year $0.31 (reported 1/28/2026)\nMarket cap $1.5T\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/tsla/earnings",
-  "hash": "9ea3755118661791cc55987ed0930ed37bc61ee1",
-  "stamp": "20261221T230152Z"
+  "hash": "909a764ddf04892b570d087f111390dbf1eb02b9",
+  "stamp": "20261222T212843Z"
  },
  "earnings-tsm-dec-2026@market-calendar": {
   "uid": "earnings-tsm-dec-2026@market-calendar",
@@ -4404,10 +4418,10 @@
   "start": "20270121",
   "end": "20270122",
   "summary": "TSM earnings",
-  "description": "Taiwan Semiconductor Manufacturing Company Ltd.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $5.17 (6 analyst estimates)\nSame quarter last year $3.14 (reported 1/15/2026)\nMarket cap $1.8T\nDate can still move until the company confirms it.",
+  "description": "Taiwan Semiconductor Manufacturing Company Ltd.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $5.17 (6 analyst estimates)\nSame quarter last year $3.14 (reported 1/15/2026)\nMarket cap $1.9T\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/tsm/earnings",
-  "hash": "d6270fc26b7aae0a1c29d99cf4ad5459574f0bbf",
-  "stamp": "20261221T230152Z"
+  "hash": "81f137dd7a17fbd21f4ea9675e5543e025a30d8f",
+  "stamp": "20261222T212843Z"
  },
  "earnings-tt-dec-2026@market-calendar": {
   "uid": "earnings-tt-dec-2026@market-calendar",
@@ -4432,10 +4446,10 @@
   "start": "20270210",
   "end": "20270211",
   "summary": "TTE earnings",
-  "description": "TotalEnergies SE\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.88 (4 analyst estimates)\nSame quarter last year $1.73 (reported 2/11/2026)\nMarket cap $179B\nDate can still move until the company confirms it.",
+  "description": "TotalEnergies SE\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.88 (4 analyst estimates)\nSame quarter last year $1.73 (reported 2/11/2026)\nMarket cap $176B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/tte/earnings",
-  "hash": "53da0c9d877c1e83862daa4dcc1ecf481a79303a",
-  "stamp": "20261221T230152Z"
+  "hash": "ebc225bb66f7d7f098600bdfd75bf6d0ee3d6c98",
+  "stamp": "20261222T212843Z"
  },
  "earnings-txn-dec-2026@market-calendar": {
   "uid": "earnings-txn-dec-2026@market-calendar",
@@ -4446,10 +4460,10 @@
   "start": "20270126",
   "end": "20270127",
   "summary": "TXN earnings",
-  "description": "Texas Instruments Incorporated\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.61 (10 analyst estimates)\nSame quarter last year $1.27 (reported 1/27/2026)\nMarket cap $274B\nDate can still move until the company confirms it.",
+  "description": "Texas Instruments Incorporated\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.61 (10 analyst estimates)\nSame quarter last year $1.27 (reported 1/27/2026)\nMarket cap $273B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/txn/earnings",
-  "hash": "572414e4fa7e75f9e3ee5875dd898f90805c6a1b",
-  "stamp": "20261221T230152Z"
+  "hash": "a85fc0e999a6f07e75a329393824f2e4f7c9e57f",
+  "stamp": "20261222T212843Z"
  },
  "earnings-uber-dec-2026@market-calendar": {
   "uid": "earnings-uber-dec-2026@market-calendar",
@@ -4460,10 +4474,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "UBER earnings",
-  "description": "Uber Technologies, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.94 (9 analyst estimates)\nSame quarter last year $0.71 (reported 2/04/2026)\nMarket cap $122B\nDate can still move until the company confirms it.",
+  "description": "Uber Technologies, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.94 (9 analyst estimates)\nSame quarter last year $0.71 (reported 2/04/2026)\nMarket cap $123B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/uber/earnings",
-  "hash": "fdf63e2df76e90f7f17176378df2f5dc87f98a3b",
-  "stamp": "20261221T230152Z"
+  "hash": "e1798eaaa3bd038cb825c91e1fb64e6a745dd3a0",
+  "stamp": "20261222T212843Z"
  },
  "earnings-ubs-dec-2026@market-calendar": {
   "uid": "earnings-ubs-dec-2026@market-calendar",
@@ -4474,10 +4488,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "UBS earnings",
-  "description": "UBS AG\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.91 (2 analyst estimates)\nSame quarter last year $0.37 (reported 2/04/2026)\nMarket cap $132B\nDate can still move until the company confirms it.",
+  "description": "UBS AG\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.91 (2 analyst estimates)\nSame quarter last year $0.37 (reported 2/04/2026)\nMarket cap $135B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ubs/earnings",
-  "hash": "3ae98dd7765d8d91042c8a1f5ad139bddca5941a",
-  "stamp": "20261221T230152Z"
+  "hash": "9e9a490e806fab5a81d038ee1bf8fed7f38aa635",
+  "stamp": "20261222T212843Z"
  },
  "earnings-unh-dec-2026@market-calendar": {
   "uid": "earnings-unh-dec-2026@market-calendar",
@@ -4488,10 +4502,10 @@
   "start": "20270126",
   "end": "20270127",
   "summary": "UNH earnings",
-  "description": "UnitedHealth Group Incorporated\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.37 (10 analyst estimates)\nSame quarter last year $2.11 (reported 1/27/2026)\nMarket cap $311B\nDate can still move until the company confirms it.",
+  "description": "UnitedHealth Group Incorporated\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.39 (10 analyst estimates)\nSame quarter last year $2.11 (reported 1/27/2026)\nMarket cap $312B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/unh/earnings",
-  "hash": "ce8b477215d363770ebefdf484f53e671f65ea08",
-  "stamp": "20261221T230152Z"
+  "hash": "a884a81aa0b0b9d750ffd1095339422df116431e",
+  "stamp": "20261222T212843Z"
  },
  "earnings-unp-dec-2026@market-calendar": {
   "uid": "earnings-unp-dec-2026@market-calendar",
@@ -4516,10 +4530,10 @@
   "start": "20270126",
   "end": "20270127",
   "summary": "UPS earnings",
-  "description": "United Parcel Service, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.77 (10 analyst estimates)\nSame quarter last year $2.38 (reported 1/27/2026)\nMarket cap $94B\nDate can still move until the company confirms it.",
+  "description": "United Parcel Service, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.77 (10 analyst estimates)\nSame quarter last year $2.38 (reported 1/27/2026)\nMarket cap $96B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ups/earnings",
-  "hash": "48a5c443907c9707b6d59cf492587e89614fae9d",
-  "stamp": "20261221T230152Z"
+  "hash": "6be12c8f3c135de95ebeb92ece9c7f8394d4ed07",
+  "stamp": "20261222T212843Z"
  },
  "earnings-uri-dec-2026@market-calendar": {
   "uid": "earnings-uri-dec-2026@market-calendar",
@@ -4530,10 +4544,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "URI earnings",
-  "description": "United Rentals, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $13.90 (7 analyst estimates)\nSame quarter last year $11.09 (reported 1/28/2026)\nMarket cap $68B\nDate can still move until the company confirms it.",
+  "description": "United Rentals, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $13.90 (7 analyst estimates)\nSame quarter last year $11.09 (reported 1/28/2026)\nMarket cap $69B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/uri/earnings",
-  "hash": "ae96f07d4f2babf410e9d1fbd108d338ee21717f",
-  "stamp": "20261221T230152Z"
+  "hash": "2b0e1f20213f982bc0c5de8a08fb63dc37f9a5e9",
+  "stamp": "20261222T212843Z"
  },
  "earnings-usb-dec-2026@market-calendar": {
   "uid": "earnings-usb-dec-2026@market-calendar",
@@ -4558,10 +4572,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "V earnings",
-  "description": "Visa Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.63 (12 analyst estimates)\nSame quarter last year $3.17 (reported 1/29/2026)\nMarket cap $772B\nDate can still move until the company confirms it.",
+  "description": "Visa Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.63 (12 analyst estimates)\nSame quarter last year $3.17 (reported 1/29/2026)\nMarket cap $780B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/v/earnings",
-  "hash": "5b5450a7ee1f4e9df408d9b419d118708f7dfeab",
-  "stamp": "20261221T230152Z"
+  "hash": "0c984cd145699819a48c5073d9ed1225ee5a0541",
+  "stamp": "20261222T212843Z"
  },
  "earnings-vlo-dec-2026@market-calendar": {
   "uid": "earnings-vlo-dec-2026@market-calendar",
@@ -4572,10 +4586,10 @@
   "start": "20270128",
   "end": "20270129",
   "summary": "VLO earnings (before open)",
-  "description": "Valero Energy Corporation\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $18.06 (6 analyst estimates)\nSame quarter last year $3.82 (reported 1/29/2026)\nMarket cap $100B\nDate can still move until the company confirms it.",
+  "description": "Valero Energy Corporation\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $18.06 (6 analyst estimates)\nSame quarter last year $3.82 (reported 1/29/2026)\nMarket cap $101B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/vlo/earnings",
-  "hash": "436c83e160a6a71e7ae41056c7361cc3f065b505",
-  "stamp": "20261221T230152Z"
+  "hash": "3b742e15fecc60f0a2c5a937140cd644ecd12131",
+  "stamp": "20261222T212843Z"
  },
  "earnings-vmrk-dec-2026@market-calendar": {
   "uid": "earnings-vmrk-dec-2026@market-calendar",
@@ -4600,10 +4614,10 @@
   "start": "20270210",
   "end": "20270211",
   "summary": "VRT earnings",
-  "description": "Vertiv Holdings, LLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.28 (8 analyst estimates)\nSame quarter last year $1.36 (reported 2/11/2026)\nMarket cap $74B\nDate can still move until the company confirms it.",
+  "description": "Vertiv Holdings, LLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.28 (8 analyst estimates)\nSame quarter last year $1.36 (reported 2/11/2026)\nMarket cap $75B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/vrt/earnings",
-  "hash": "bb4ff601a86788550eee64ac6674a9976a01ced9",
-  "stamp": "20261221T230152Z"
+  "hash": "11434bc2e0b0d3ecc09ec2a5eb4136563846158f",
+  "stamp": "20261222T212843Z"
  },
  "earnings-vrtx-dec-2026@market-calendar": {
   "uid": "earnings-vrtx-dec-2026@market-calendar",
@@ -4614,10 +4628,10 @@
   "start": "20270211",
   "end": "20270212",
   "summary": "VRTX earnings",
-  "description": "Vertex Pharmaceuticals Incorporated\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.58 (7 analyst estimates)\nSame quarter last year $4.65 (reported 2/12/2026)\nMarket cap $133B\nDate can still move until the company confirms it.",
+  "description": "Vertex Pharmaceuticals Incorporated\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.54 (7 analyst estimates)\nSame quarter last year $4.65 (reported 2/12/2026)\nMarket cap $133B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/vrtx/earnings",
-  "hash": "f7eede40ace9fb7310168d35c4e98a7ce7941922",
-  "stamp": "20261221T230152Z"
+  "hash": "a503fd20d02bb2d774ccfdd6d1b4bc6327edf1d4",
+  "stamp": "20261222T212843Z"
  },
  "earnings-vz-dec-2026@market-calendar": {
   "uid": "earnings-vz-dec-2026@market-calendar",
@@ -4656,10 +4670,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "WELL earnings",
-  "description": "Welltower Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.74 (5 analyst estimates)\nSame quarter last year $1.45 (reported 2/10/2026)\nMarket cap $186B\nDate can still move until the company confirms it.",
+  "description": "Welltower Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.74 (5 analyst estimates)\nSame quarter last year $1.45 (reported 2/10/2026)\nMarket cap $187B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/well/earnings",
-  "hash": "9f87d403fdc11ec8222e82893e14b69cbc3165fb",
-  "stamp": "20261221T230152Z"
+  "hash": "0ac1c460a76e3d481207038e5bfce5d0169b747d",
+  "stamp": "20261222T212843Z"
  },
  "earnings-wfc-dec-2026@market-calendar": {
   "uid": "earnings-wfc-dec-2026@market-calendar",
@@ -4698,10 +4712,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "WMB earnings",
-  "description": "Williams Companies, Inc. (The)\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.62 (8 analyst estimates)\nSame quarter last year $0.55 (reported 2/10/2026)\nMarket cap $183B\nDate can still move until the company confirms it.",
+  "description": "Williams Companies, Inc. (The)\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.62 (8 analyst estimates)\nSame quarter last year $0.55 (reported 2/10/2026)\nMarket cap $187B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/wmb/earnings",
-  "hash": "fcdc0199cc6f20b05a4947b067b6fcb91b021932",
-  "stamp": "20261221T230152Z"
+  "hash": "efdf28dcf8f6b4208e3676cb8ab6ae49a08f6cea",
+  "stamp": "20261222T212843Z"
  },
  "earnings-wmt-oct-2026@market-calendar": {
   "uid": "earnings-wmt-oct-2026@market-calendar",
@@ -4740,10 +4754,10 @@
   "start": "20270129",
   "end": "20270130",
   "summary": "XOM earnings",
-  "description": "ExxonMobil Holdings Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.97 (7 analyst estimates)\nSame quarter last year $1.71 (reported 1/30/2026)\nMarket cap $629B\nDate can still move until the company confirms it.",
+  "description": "ExxonMobil Holdings Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.97 (7 analyst estimates)\nSame quarter last year $1.71 (reported 1/30/2026)\nMarket cap $636B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/xom/earnings",
-  "hash": "cac7e88b4a824ec276c0ab7ec4a00e302d9cf3ba",
-  "stamp": "20261221T230152Z"
+  "hash": "25fd7867de8bae8ff8410436be4048c89b01e6f3",
+  "stamp": "20261222T212843Z"
  },
  "ecb-2026-12-17@market-calendar": {
   "uid": "ecb-2026-12-17@market-calendar",
