@@ -1310,10 +1310,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "BCS earnings",
-  "description": "Barclays PLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.48 (1 analyst estimates)\nSame quarter last year $0.46 (reported 2/10/2026)\nMarket cap $69B\nDate can still move until the company confirms it.",
+  "description": "Barclays PLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.47 (1 analyst estimates)\nSame quarter last year $0.46 (reported 2/10/2026)\nMarket cap $69B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bcs/earnings",
-  "hash": "abe7bc3211d986063d57198b6afc71e1ea2c51c2",
-  "stamp": "20261221T230152Z"
+  "hash": "a50a1aa1f698121cff8f2dd0592a31a0a837e47e",
+  "stamp": "20261222T113828Z"
  },
  "earnings-bdx-dec-2026@market-calendar": {
   "uid": "earnings-bdx-dec-2026@market-calendar",
@@ -2150,10 +2150,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "EW earnings",
-  "description": "Edwards Lifesciences Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.66 (10 analyst estimates)\nSame quarter last year $0.58 (reported 2/10/2026)\nMarket cap $61B\nDate can still move until the company confirms it.",
+  "description": "Edwards Lifesciences Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.65 (9 analyst estimates)\nSame quarter last year $0.58 (reported 2/10/2026)\nMarket cap $61B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ew/earnings",
-  "hash": "1ebf824e9a696ed35ec89938293ef1346221b209",
-  "stamp": "20261217T203429Z"
+  "hash": "e5106013dde48298a5bd757b95e2ea6b606ec6ec",
+  "stamp": "20261222T113828Z"
  },
  "earnings-fast-dec-2026@market-calendar": {
   "uid": "earnings-fast-dec-2026@market-calendar",
@@ -4110,10 +4110,10 @@
   "start": "20270201",
   "end": "20270202",
   "summary": "SPG earnings",
-  "description": "Simon Property Group, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.60 (6 analyst estimates)\nSame quarter last year $3.49 (reported 2/02/2026)\nMarket cap $71B\nDate can still move until the company confirms it.",
+  "description": "Simon Property Group, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.61 (6 analyst estimates)\nSame quarter last year $3.49 (reported 2/02/2026)\nMarket cap $71B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/spg/earnings",
-  "hash": "d1230348f58dfc3e699395c4e05e255f5120de03",
-  "stamp": "20261221T230152Z"
+  "hash": "8ecd2046bd900d0a3ce1baca900d53661f6950dc",
+  "stamp": "20261222T113828Z"
  },
  "earnings-spgi-dec-2026@market-calendar": {
   "uid": "earnings-spgi-dec-2026@market-calendar",

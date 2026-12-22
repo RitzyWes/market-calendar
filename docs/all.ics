@@ -2469,14 +2469,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/pltr/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-spg-dec-2026@market-calendar
-DTSTAMP:20261221T230152Z
+DTSTAMP:20261222T113828Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:SPG earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Simon Property Group\, Inc.\nTime of day not announced\nFiscal 
- quarter ending Dec/2026\nEPS forecast $3.60 (6 analyst estimates)\nSame qu
+ quarter ending Dec/2026\nEPS forecast $3.61 (6 analyst estimates)\nSame qu
  arter last year $3.49 (reported 2/02/2026)\nMarket cap $71B\nDate can stil
  l move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/spg/earnings
@@ -3886,14 +3886,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/azn/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-bcs-dec-2026@market-calendar
-DTSTAMP:20261221T230152Z
+DTSTAMP:20261222T113828Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:BCS earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Barclays PLC\nTime of day not announced\nFiscal quarter ending 
- Dec/2026\nEPS forecast $0.48 (1 analyst estimates)\nSame quarter last year
+ Dec/2026\nEPS forecast $0.47 (1 analyst estimates)\nSame quarter last year
   $0.46 (reported 2/10/2026)\nMarket cap $69B\nDate can still move until th
  e company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/bcs/earnings
@@ -3970,16 +3970,16 @@ URL:https://www.nasdaq.com/market-activity/stocks/ecl/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-ew-dec-2026@market-calendar
-DTSTAMP:20261217T203429Z
+DTSTAMP:20261222T113828Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:EW earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Edwards Lifesciences Corporation\nTime of day not announced\nFi
- scal quarter ending Dec/2026\nEPS forecast $0.66 (10 analyst estimates)\nS
- ame quarter last year $0.58 (reported 2/10/2026)\nMarket cap $61B\nDate ca
- n still move until the company confirms it.
+ scal quarter ending Dec/2026\nEPS forecast $0.65 (9 analyst estimates)\nSa
+ me quarter last year $0.58 (reported 2/10/2026)\nMarket cap $61B\nDate can
+  still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/ew/earnings
 END:VEVENT
 BEGIN:VEVENT
