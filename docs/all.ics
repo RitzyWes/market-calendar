@@ -1884,14 +1884,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/gm/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-hona-dec-2026@market-calendar
-DTSTAMP:20261218T203205Z
+DTSTAMP:20261223T112952Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:HONA earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Honeywell Aerospace Inc.\nTime of day not announced\nFiscal qua
- rter ending Dec/2026\nEPS forecast $2.12 (5 analyst estimates)\nMarket cap
+ rter ending Dec/2026\nEPS forecast $2.12 (4 analyst estimates)\nMarket cap
   $54B\nDate can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/hona/earnings
 END:VEVENT
@@ -2063,20 +2063,6 @@ DESCRIPTION:United Rentals\, Inc.\nTime of day not announced\nFiscal quarte
   last year $11.09 (reported 1/28/2026)\nMarket cap $69B\nDate can still mo
  ve until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/uri/earnings
-END:VEVENT
-BEGIN:VEVENT
-UID:earnings-wm-dec-2026@market-calendar
-DTSTAMP:20261218T203205Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:WM earnings
-TRANSP:TRANSPARENT
-CATEGORIES:Earnings
-DESCRIPTION:Waste Management\, Inc.\nTime of day not announced\nFiscal quar
- ter ending Dec/2026\nEPS forecast $2.06 (10 analyst estimates)\nSame quart
- er last year $1.93 (reported 1/28/2026)\nMarket cap $94B\nDate can still m
- ove until the company confirms it.
-URL:https://www.nasdaq.com/market-activity/stocks/wm/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc-2027-01-27@market-calendar
@@ -3118,17 +3104,32 @@ URL:https://www.nasdaq.com/market-activity/stocks/uber/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-ubs-dec-2026@market-calendar
-DTSTAMP:20261222T212843Z
+DTSTAMP:20261223T112952Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:UBS earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:UBS AG\nTime of day not announced\nFiscal quarter ending Dec/20
- 26\nEPS forecast $0.91 (2 analyst estimates)\nSame quarter last year $0.37
+ 26\nEPS forecast $0.88 (2 analyst estimates)\nSame quarter last year $0.37
   (reported 2/04/2026)\nMarket cap $135B\nDate can still move until the com
  pany confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/ubs/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-wm-dec-2026@market-calendar
+DTSTAMP:20261223T112952Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:WM earnings (after close)
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Waste Management\, Inc.\nAfter the US market closes at 16:00 Ne
+ w York time (22:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecas
+ t $2.06 (10 analyst estimates)\nSame quarter last year $1.93 (reported 1/2
+ 8/2026)\nMarket cap $94B\nDate can still move until the company confirms i
+ t.
+URL:https://www.nasdaq.com/market-activity/stocks/wm/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-aapl-dec-2026@market-calendar

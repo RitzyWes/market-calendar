@@ -2430,10 +2430,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "HONA earnings",
-  "description": "Honeywell Aerospace Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.12 (5 analyst estimates)\nMarket cap $54B\nDate can still move until the company confirms it.",
+  "description": "Honeywell Aerospace Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.12 (4 analyst estimates)\nMarket cap $54B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/hona/earnings",
-  "hash": "28c13d0ecc0134eaf97bc3d12c20e981499269e4",
-  "stamp": "20261218T203205Z"
+  "hash": "58e907f5d0a5eb8ce780319fdabbbeb9c99f47b8",
+  "stamp": "20261223T112952Z"
  },
  "earnings-hood-dec-2026@market-calendar": {
   "uid": "earnings-hood-dec-2026@market-calendar",
@@ -4488,10 +4488,10 @@
   "start": "20270203",
   "end": "20270204",
   "summary": "UBS earnings",
-  "description": "UBS AG\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.91 (2 analyst estimates)\nSame quarter last year $0.37 (reported 2/04/2026)\nMarket cap $135B\nDate can still move until the company confirms it.",
+  "description": "UBS AG\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.88 (2 analyst estimates)\nSame quarter last year $0.37 (reported 2/04/2026)\nMarket cap $135B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ubs/earnings",
-  "hash": "9e9a490e806fab5a81d038ee1bf8fed7f38aa635",
-  "stamp": "20261222T212843Z"
+  "hash": "3eab8de3602d34a53186ce002a697357b3b9ac70",
+  "stamp": "20261223T112952Z"
  },
  "earnings-unh-dec-2026@market-calendar": {
   "uid": "earnings-unh-dec-2026@market-calendar",
@@ -4694,14 +4694,14 @@
   "source": "earnings",
   "feed": "earnings",
   "allday": true,
-  "day": "2027-01-27",
-  "start": "20270127",
-  "end": "20270128",
-  "summary": "WM earnings",
-  "description": "Waste Management, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.06 (10 analyst estimates)\nSame quarter last year $1.93 (reported 1/28/2026)\nMarket cap $94B\nDate can still move until the company confirms it.",
+  "day": "2027-02-03",
+  "start": "20270203",
+  "end": "20270204",
+  "summary": "WM earnings (after close)",
+  "description": "Waste Management, Inc.\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $2.06 (10 analyst estimates)\nSame quarter last year $1.93 (reported 1/28/2026)\nMarket cap $94B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/wm/earnings",
-  "hash": "df1943848df948d753ea4239f7e6cb873451941a",
-  "stamp": "20261218T203205Z"
+  "hash": "46a5d7b05c7fac1f3b187cdc69214f31ffbd5cb5",
+  "stamp": "20261223T112952Z"
  },
  "earnings-wmb-dec-2026@market-calendar": {
   "uid": "earnings-wmb-dec-2026@market-calendar",
