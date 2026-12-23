@@ -939,7 +939,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/spcx/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-kmi-dec-2026@market-calendar
-DTSTAMP:20261221T230152Z
+DTSTAMP:20261223T022212Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:KMI earnings
@@ -947,13 +947,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Kinder Morgan\, Inc.\nTime of day not announced\nFiscal quarter
   ending Dec/2026\nEPS forecast $0.37 (9 analyst estimates)\nSame quarter l
- ast year $0.39 (reported 1/21/2026)\nMarket cap $72B\nDate can still move 
+ ast year $0.39 (reported 1/21/2026)\nMarket cap $74B\nDate can still move 
  until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/kmi/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-schw-dec-2026@market-calendar
-DTSTAMP:20261221T230152Z
+DTSTAMP:20261223T022212Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:SCHW earnings
@@ -961,13 +961,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:The Charles Schwab Corporation\nTime of day not announced\nFisc
  al quarter ending Dec/2026\nEPS forecast $1.70 (11 analyst estimates)\nSam
- e quarter last year $1.39 (reported 1/21/2026)\nMarket cap $160B\nDate can
+ e quarter last year $1.39 (reported 1/21/2026)\nMarket cap $162B\nDate can
   still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/schw/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-tel-dec-2026@market-calendar
-DTSTAMP:20261221T230152Z
+DTSTAMP:20261223T022212Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:TEL earnings
@@ -975,7 +975,7 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:TE Connectivity plc\nTime of day not announced\nFiscal quarter 
  ending Dec/2026\nEPS forecast $3.30 (3 analyst estimates)\nSame quarter la
- st year $2.72 (reported 1/21/2026)\nMarket cap $61B\nDate can still move u
+ st year $2.72 (reported 1/21/2026)\nMarket cap $62B\nDate can still move u
  ntil the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/tel/earnings
 END:VEVENT

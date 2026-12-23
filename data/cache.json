@@ -2766,10 +2766,10 @@
   "start": "20270120",
   "end": "20270121",
   "summary": "KMI earnings",
-  "description": "Kinder Morgan, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.37 (9 analyst estimates)\nSame quarter last year $0.39 (reported 1/21/2026)\nMarket cap $72B\nDate can still move until the company confirms it.",
+  "description": "Kinder Morgan, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.37 (9 analyst estimates)\nSame quarter last year $0.39 (reported 1/21/2026)\nMarket cap $74B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/kmi/earnings",
-  "hash": "f5d724dd7257f35d3631003caa668819c3b45803",
-  "stamp": "20261221T230152Z"
+  "hash": "fbc6a9a1d930067b1655de038c02a55e46c64c85",
+  "stamp": "20261223T022212Z"
  },
  "earnings-ko-dec-2026@market-calendar": {
   "uid": "earnings-ko-dec-2026@market-calendar",
@@ -3942,10 +3942,10 @@
   "start": "20270120",
   "end": "20270121",
   "summary": "SCHW earnings",
-  "description": "The Charles Schwab Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.70 (11 analyst estimates)\nSame quarter last year $1.39 (reported 1/21/2026)\nMarket cap $160B\nDate can still move until the company confirms it.",
+  "description": "The Charles Schwab Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.70 (11 analyst estimates)\nSame quarter last year $1.39 (reported 1/21/2026)\nMarket cap $162B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/schw/earnings",
-  "hash": "23a65acfbad4f0736c307d8b0d15ab99920903bb",
-  "stamp": "20261221T230152Z"
+  "hash": "50e1e51fa8fb378c4eb7c9aa862c967db12659d6",
+  "stamp": "20261223T022212Z"
  },
  "earnings-shel-dec-2026@market-calendar": {
   "uid": "earnings-shel-dec-2026@market-calendar",
@@ -4278,10 +4278,10 @@
   "start": "20270120",
   "end": "20270121",
   "summary": "TEL earnings",
-  "description": "TE Connectivity plc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.30 (3 analyst estimates)\nSame quarter last year $2.72 (reported 1/21/2026)\nMarket cap $61B\nDate can still move until the company confirms it.",
+  "description": "TE Connectivity plc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.30 (3 analyst estimates)\nSame quarter last year $2.72 (reported 1/21/2026)\nMarket cap $62B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/tel/earnings",
-  "hash": "ab60b854e48e7617abbbea6f09b6948c2ead4af8",
-  "stamp": "20261221T230152Z"
+  "hash": "dbf49fa7e50302a6afe2fe8eaecd038c6b0dd084",
+  "stamp": "20261223T022212Z"
  },
  "earnings-tfc-dec-2026@market-calendar": {
   "uid": "earnings-tfc-dec-2026@market-calendar",
