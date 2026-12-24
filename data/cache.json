@@ -819,11 +819,11 @@
   "day": "2027-01-27",
   "start": "20270127",
   "end": "20270128",
-  "summary": "ADP earnings",
-  "description": "Automatic Data Processing, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.91 (6 analyst estimates)\nSame quarter last year $2.62 (reported 1/28/2026)\nMarket cap $123B\nDate can still move until the company confirms it.",
+  "summary": "ADP earnings (before open)",
+  "description": "Automatic Data Processing, Inc.\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $2.91 (6 analyst estimates)\nSame quarter last year $2.62 (reported 1/28/2026)\nMarket cap $123B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/adp/earnings",
-  "hash": "60039d7cba258078f5d12a3843417332ff1effbd",
-  "stamp": "20261223T212016Z"
+  "hash": "44e91cfbf3347feeff63945ff4eb9ca8b193f7a6",
+  "stamp": "20261224T112931Z"
  },
  "earnings-adsk-oct-2026@market-calendar": {
   "uid": "earnings-adsk-oct-2026@market-calendar",
@@ -1464,10 +1464,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "BP earnings",
-  "description": "BP p.l.c.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.99 (5 analyst estimates)\nSame quarter last year $0.60 (reported 2/10/2026)\nMarket cap $114B\nDate can still move until the company confirms it.",
+  "description": "BP p.l.c.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.98 (5 analyst estimates)\nSame quarter last year $0.60 (reported 2/10/2026)\nMarket cap $114B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bp/earnings",
-  "hash": "5152a5725b686c5e0d172c5e49251b2bff4db41c",
-  "stamp": "20261223T212016Z"
+  "hash": "96524400059cb74ab5cf5cc53237ddc62e0f3a9d",
+  "stamp": "20261224T112931Z"
  },
  "earnings-bsx-dec-2026@market-calendar": {
   "uid": "earnings-bsx-dec-2026@market-calendar",
@@ -3438,10 +3438,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "NUE earnings (after close)",
-  "description": "Nucor Corporation\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $6.72 (1 analyst estimates)\nSame quarter last year $1.73 (reported 1/26/2026)\nMarket cap $61B\nDate can still move until the company confirms it.",
+  "description": "Nucor Corporation\nAfter the US market closes at 16:00 New York time (22:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $6.72 (2 analyst estimates)\nSame quarter last year $1.73 (reported 1/26/2026)\nMarket cap $61B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/nue/earnings",
-  "hash": "580ef6221576f5dc9c690213089c6a0db5e0fe98",
-  "stamp": "20261223T212016Z"
+  "hash": "e7248005d639a6b930b754930c98d57b62944c51",
+  "stamp": "20261224T112931Z"
  },
  "earnings-nvda-oct-2026@market-calendar": {
   "uid": "earnings-nvda-oct-2026@market-calendar",

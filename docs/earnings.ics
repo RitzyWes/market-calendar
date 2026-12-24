@@ -1325,16 +1325,17 @@ URL:https://www.nasdaq.com/market-activity/stocks/ups/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-adp-dec-2026@market-calendar
-DTSTAMP:20261223T212016Z
+DTSTAMP:20261224T112931Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:ADP earnings
+SUMMARY:ADP earnings (before open)
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
-DESCRIPTION:Automatic Data Processing\, Inc.\nTime of day not announced\nFi
- scal quarter ending Dec/2026\nEPS forecast $2.91 (6 analyst estimates)\nSa
- me quarter last year $2.62 (reported 1/28/2026)\nMarket cap $123B\nDate ca
- n still move until the company confirms it.
+DESCRIPTION:Automatic Data Processing\, Inc.\nBefore the US market opens\; 
+ results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quart
+ er ending Dec/2026\nEPS forecast $2.91 (6 analyst estimates)\nSame quarter
+  last year $2.62 (reported 1/28/2026)\nMarket cap $123B\nDate can still mo
+ ve until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/adp/earnings
 END:VEVENT
 BEGIN:VEVENT
@@ -1554,7 +1555,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/now/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-nue-dec-2026@market-calendar
-DTSTAMP:20261223T212016Z
+DTSTAMP:20261224T112931Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:NUE earnings (after close)
@@ -1562,7 +1563,7 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Nucor Corporation\nAfter the US market closes at 16:00 New York
   time (22:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $6.7
- 2 (1 analyst estimates)\nSame quarter last year $1.73 (reported 1/26/2026)
+ 2 (2 analyst estimates)\nSame quarter last year $1.73 (reported 1/26/2026)
  \nMarket cap $61B\nDate can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/nue/earnings
 END:VEVENT
@@ -3440,14 +3441,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/bcs/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-bp-dec-2026@market-calendar
-DTSTAMP:20261223T212016Z
+DTSTAMP:20261224T112931Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:BP earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:BP p.l.c.\nTime of day not announced\nFiscal quarter ending Dec
- /2026\nEPS forecast $1.99 (5 analyst estimates)\nSame quarter last year $0
+ /2026\nEPS forecast $1.98 (5 analyst estimates)\nSame quarter last year $0
  .60 (reported 2/10/2026)\nMarket cap $114B\nDate can still move until the 
  company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/bp/earnings
