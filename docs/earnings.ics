@@ -3178,14 +3178,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/sap/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-shel-dec-2026@market-calendar
-DTSTAMP:20261224T211833Z
+DTSTAMP:20261225T113243Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:SHEL earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Shell PLC\nTime of day not announced\nFiscal quarter ending Dec
- /2026\nEPS forecast $3.32 (4 analyst estimates)\nSame quarter last year $1
+ /2026\nEPS forecast $3.46 (4 analyst estimates)\nSame quarter last year $1
  .14 (reported 2/05/2026)\nMarket cap $275B\nDate can still move until the 
  company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/shel/earnings
@@ -3457,14 +3457,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/bcs/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-bp-dec-2026@market-calendar
-DTSTAMP:20261224T211833Z
+DTSTAMP:20261225T113243Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:BP earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:BP p.l.c.\nTime of day not announced\nFiscal quarter ending Dec
- /2026\nEPS forecast $1.98 (5 analyst estimates)\nSame quarter last year $0
+ /2026\nEPS forecast $2.01 (5 analyst estimates)\nSame quarter last year $0
  .60 (reported 2/10/2026)\nMarket cap $113B\nDate can still move until the 
  company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/bp/earnings

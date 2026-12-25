@@ -8,31 +8,6 @@ X-WR-CALDESC:Earnings\, IPOs\, central bank decisions and US economic data.
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:bea-84d38d69-e462-4dc2-8f9b-636779fcced5@market-calendar
-DTSTAMP:20261113T105304Z
-DTSTART:20260826T123000Z
-DTEND:20260826T130000Z
-SUMMARY:US GDP (Second Estimate) and Corporate Profits\, 2nd Quarter 2026
-TRANSP:TRANSPARENT
-CATEGORIES:Fed\, ECB & US data
-DESCRIPTION:GDP (Second Estimate) and Corporate Profits\, 2nd Quarter 2026\
- nReleased by the Bureau of Economic Analysis at 08:30 New York time (14:30
-  Amsterdam).
-URL:https://www.bea.gov/news/schedule
-END:VEVENT
-BEGIN:VEVENT
-UID:bea-b279abe1-573d-4a3d-97c5-a2823b52054c@market-calendar
-DTSTAMP:20261113T105304Z
-DTSTART:20260826T123000Z
-DTEND:20260826T130000Z
-SUMMARY:US PCE inflation (Personal Income and Outlays\, July 2026)
-TRANSP:TRANSPARENT
-CATEGORIES:Fed\, ECB & US data
-DESCRIPTION:Personal Income and Outlays\, July 2026\nReleased by the Bureau
-  of Economic Analysis at 08:30 New York time (14:30 Amsterdam).
-URL:https://www.bea.gov/news/schedule
-END:VEVENT
-BEGIN:VEVENT
 UID:bea-1ef7db54-9b66-40b0-9518-932b3fb76e11@market-calendar
 DTSTAMP:20261113T105304Z
 DTSTART:20260903T123000Z
@@ -3633,14 +3608,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/sap/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-shel-dec-2026@market-calendar
-DTSTAMP:20261224T211833Z
+DTSTAMP:20261225T113243Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:SHEL earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Shell PLC\nTime of day not announced\nFiscal quarter ending Dec
- /2026\nEPS forecast $3.32 (4 analyst estimates)\nSame quarter last year $1
+ /2026\nEPS forecast $3.46 (4 analyst estimates)\nSame quarter last year $1
  .14 (reported 2/05/2026)\nMarket cap $275B\nDate can still move until the 
  company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/shel/earnings
@@ -3938,14 +3913,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/bcs/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-bp-dec-2026@market-calendar
-DTSTAMP:20261224T211833Z
+DTSTAMP:20261225T113243Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:BP earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:BP p.l.c.\nTime of day not announced\nFiscal quarter ending Dec
- /2026\nEPS forecast $1.98 (5 analyst estimates)\nSame quarter last year $0
+ /2026\nEPS forecast $2.01 (5 analyst estimates)\nSame quarter last year $0
  .60 (reported 2/10/2026)\nMarket cap $113B\nDate can still move until the 
  company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/bp/earnings

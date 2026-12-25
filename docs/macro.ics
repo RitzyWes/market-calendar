@@ -9,31 +9,6 @@ X-WR-CALDESC:Fed and ECB rate decisions\, FOMC minutes and major US economi
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:bea-84d38d69-e462-4dc2-8f9b-636779fcced5@market-calendar
-DTSTAMP:20261113T105304Z
-DTSTART:20260826T123000Z
-DTEND:20260826T130000Z
-SUMMARY:US GDP (Second Estimate) and Corporate Profits\, 2nd Quarter 2026
-TRANSP:TRANSPARENT
-CATEGORIES:Fed\, ECB & US data
-DESCRIPTION:GDP (Second Estimate) and Corporate Profits\, 2nd Quarter 2026\
- nReleased by the Bureau of Economic Analysis at 08:30 New York time (14:30
-  Amsterdam).
-URL:https://www.bea.gov/news/schedule
-END:VEVENT
-BEGIN:VEVENT
-UID:bea-b279abe1-573d-4a3d-97c5-a2823b52054c@market-calendar
-DTSTAMP:20261113T105304Z
-DTSTART:20260826T123000Z
-DTEND:20260826T130000Z
-SUMMARY:US PCE inflation (Personal Income and Outlays\, July 2026)
-TRANSP:TRANSPARENT
-CATEGORIES:Fed\, ECB & US data
-DESCRIPTION:Personal Income and Outlays\, July 2026\nReleased by the Bureau
-  of Economic Analysis at 08:30 New York time (14:30 Amsterdam).
-URL:https://www.bea.gov/news/schedule
-END:VEVENT
-BEGIN:VEVENT
 UID:bea-1ef7db54-9b66-40b0-9518-932b3fb76e11@market-calendar
 DTSTAMP:20261113T105304Z
 DTSTART:20260903T123000Z

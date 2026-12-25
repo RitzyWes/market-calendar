@@ -307,20 +307,6 @@
   "hash": "0defa0a99b646bd5b30416e697f0759618dd8424",
   "stamp": "20261113T105304Z"
  },
- "bea-84d38d69-e462-4dc2-8f9b-636779fcced5@market-calendar": {
-  "uid": "bea-84d38d69-e462-4dc2-8f9b-636779fcced5@market-calendar",
-  "source": "bea",
-  "feed": "macro",
-  "allday": false,
-  "day": "2026-08-26",
-  "start": "20260826T123000Z",
-  "end": "20260826T130000Z",
-  "summary": "US GDP (Second Estimate) and Corporate Profits, 2nd Quarter 2026",
-  "description": "GDP (Second Estimate) and Corporate Profits, 2nd Quarter 2026\nReleased by the Bureau of Economic Analysis at 08:30 New York time (14:30 Amsterdam).",
-  "url": "https://www.bea.gov/news/schedule",
-  "hash": "ac6836104795522afe2dff88453592a70036b533",
-  "stamp": "20261113T105304Z"
- },
  "bea-863b8353-4f65-49de-86fb-b692b722fc00@market-calendar": {
   "uid": "bea-863b8353-4f65-49de-86fb-b692b722fc00@market-calendar",
   "source": "bea",
@@ -459,20 +445,6 @@
   "description": "GDP (Advance Estimate), 3rd Quarter 2026\nReleased by the Bureau of Economic Analysis at 08:30 New York time (13:30 Amsterdam).",
   "url": "https://www.bea.gov/news/schedule",
   "hash": "3faba648550ace56ac72c04bf9b4ea2b3f854579",
-  "stamp": "20261113T105304Z"
- },
- "bea-b279abe1-573d-4a3d-97c5-a2823b52054c@market-calendar": {
-  "uid": "bea-b279abe1-573d-4a3d-97c5-a2823b52054c@market-calendar",
-  "source": "bea",
-  "feed": "macro",
-  "allday": false,
-  "day": "2026-08-26",
-  "start": "20260826T123000Z",
-  "end": "20260826T130000Z",
-  "summary": "US PCE inflation (Personal Income and Outlays, July 2026)",
-  "description": "Personal Income and Outlays, July 2026\nReleased by the Bureau of Economic Analysis at 08:30 New York time (14:30 Amsterdam).",
-  "url": "https://www.bea.gov/news/schedule",
-  "hash": "9857810a867b305fa1c73de2ed0b444ea42c94df",
   "stamp": "20261113T105304Z"
  },
  "bea-bff6f863-4cbc-43e7-a895-80d020f4ea6e@market-calendar": {
@@ -1492,10 +1464,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "BP earnings",
-  "description": "BP p.l.c.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.98 (5 analyst estimates)\nSame quarter last year $0.60 (reported 2/10/2026)\nMarket cap $113B\nDate can still move until the company confirms it.",
+  "description": "BP p.l.c.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.01 (5 analyst estimates)\nSame quarter last year $0.60 (reported 2/10/2026)\nMarket cap $113B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bp/earnings",
-  "hash": "38e0505254907a7fb7a19476ea2b216109e6f41a",
-  "stamp": "20261224T211833Z"
+  "hash": "3a9c0f1f44871c94e3f28183683a9bf09075dfde",
+  "stamp": "20261225T113243Z"
  },
  "earnings-bsx-dec-2026@market-calendar": {
   "uid": "earnings-bsx-dec-2026@market-calendar",
@@ -4152,10 +4124,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "SHEL earnings",
-  "description": "Shell PLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.32 (4 analyst estimates)\nSame quarter last year $1.14 (reported 2/05/2026)\nMarket cap $275B\nDate can still move until the company confirms it.",
+  "description": "Shell PLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.46 (4 analyst estimates)\nSame quarter last year $1.14 (reported 2/05/2026)\nMarket cap $275B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/shel/earnings",
-  "hash": "1ac2aae019e7f4d3fd1e1f18bf661e2ad3dd814a",
-  "stamp": "20261224T211833Z"
+  "hash": "36687e5416f48f8f56b3fbb9ddba9e13cc3a6dc7",
+  "stamp": "20261225T113243Z"
  },
  "earnings-shop-dec-2026@market-calendar": {
   "uid": "earnings-shop-dec-2026@market-calendar",
