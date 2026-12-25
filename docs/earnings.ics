@@ -1628,14 +1628,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/t/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-tsla-dec-2026@market-calendar
-DTSTAMP:20261223T212016Z
+DTSTAMP:20261225T211950Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:TSLA earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Tesla\, Inc. \nTime of day not announced\nFiscal quarter ending
-  Dec/2026\nEPS forecast $0.24 (11 analyst estimates)\nSame quarter last ye
+  Dec/2026\nEPS forecast $0.25 (11 analyst estimates)\nSame quarter last ye
  ar $0.31 (reported 1/28/2026)\nMarket cap $1.6T\nDate can still move until
   the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/tsla/earnings
@@ -1784,14 +1784,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/vlo/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-aon-dec-2026@market-calendar
-DTSTAMP:20261223T212016Z
+DTSTAMP:20261225T211950Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:AON earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Aon plc\nTime of day not announced\nFiscal quarter ending Dec/2
- 026\nEPS forecast $4.70 (10 analyst estimates)\nSame quarter last year $4.
+ 026\nEPS forecast $4.71 (10 analyst estimates)\nSame quarter last year $4.
  85 (reported 1/30/2026)\nMarket cap $69B\nDate can still move until the co
  mpany confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/aon/earnings
@@ -3178,14 +3178,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/sap/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-shel-dec-2026@market-calendar
-DTSTAMP:20261225T113243Z
+DTSTAMP:20261225T211950Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:SHEL earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Shell PLC\nTime of day not announced\nFiscal quarter ending Dec
- /2026\nEPS forecast $3.46 (4 analyst estimates)\nSame quarter last year $1
+ /2026\nEPS forecast $3.32 (4 analyst estimates)\nSame quarter last year $1
  .14 (reported 2/05/2026)\nMarket cap $275B\nDate can still move until the 
  company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/shel/earnings
@@ -4251,5 +4251,89 @@ DESCRIPTION:Occidental Petroleum Corporation\nTime of day not announced\nFi
  me quarter last year $0.31 (reported 2/18/2026)\nMarket cap $52B\nDate can
   still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/oxy/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-de-jan-2027@market-calendar
+DTSTAMP:20261225T211950Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:DE earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Deere & Company\nTime of day not announced\nFiscal quarter endi
+ ng Jan/2027\nEPS forecast $2.91 (8 analyst estimates)\nSame quarter last y
+ ear $2.42 (reported 2/19/2026)\nMarket cap $172B\nDate can still move unti
+ l the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/de/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-nem-dec-2026@market-calendar
+DTSTAMP:20261225T211950Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:NEM earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Newmont Corporation\nTime of day not announced\nFiscal quarter 
+ ending Dec/2026\nEPS forecast $1.97 (5 analyst estimates)\nSame quarter la
+ st year $2.52 (reported 2/19/2026)\nMarket cap $112B\nDate can still move 
+ until the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/nem/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-pwr-dec-2026@market-calendar
+DTSTAMP:20261225T211950Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:PWR earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Quanta Services\, Inc.\nTime of day not announced\nFiscal quart
+ er ending Dec/2026\nEPS forecast $4.80 (10 analyst estimates)\nSame quarte
+ r last year $2.89 (reported 2/19/2026)\nMarket cap $100B\nDate can still m
+ ove until the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/pwr/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-so-dec-2026@market-calendar
+DTSTAMP:20261225T211950Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:SO earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Southern Company (The)\nTime of day not announced\nFiscal quart
+ er ending Dec/2026\nEPS forecast $0.32 (5 analyst estimates)\nSame quarter
+  last year $0.55 (reported 2/19/2026)\nMarket cap $109B\nDate can still mo
+ ve until the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/so/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-trgp-dec-2026@market-calendar
+DTSTAMP:20261225T211950Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:TRGP earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Targa Resources\, Inc.\nTime of day not announced\nFiscal quart
+ er ending Dec/2026\nEPS forecast $2.89 (8 analyst estimates)\nSame quarter
+  last year $2.51 (reported 2/19/2026)\nMarket cap $67B\nDate can still mov
+ e until the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/trgp/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-wmt-jan-2027@market-calendar
+DTSTAMP:20261225T211950Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:WMT earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Walmart Inc.\nTime of day not announced\nFiscal quarter ending 
+ Jan/2027\nEPS forecast $0.77 (14 analyst estimates)\nSame quarter last yea
+ r $0.74 (reported 2/19/2026)\nMarket cap $977B\nDate can still move until 
+ the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/wmt/earnings
 END:VEVENT
 END:VCALENDAR

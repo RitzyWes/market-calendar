@@ -1016,10 +1016,10 @@
   "start": "20270129",
   "end": "20270130",
   "summary": "AON earnings",
-  "description": "Aon plc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.70 (10 analyst estimates)\nSame quarter last year $4.85 (reported 1/30/2026)\nMarket cap $69B\nDate can still move until the company confirms it.",
+  "description": "Aon plc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.71 (10 analyst estimates)\nSame quarter last year $4.85 (reported 1/30/2026)\nMarket cap $69B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/aon/earnings",
-  "hash": "1c796ce8c1e3bfb80ab8bb4085d4731963cb5853",
-  "stamp": "20261223T212016Z"
+  "hash": "dfc2d6d9292ab726357fb725301934945519f8c8",
+  "stamp": "20261225T211950Z"
  },
  "earnings-apd-dec-2026@market-calendar": {
   "uid": "earnings-apd-dec-2026@market-calendar",
@@ -1972,6 +1972,20 @@
   "url": "https://www.nasdaq.com/market-activity/stocks/ddog/earnings",
   "hash": "327a7a83bd86c8e8f66babaf5b497908cd23a974",
   "stamp": "20261224T211833Z"
+ },
+ "earnings-de-jan-2027@market-calendar": {
+  "uid": "earnings-de-jan-2027@market-calendar",
+  "source": "earnings",
+  "feed": "earnings",
+  "allday": true,
+  "day": "2027-02-18",
+  "start": "20270218",
+  "end": "20270219",
+  "summary": "DE earnings",
+  "description": "Deere & Company\nTime of day not announced\nFiscal quarter ending Jan/2027\nEPS forecast $2.91 (8 analyst estimates)\nSame quarter last year $2.42 (reported 2/19/2026)\nMarket cap $172B\nDate can still move until the company confirms it.",
+  "url": "https://www.nasdaq.com/market-activity/stocks/de/earnings",
+  "hash": "74462b0a5d9e7f066de868f481a0ac7a20a9dd36",
+  "stamp": "20261225T211950Z"
  },
  "earnings-de-oct-2026@market-calendar": {
   "uid": "earnings-de-oct-2026@market-calendar",
@@ -3429,6 +3443,20 @@
   "hash": "b64ba7d718fa509e621a8d28f706746bbbc1ce2c",
   "stamp": "20261224T211833Z"
  },
+ "earnings-nem-dec-2026@market-calendar": {
+  "uid": "earnings-nem-dec-2026@market-calendar",
+  "source": "earnings",
+  "feed": "earnings",
+  "allday": true,
+  "day": "2027-02-18",
+  "start": "20270218",
+  "end": "20270219",
+  "summary": "NEM earnings",
+  "description": "Newmont Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.97 (5 analyst estimates)\nSame quarter last year $2.52 (reported 2/19/2026)\nMarket cap $112B\nDate can still move until the company confirms it.",
+  "url": "https://www.nasdaq.com/market-activity/stocks/nem/earnings",
+  "hash": "305bb581a917bc73834ca981717917a0df08e9ec",
+  "stamp": "20261225T211950Z"
+ },
  "earnings-net-dec-2026@market-calendar": {
   "uid": "earnings-net-dec-2026@market-calendar",
   "source": "earnings",
@@ -3919,6 +3947,20 @@
   "hash": "e2e69108f3cd1c520cbd3c833eb72a586410ac5d",
   "stamp": "20261223T212016Z"
  },
+ "earnings-pwr-dec-2026@market-calendar": {
+  "uid": "earnings-pwr-dec-2026@market-calendar",
+  "source": "earnings",
+  "feed": "earnings",
+  "allday": true,
+  "day": "2027-02-18",
+  "start": "20270218",
+  "end": "20270219",
+  "summary": "PWR earnings",
+  "description": "Quanta Services, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $4.80 (10 analyst estimates)\nSame quarter last year $2.89 (reported 2/19/2026)\nMarket cap $100B\nDate can still move until the company confirms it.",
+  "url": "https://www.nasdaq.com/market-activity/stocks/pwr/earnings",
+  "hash": "0d7c1ca60f10b78a0b4c23774e9ab22a9aa1a79d",
+  "stamp": "20261225T211950Z"
+ },
  "earnings-qcom-dec-2026@market-calendar": {
   "uid": "earnings-qcom-dec-2026@market-calendar",
   "source": "earnings",
@@ -4124,10 +4166,10 @@
   "start": "20270204",
   "end": "20270205",
   "summary": "SHEL earnings",
-  "description": "Shell PLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.46 (4 analyst estimates)\nSame quarter last year $1.14 (reported 2/05/2026)\nMarket cap $275B\nDate can still move until the company confirms it.",
+  "description": "Shell PLC\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.32 (4 analyst estimates)\nSame quarter last year $1.14 (reported 2/05/2026)\nMarket cap $275B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/shel/earnings",
-  "hash": "36687e5416f48f8f56b3fbb9ddba9e13cc3a6dc7",
-  "stamp": "20261225T113243Z"
+  "hash": "1ac2aae019e7f4d3fd1e1f18bf661e2ad3dd814a",
+  "stamp": "20261225T211950Z"
  },
  "earnings-shop-dec-2026@market-calendar": {
   "uid": "earnings-shop-dec-2026@market-calendar",
@@ -4254,6 +4296,20 @@
   "url": "https://www.nasdaq.com/market-activity/stocks/sny/earnings",
   "hash": "5f79a2991dd6c67f09a82f283cb0fcce95c269c5",
   "stamp": "20261224T211833Z"
+ },
+ "earnings-so-dec-2026@market-calendar": {
+  "uid": "earnings-so-dec-2026@market-calendar",
+  "source": "earnings",
+  "feed": "earnings",
+  "allday": true,
+  "day": "2027-02-18",
+  "start": "20270218",
+  "end": "20270219",
+  "summary": "SO earnings",
+  "description": "Southern Company (The)\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.32 (5 analyst estimates)\nSame quarter last year $0.55 (reported 2/19/2026)\nMarket cap $109B\nDate can still move until the company confirms it.",
+  "url": "https://www.nasdaq.com/market-activity/stocks/so/earnings",
+  "hash": "738fa62cb4f602e12a74ba4128b0c4554cd4a87d",
+  "stamp": "20261225T211950Z"
  },
  "earnings-sony-dec-2026@market-calendar": {
   "uid": "earnings-sony-dec-2026@market-calendar",
@@ -4535,6 +4591,20 @@
   "hash": "83752867d03eef535f5acca6b07b8dd9b44de4e3",
   "stamp": "20261224T211833Z"
  },
+ "earnings-trgp-dec-2026@market-calendar": {
+  "uid": "earnings-trgp-dec-2026@market-calendar",
+  "source": "earnings",
+  "feed": "earnings",
+  "allday": true,
+  "day": "2027-02-18",
+  "start": "20270218",
+  "end": "20270219",
+  "summary": "TRGP earnings",
+  "description": "Targa Resources, Inc.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.89 (8 analyst estimates)\nSame quarter last year $2.51 (reported 2/19/2026)\nMarket cap $67B\nDate can still move until the company confirms it.",
+  "url": "https://www.nasdaq.com/market-activity/stocks/trgp/earnings",
+  "hash": "99adfd8756dd061c762cdb47700aa6cc8a7657ed",
+  "stamp": "20261225T211950Z"
+ },
  "earnings-trp-dec-2026@market-calendar": {
   "uid": "earnings-trp-dec-2026@market-calendar",
   "source": "earnings",
@@ -4572,10 +4642,10 @@
   "start": "20270127",
   "end": "20270128",
   "summary": "TSLA earnings",
-  "description": "Tesla, Inc. \nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.24 (11 analyst estimates)\nSame quarter last year $0.31 (reported 1/28/2026)\nMarket cap $1.6T\nDate can still move until the company confirms it.",
+  "description": "Tesla, Inc. \nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.25 (11 analyst estimates)\nSame quarter last year $0.31 (reported 1/28/2026)\nMarket cap $1.6T\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/tsla/earnings",
-  "hash": "9ea3755118661791cc55987ed0930ed37bc61ee1",
-  "stamp": "20261223T212016Z"
+  "hash": "9ab6baee6b523f6dcfd7ea41ee7de2e09c57a31f",
+  "stamp": "20261225T211950Z"
  },
  "earnings-tsm-dec-2026@market-calendar": {
   "uid": "earnings-tsm-dec-2026@market-calendar",
@@ -4898,6 +4968,20 @@
   "url": "https://www.nasdaq.com/market-activity/stocks/wmb/earnings",
   "hash": "162e4941cf84c093641304fab1ee3306572d3d05",
   "stamp": "20261224T211833Z"
+ },
+ "earnings-wmt-jan-2027@market-calendar": {
+  "uid": "earnings-wmt-jan-2027@market-calendar",
+  "source": "earnings",
+  "feed": "earnings",
+  "allday": true,
+  "day": "2027-02-18",
+  "start": "20270218",
+  "end": "20270219",
+  "summary": "WMT earnings",
+  "description": "Walmart Inc.\nTime of day not announced\nFiscal quarter ending Jan/2027\nEPS forecast $0.77 (14 analyst estimates)\nSame quarter last year $0.74 (reported 2/19/2026)\nMarket cap $977B\nDate can still move until the company confirms it.",
+  "url": "https://www.nasdaq.com/market-activity/stocks/wmt/earnings",
+  "hash": "5760f1e17e64247322291efcbca602db0812b81e",
+  "stamp": "20261225T211950Z"
  },
  "earnings-wmt-oct-2026@market-calendar": {
   "uid": "earnings-wmt-oct-2026@market-calendar",
