@@ -1464,10 +1464,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "BP earnings",
-  "description": "BP p.l.c.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.01 (5 analyst estimates)\nSame quarter last year $0.60 (reported 2/10/2026)\nMarket cap $113B\nDate can still move until the company confirms it.",
+  "description": "BP p.l.c.\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $2.10 (5 analyst estimates)\nSame quarter last year $0.60 (reported 2/10/2026)\nMarket cap $113B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bp/earnings",
-  "hash": "3a9c0f1f44871c94e3f28183683a9bf09075dfde",
-  "stamp": "20261226T105915Z"
+  "hash": "cb08e0154fa51fbfcbdaf0c75e1532658b821110",
+  "stamp": "20261229T123451Z"
  },
  "earnings-bsx-dec-2026@market-calendar": {
   "uid": "earnings-bsx-dec-2026@market-calendar",
@@ -1520,10 +1520,10 @@
   "start": "20270114",
   "end": "20270115",
   "summary": "C earnings (before open)",
-  "description": "Citigroup Inc.\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $2.32 (8 analyst estimates)\nSame quarter last year $1.81 (reported 1/14/2026)\nMarket cap $186B\nDate can still move until the company confirms it.",
+  "description": "Citigroup Inc.\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $2.31 (8 analyst estimates)\nSame quarter last year $1.81 (reported 1/14/2026)\nMarket cap $186B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/c/earnings",
-  "hash": "316e5928acfac450d4b2dcbcb89b05c592e3ea41",
-  "stamp": "20261229T003748Z"
+  "hash": "5cad7e509307b69a0a307fac2a0ec024041b8d08",
+  "stamp": "20261229T123451Z"
  },
  "earnings-cah-dec-2026@market-calendar": {
   "uid": "earnings-cah-dec-2026@market-calendar",
@@ -5132,10 +5132,10 @@
   "start": "20271028T121500Z",
   "end": "20271028T134500Z",
   "summary": "ECB rate decision + press conference",
-  "description": "Decision at 14:15 Frankfurt time, press conference at 14:45.\nGoverning Council of the ECB: monetary policy meeting hosted by ????????? ??????? ????? (Bulgarian National Bank), followed by press conference",
+  "description": "Decision at 14:15 Frankfurt time, press conference at 14:45.\nGoverning Council of the ECB: monetary policy meeting hosted by the Bulgarian National Bank (Day 2), followed by press conference",
   "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-  "hash": "5089f22fa37aacdb85fee713df248f0209b58192",
-  "stamp": "20261221T230152Z"
+  "hash": "b702fe49bcfbf7a151ecab2af8971ac307292d01",
+  "stamp": "20261229T123451Z"
  },
  "ecb-2027-12-16@market-calendar": {
   "uid": "ecb-2027-12-16@market-calendar",
