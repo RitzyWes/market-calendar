@@ -1107,19 +1107,6 @@ DESCRIPTION:Personal Income and Outlays\, November 2026\nReleased by the Bu
 URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:earnings-bhp-sep-2026@market-calendar
-DTSTAMP:20261229T003748Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:BHP earnings
-TRANSP:TRANSPARENT
-CATEGORIES:Earnings
-DESCRIPTION:BHP Group Limited\nTime of day not announced\nFiscal quarter en
- ding Sep/2026\nMarket cap $97B\nDate can still move until the company conf
- irms it.
-URL:https://www.nasdaq.com/market-activity/stocks/bhp/earnings
-END:VEVENT
-BEGIN:VEVENT
 UID:fomc-minutes-2026-12-09@market-calendar
 DTSTAMP:20261113T105333Z
 DTSTART:20261230T190000Z
@@ -1129,6 +1116,19 @@ TRANSP:TRANSPARENT
 CATEGORIES:Fed\, ECB & US data
 DESCRIPTION:Minutes of the 09 December 2026 Fed meeting.
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-bhp-sep-2026@market-calendar
+DTSTAMP:20261230T115427Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:BHP earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:BHP Group Limited\nTime of day not announced\nFiscal quarter en
+ ding Sep/2026\nMarket cap $97B\nDate can still move until the company conf
+ irms it.
+URL:https://www.nasdaq.com/market-activity/stocks/bhp/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:bea-60c2963e-adbe-4467-b7b3-c55ddedcead4@market-calendar
@@ -1576,6 +1576,21 @@ DESCRIPTION:HCA Healthcare\, Inc.\nTime of day not announced\nFiscal quarte
  last year $8.01 (reported 1/27/2026)\nMarket cap $107B\nDate can still mov
  e until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/hca/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-jci-dec-2026@market-calendar
+DTSTAMP:20261230T115427Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:JCI earnings (before open)
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Johnson Controls International plc\nBefore the US market opens\
+ ; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal qua
+ rter ending Dec/2026\nEPS forecast $1.17 (7 analyst estimates)\nSame quart
+ er last year $0.89 (reported 2/04/2026)\nMarket cap $85B\nDate can still m
+ ove until the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/jci/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-jnj-dec-2026@market-calendar
@@ -2933,20 +2948,6 @@ DESCRIPTION:Itau Unibanco Banco Holding SA\nTime of day not announced\nFisc
 URL:https://www.nasdaq.com/market-activity/stocks/itub/earnings
 END:VEVENT
 BEGIN:VEVENT
-UID:earnings-jci-dec-2026@market-calendar
-DTSTAMP:20261229T003748Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-SUMMARY:JCI earnings
-TRANSP:TRANSPARENT
-CATEGORIES:Earnings
-DESCRIPTION:Johnson Controls International plc\nTime of day not announced\n
- Fiscal quarter ending Dec/2026\nEPS forecast $1.17 (7 analyst estimates)\n
- Same quarter last year $0.89 (reported 2/04/2026)\nMarket cap $85B\nDate c
- an still move until the company confirms it.
-URL:https://www.nasdaq.com/market-activity/stocks/jci/earnings
-END:VEVENT
-BEGIN:VEVENT
 UID:earnings-lly-dec-2026@market-calendar
 DTSTAMP:20261224T211833Z
 DTSTART;VALUE=DATE:20270203
@@ -3969,16 +3970,16 @@ URL:https://www.nasdaq.com/market-activity/stocks/ecl/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-ew-dec-2026@market-calendar
-DTSTAMP:20261222T113828Z
+DTSTAMP:20261230T115427Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:EW earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Edwards Lifesciences Corporation\nTime of day not announced\nFi
- scal quarter ending Dec/2026\nEPS forecast $0.65 (9 analyst estimates)\nSa
- me quarter last year $0.58 (reported 2/10/2026)\nMarket cap $61B\nDate can
-  still move until the company confirms it.
+ scal quarter ending Dec/2026\nEPS forecast $0.66 (10 analyst estimates)\nS
+ ame quarter last year $0.58 (reported 2/10/2026)\nMarket cap $61B\nDate ca
+ n still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/ew/earnings
 END:VEVENT
 BEGIN:VEVENT
@@ -4039,14 +4040,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/ko/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-mar-dec-2026@market-calendar
-DTSTAMP:20261229T221346Z
+DTSTAMP:20261230T115427Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:MAR earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Marriott International\nTime of day not announced\nFiscal quart
- er ending Dec/2026\nEPS forecast $3.24 (8 analyst estimates)\nSame quarter
+ er ending Dec/2026\nEPS forecast $3.24 (9 analyst estimates)\nSame quarter
   last year $2.58 (reported 2/10/2026)\nMarket cap $105B\nDate can still mo
  ve until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/mar/earnings

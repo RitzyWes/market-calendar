@@ -1334,14 +1334,14 @@
   "source": "earnings",
   "feed": "earnings",
   "allday": true,
-  "day": "2026-12-29",
-  "start": "20261229",
-  "end": "20261230",
+  "day": "2027-01-05",
+  "start": "20270105",
+  "end": "20270106",
   "summary": "BHP earnings",
   "description": "BHP Group Limited\nTime of day not announced\nFiscal quarter ending Sep/2026\nMarket cap $97B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/bhp/earnings",
-  "hash": "bfd50318289c4aa6f080ac3e8efe2bd65950e002",
-  "stamp": "20261229T003748Z"
+  "hash": "a4977ad23027dcd253a91f53977bca8f134400ab",
+  "stamp": "20261230T115427Z"
  },
  "earnings-bkng-dec-2026@market-calendar": {
   "uid": "earnings-bkng-dec-2026@market-calendar",
@@ -2234,10 +2234,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "EW earnings",
-  "description": "Edwards Lifesciences Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.65 (9 analyst estimates)\nSame quarter last year $0.58 (reported 2/10/2026)\nMarket cap $61B\nDate can still move until the company confirms it.",
+  "description": "Edwards Lifesciences Corporation\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $0.66 (10 analyst estimates)\nSame quarter last year $0.58 (reported 2/10/2026)\nMarket cap $61B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/ew/earnings",
-  "hash": "e5106013dde48298a5bd757b95e2ea6b606ec6ec",
-  "stamp": "20261222T113828Z"
+  "hash": "1ebf824e9a696ed35ec89938293ef1346221b209",
+  "stamp": "20261230T115427Z"
  },
  "earnings-f-dec-2026@market-calendar": {
   "uid": "earnings-f-dec-2026@market-calendar",
@@ -2790,14 +2790,14 @@
   "source": "earnings",
   "feed": "earnings",
   "allday": true,
-  "day": "2027-02-03",
-  "start": "20270203",
-  "end": "20270204",
-  "summary": "JCI earnings",
-  "description": "Johnson Controls International plc\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $1.17 (7 analyst estimates)\nSame quarter last year $0.89 (reported 2/04/2026)\nMarket cap $85B\nDate can still move until the company confirms it.",
+  "day": "2027-01-26",
+  "start": "20270126",
+  "end": "20270127",
+  "summary": "JCI earnings (before open)",
+  "description": "Johnson Controls International plc\nBefore the US market opens; results usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nEPS forecast $1.17 (7 analyst estimates)\nSame quarter last year $0.89 (reported 2/04/2026)\nMarket cap $85B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/jci/earnings",
-  "hash": "250c0e0aafc83c7b08abb19776313317609cce7e",
-  "stamp": "20261229T003748Z"
+  "hash": "aab7f7a6f86f4ef19366fd99a6e12d41b9b75ca0",
+  "stamp": "20261230T115427Z"
  },
  "earnings-jnj-dec-2026@market-calendar": {
   "uid": "earnings-jnj-dec-2026@market-calendar",
@@ -3060,10 +3060,10 @@
   "start": "20270209",
   "end": "20270210",
   "summary": "MAR earnings",
-  "description": "Marriott International\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.24 (8 analyst estimates)\nSame quarter last year $2.58 (reported 2/10/2026)\nMarket cap $105B\nDate can still move until the company confirms it.",
+  "description": "Marriott International\nTime of day not announced\nFiscal quarter ending Dec/2026\nEPS forecast $3.24 (9 analyst estimates)\nSame quarter last year $2.58 (reported 2/10/2026)\nMarket cap $105B\nDate can still move until the company confirms it.",
   "url": "https://www.nasdaq.com/market-activity/stocks/mar/earnings",
-  "hash": "dc1c6e92f35b5bc37cf8754220a8105107a0ceab",
-  "stamp": "20261229T221346Z"
+  "hash": "624df5fd2a09cbaeeefa2b19084523686c9ab7fc",
+  "stamp": "20261230T115427Z"
  },
  "earnings-mcd-dec-2026@market-calendar": {
   "uid": "earnings-mcd-dec-2026@market-calendar",
