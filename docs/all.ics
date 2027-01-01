@@ -1352,14 +1352,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/mmm/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-spcx-dec-2026@market-calendar
-DTSTAMP:20270101T125102Z
+DTSTAMP:20270101T221557Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:SPCX earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Space Exploration Technologies Corp.\nTime of day not announced
- \nFiscal quarter ending Dec/2026\nEPS forecast $0.30 (3 analyst estimates)
+ \nFiscal quarter ending Dec/2026\nEPS forecast $0.30 (8 analyst estimates)
  \nMarket cap $2.1T\nDate can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/spcx/earnings
 END:VEVENT
@@ -2247,28 +2247,28 @@ URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-aon-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T221557Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:AON earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Aon plc\nTime of day not announced\nFiscal quarter ending Dec/2
- 026\nEPS forecast $4.71 (10 analyst estimates)\nSame quarter last year $4.
+ 026\nEPS forecast $4.70 (10 analyst estimates)\nSame quarter last year $4.
  85 (reported 1/30/2026)\nMarket cap $69B\nDate can still move until the co
  mpany confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/aon/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-apd-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T221557Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:APD earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Air Products and Chemicals\, Inc.\nTime of day not announced\nF
- iscal quarter ending Dec/2026\nEPS forecast $3.44 (6 analyst estimates)\nS
+ iscal quarter ending Dec/2026\nEPS forecast $3.44 (5 analyst estimates)\nS
  ame quarter last year $3.16 (reported 1/30/2026)\nMarket cap $65B\nDate ca
  n still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/apd/earnings
@@ -2389,14 +2389,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/vz/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-xom-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T221557Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:XOM earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:ExxonMobil Holdings Corporation\nTime of day not announced\nFis
- cal quarter ending Dec/2026\nEPS forecast $3.97 (7 analyst estimates)\nSam
+ cal quarter ending Dec/2026\nEPS forecast $3.88 (7 analyst estimates)\nSam
  e quarter last year $1.71 (reported 1/30/2026)\nMarket cap $660B\nDate can
   still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/xom/earnings
@@ -2812,14 +2812,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/afl/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-all-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T221557Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:ALL earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Allstate Corporation (The)\nTime of day not announced\nFiscal q
- uarter ending Dec/2026\nEPS forecast $10.14 (10 analyst estimates)\nSame q
+ uarter ending Dec/2026\nEPS forecast $10.34 (10 analyst estimates)\nSame q
  uarter last year $14.31 (reported 2/04/2026)\nMarket cap $65B\nDate can st
  ill move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/all/earnings
@@ -4268,14 +4268,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/shop/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-tte-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T221557Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:TTE earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:TotalEnergies SE\nTime of day not announced\nFiscal quarter end
- ing Dec/2026\nEPS forecast $3.93 (4 analyst estimates)\nSame quarter last 
+ ing Dec/2026\nEPS forecast $3.69 (4 analyst estimates)\nSame quarter last 
  year $1.73 (reported 2/11/2026)\nMarket cap $186B\nDate can still move unt
  il the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/tte/earnings
@@ -4937,14 +4937,14 @@ URL:https://www.nasdaq.com/market-activity/stocks/kof/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-meli-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T221557Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:MELI earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:MercadoLibre\, Inc.\nTime of day not announced\nFiscal quarter 
- ending Dec/2026\nEPS forecast $10.87 (3 analyst estimates)\nSame quarter l
+ ending Dec/2026\nEPS forecast $10.18 (3 analyst estimates)\nSame quarter l
  ast year $11.03 (reported 2/24/2026)\nMarket cap $74B\nDate can still move
   until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/meli/earnings
