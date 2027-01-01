@@ -1119,14 +1119,14 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-bhp-sep-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:BHP earnings
 TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:BHP Group Limited\nTime of day not announced\nFiscal quarter en
- ding Sep/2026\nMarket cap $95B\nDate can still move until the company conf
+ ding Sep/2026\nMarket cap $96B\nDate can still move until the company conf
  irms it.
 URL:https://www.nasdaq.com/market-activity/stocks/bhp/earnings
 END:VEVENT
@@ -1220,7 +1220,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/wfc/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-bac-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:BAC earnings (before open)
@@ -1229,13 +1229,13 @@ CATEGORIES:Earnings
 DESCRIPTION:Bank of America Corporation\nBefore the US market opens\; resul
  ts usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter en
  ding Dec/2026\nEPS forecast $1.10 (7 analyst estimates)\nSame quarter last
-  year $0.98 (reported 1/14/2026)\nMarket cap $322B\nDate can still move un
+  year $0.98 (reported 1/14/2026)\nMarket cap $326B\nDate can still move un
  til the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/bac/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-bny-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:BNY earnings (before open)
@@ -1244,13 +1244,13 @@ CATEGORIES:Earnings
 DESCRIPTION:The Bank Of New York Mellon Corporation \nBefore the US market 
  opens\; results usually out by 08:00 New York time (14:00 Amsterdam)\nFisc
  al quarter ending Dec/2026\nEPS forecast $2.36 (7 analyst estimates)\nSame
-  quarter last year $2.08 (reported 1/13/2026)\nMarket cap $94B\nDate can s
+  quarter last year $2.08 (reported 1/13/2026)\nMarket cap $95B\nDate can s
  till move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/bny/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-hdb-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:HDB earnings
@@ -1258,13 +1258,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:HDFC Bank Limited\nTime of day not announced\nFiscal quarter en
  ding Dec/2026\nEPS forecast $0.42 (2 analyst estimates)\nSame quarter last
-  year $0.43 (reported 1/19/2026)\nMarket cap $140B\nDate can still move un
+  year $0.43 (reported 1/19/2026)\nMarket cap $143B\nDate can still move un
  til the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/hdb/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-ibn-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:IBN earnings
@@ -1272,13 +1272,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:ICICI Bank Limited\nTime of day not announced\nFiscal quarter e
  nding Dec/2026\nEPS forecast $0.44 (2 analyst estimates)\nSame quarter las
- t year $0.35 (reported 1/19/2026)\nMarket cap $132B\nDate can still move u
+ t year $0.35 (reported 1/19/2026)\nMarket cap $133B\nDate can still move u
  ntil the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/ibn/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-pnc-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:PNC earnings (before open)
@@ -1287,13 +1287,13 @@ CATEGORIES:Earnings
 DESCRIPTION:PNC Financial Services Group\, Inc. (The)\nBefore the US market
   opens\; results usually out by 08:00 New York time (14:00 Amsterdam)\nFis
  cal quarter ending Dec/2026\nEPS forecast $5.08 (8 analyst estimates)\nSam
- e quarter last year $4.88 (reported 1/16/2026)\nMarket cap $80B\nDate can 
+ e quarter last year $4.88 (reported 1/16/2026)\nMarket cap $81B\nDate can 
  still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/pnc/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-unh-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:UNH earnings (before open)
@@ -1302,13 +1302,13 @@ CATEGORIES:Earnings
 DESCRIPTION:UnitedHealth Group Incorporated\nBefore the US market opens\; r
  esults usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarte
  r ending Dec/2026\nEPS forecast $2.43 (10 analyst estimates)\nSame quarter
-  last year $2.11 (reported 1/27/2026)\nMarket cap $313B\nDate can still mo
+  last year $2.11 (reported 1/27/2026)\nMarket cap $317B\nDate can still mo
  ve until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/unh/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-usb-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:USB earnings (before open)
@@ -1317,7 +1317,7 @@ CATEGORIES:Earnings
 DESCRIPTION:U.S. Bancorp\nBefore the US market opens\; results usually out 
  by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\n
  EPS forecast $1.41 (9 analyst estimates)\nSame quarter last year $1.26 (re
- ported 1/20/2026)\nMarket cap $81B\nDate can still move until the company 
+ ported 1/20/2026)\nMarket cap $83B\nDate can still move until the company 
  confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/usb/earnings
 END:VEVENT
@@ -1508,7 +1508,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/trv/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-pg-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:PG earnings (before open)
@@ -1517,13 +1517,13 @@ CATEGORIES:Earnings
 DESCRIPTION:Procter & Gamble Company (The)\nBefore the US market opens\; re
  sults usually out by 08:00 New York time (14:00 Amsterdam)\nFiscal quarter
   ending Dec/2026\nEPS forecast $1.81 (10 analyst estimates)\nSame quarter 
- last year $1.88 (reported 1/22/2026)\nMarket cap $403B\nDate can still mov
+ last year $1.88 (reported 1/22/2026)\nMarket cap $406B\nDate can still mov
  e until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/pg/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-slb-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:SLB earnings (before open)
@@ -1532,7 +1532,7 @@ CATEGORIES:Earnings
 DESCRIPTION:SLB Limited\nBefore the US market opens\; results usually out b
  y 08:00 New York time (14:00 Amsterdam)\nFiscal quarter ending Dec/2026\nE
  PS forecast $0.73 (9 analyst estimates)\nSame quarter last year $0.78 (rep
- orted 1/23/2026)\nMarket cap $69B\nDate can still move until the company c
+ orted 1/23/2026)\nMarket cap $70B\nDate can still move until the company c
  onfirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/slb/earnings
 END:VEVENT
@@ -3807,7 +3807,7 @@ URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-pm-dec-2026@market-calendar
-DTSTAMP:20261229T221346Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:PM earnings
@@ -3815,13 +3815,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Philip Morris International Inc\nTime of day not announced\nFis
  cal quarter ending Dec/2026\nEPS forecast $1.80 (6 analyst estimates)\nSam
- e quarter last year $1.70 (reported 2/06/2026)\nMarket cap $289B\nDate can
+ e quarter last year $1.70 (reported 2/06/2026)\nMarket cap $288B\nDate can
   still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/pm/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-tm-dec-2026@market-calendar
-DTSTAMP:20261231T024329Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:TM earnings
@@ -3829,12 +3829,12 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Toyota Motor Corp Ltd Ord\nTime of day not announced\nFiscal qu
  arter ending Dec/2026\nSame quarter last year $6.26 (reported 2/06/2026)\n
- Market cap $287B\nDate can still move until the company confirms it.
+ Market cap $290B\nDate can still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/tm/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-ui-dec-2026@market-calendar
-DTSTAMP:20261223T212016Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:UI earnings
@@ -3842,13 +3842,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Ubiquiti Inc.\nTime of day not announced\nFiscal quarter ending
   Dec/2026\nEPS forecast $4.01 (1 analyst estimates)\nSame quarter last yea
- r $3.86 (reported 2/06/2026)\nMarket cap $51B\nDate can still move until t
+ r $3.86 (reported 2/06/2026)\nMarket cap $52B\nDate can still move until t
  he company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/ui/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-apo-dec-2026@market-calendar
-DTSTAMP:20261231T024329Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:APO earnings
@@ -3856,7 +3856,7 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Apollo Global Management\, Inc.\nTime of day not announced\nFis
  cal quarter ending Dec/2026\nEPS forecast $2.22 (9 analyst estimates)\nSam
- e quarter last year $2.18 (reported 2/09/2026)\nMarket cap $69B\nDate can 
+ e quarter last year $2.18 (reported 2/09/2026)\nMarket cap $67B\nDate can 
  still move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/apo/earnings
 END:VEVENT
@@ -4464,7 +4464,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/vrtx/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-enb-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:ENB earnings
@@ -4472,13 +4472,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Enbridge Inc\nTime of day not announced\nFiscal quarter ending 
  Dec/2026\nEPS forecast $0.59 (5 analyst estimates)\nSame quarter last year
-  $0.63 (reported 2/13/2026)\nMarket cap $110B\nDate can still move until t
+  $0.63 (reported 2/13/2026)\nMarket cap $111B\nDate can still move until t
  he company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/enb/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-mrna-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:MRNA earnings
@@ -4486,13 +4486,13 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Moderna\, Inc.\nTime of day not announced\nFiscal quarter endin
  g Dec/2026\nEPS forecast ($2.39) (8 analyst estimates)\nSame quarter last 
- year ($2.11) (reported 2/13/2026)\nMarket cap $105B\nDate can still move u
+ year ($2.11) (reported 2/13/2026)\nMarket cap $102B\nDate can still move u
  ntil the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/mrna/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-nwg-dec-2026@market-calendar
-DTSTAMP:20261231T215219Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:NWG earnings
@@ -4500,7 +4500,7 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:NatWest Group plc\nTime of day not announced\nFiscal quarter en
  ding Dec/2026\nEPS forecast $0.42 (1 analyst estimates)\nSame quarter last
-  year $0.46 (reported 2/13/2026)\nMarket cap $60B\nDate can still move unt
+  year $0.46 (reported 2/13/2026)\nMarket cap $61B\nDate can still move unt
  il the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/nwg/earnings
 END:VEVENT
@@ -4797,7 +4797,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/wmt/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-d-dec-2026@market-calendar
-DTSTAMP:20261229T221346Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:D earnings
@@ -4805,7 +4805,7 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Dominion Energy\, Inc.\nTime of day not announced\nFiscal quart
  er ending Dec/2026\nEPS forecast $0.64 (6 analyst estimates)\nSame quarter
-  last year $0.68 (reported 2/23/2026)\nMarket cap $59B\nDate can still mov
+  last year $0.68 (reported 2/23/2026)\nMarket cap $58B\nDate can still mov
  e until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/d/earnings
 END:VEVENT
@@ -4825,7 +4825,7 @@ URL:https://www.nasdaq.com/market-activity/stocks/fang/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:earnings-keys-jan-2027@market-calendar
-DTSTAMP:20261229T221346Z
+DTSTAMP:20270101T024455Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:KEYS earnings
@@ -4833,7 +4833,7 @@ TRANSP:TRANSPARENT
 CATEGORIES:Earnings
 DESCRIPTION:Keysight Technologies Inc.\nTime of day not announced\nFiscal q
  uarter ending Jan/2027\nEPS forecast $3.44 (2 analyst estimates)\nSame qua
- rter last year $1.79 (reported 2/23/2026)\nMarket cap $52B\nDate can still
+ rter last year $1.79 (reported 2/23/2026)\nMarket cap $51B\nDate can still
   move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/keys/earnings
 END:VEVENT
@@ -4962,6 +4962,160 @@ DESCRIPTION:Realty Income Corporation\nTime of day not announced\nFiscal qu
  ter last year $1.08 (reported 2/24/2026)\nMarket cap $56B\nDate can still 
  move until the company confirms it.
 URL:https://www.nasdaq.com/market-activity/stocks/o/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-a-jan-2027@market-calendar
+DTSTAMP:20270101T024455Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:A earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Agilent Technologies\, Inc.\nTime of day not announced\nFiscal 
+ quarter ending Jan/2027\nEPS forecast $1.55 (5 analyst estimates)\nSame qu
+ arter last year $1.36 (reported 2/25/2026)\nMarket cap $52B\nDate can stil
+ l move until the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/a/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-bmo-jan-2027@market-calendar
+DTSTAMP:20270101T024455Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:BMO earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Bank Of Montreal\nTime of day not announced\nFiscal quarter end
+ ing Jan/2027\nEPS forecast $2.88 (2 analyst estimates)\nSame quarter last 
+ year $2.51 (reported 2/25/2026)\nMarket cap $102B\nDate can still move unt
+ il the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/bmo/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-crm-jan-2027@market-calendar
+DTSTAMP:20270101T024455Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:CRM earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Salesforce\, Inc.\nTime of day not announced\nFiscal quarter en
+ ding Jan/2027\nEPS forecast $2.07 (12 analyst estimates)\nSame quarter las
+ t year $2.85 (reported 2/25/2026)\nMarket cap $122B\nDate can still move u
+ ntil the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/crm/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-hsbc-dec-2026@market-calendar
+DTSTAMP:20270101T024455Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:HSBC earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:HSBC Holdings plc\nTime of day not announced\nFiscal quarter en
+ ding Dec/2026\nEPS forecast $1.88 (1 analyst estimates)\nSame quarter last
+  year $1.85 (reported 2/25/2026)\nMarket cap $265B\nDate can still move un
+ til the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/hsbc/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-low-jan-2027@market-calendar
+DTSTAMP:20270101T024455Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:LOW earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Lowe's Companies\, Inc.\nTime of day not announced\nFiscal quar
+ ter ending Jan/2027\nEPS forecast $1.72 (11 analyst estimates)\nSame quart
+ er last year $1.98 (reported 2/25/2026)\nMarket cap $121B\nDate can still 
+ move until the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/low/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-mdln-dec-2026@market-calendar
+DTSTAMP:20270101T024455Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:MDLN earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Medline Inc.\nTime of day not announced\nFiscal quarter ending 
+ Dec/2026\nEPS forecast $0.37 (6 analyst estimates)\nSame quarter last year
+  ($0.01) (reported 2/25/2026)\nMarket cap $53B\nDate can still move until 
+ the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/mdln/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-nu-dec-2026@market-calendar
+DTSTAMP:20270101T024455Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:NU earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Nu Holdings Ltd.\nTime of day not announced\nFiscal quarter end
+ ing Dec/2026\nEPS forecast $0.24 (4 analyst estimates)\nSame quarter last 
+ year $0.19 (reported 2/25/2026)\nMarket cap $62B\nDate can still move unti
+ l the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/nu/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-nvda-jan-2027@market-calendar
+DTSTAMP:20270101T024455Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:NVDA earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:NVIDIA Corporation\nTime of day not announced\nFiscal quarter e
+ nding Jan/2027\nEPS forecast $2.87 (15 analyst estimates)\nSame quarter la
+ st year $1.57 (reported 2/25/2026)\nMarket cap $3.3T\nDate can still move 
+ until the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/nvda/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-snow-jan-2027@market-calendar
+DTSTAMP:20270101T024455Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:SNOW earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Snowflake Inc.\nTime of day not announced\nFiscal quarter endin
+ g Jan/2027\nEPS forecast ($0.28) (11 analyst estimates)\nSame quarter last
+  year ($0.80) (reported 2/25/2026)\nMarket cap $109B\nDate can still move 
+ until the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/snow/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-snps-jan-2027@market-calendar
+DTSTAMP:20270101T024455Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:SNPS earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:Synopsys\, Inc.\nTime of day not announced\nFiscal quarter endi
+ ng Jan/2027\nEPS forecast $4.07 (5 analyst estimates)\nSame quarter last y
+ ear $2.69 (reported 2/25/2026)\nMarket cap $78B\nDate can still move until
+  the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/snps/earnings
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-tjx-jan-2027@market-calendar
+DTSTAMP:20270101T024455Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:TJX earnings
+TRANSP:TRANSPARENT
+CATEGORIES:Earnings
+DESCRIPTION:TJX Companies\, Inc. (The)\nTime of day not announced\nFiscal q
+ uarter ending Jan/2027\nEPS forecast $1.45 (7 analyst estimates)\nSame qua
+ rter last year $1.43 (reported 2/25/2026)\nMarket cap $153B\nDate can stil
+ l move until the company confirms it.
+URL:https://www.nasdaq.com/market-activity/stocks/tjx/earnings
 END:VEVENT
 BEGIN:VEVENT
 UID:bea-6eb95591-6442-4506-9491-2e80266bad4c@market-calendar
